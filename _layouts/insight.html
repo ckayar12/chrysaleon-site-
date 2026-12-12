@@ -16,7 +16,7 @@
 <meta name="twitter:card" content="summary_large_image">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Inter:wght@400;500;600&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&family=JetBrains+Mono:wght@400;500&display=swap">
 <style>
 :root{
   --bg:#0A0A0B; --surface:#131315; --ink:#F1EDE4; --muted:#A39D91; --line:#2A2A2E; --accent:#B89564;
@@ -99,35 +99,72 @@ background:linear-gradient(90deg,rgba(10,10,11,.97) 0%,rgba(10,10,11,.88) 38%,rg
 .crumbs a{color:var(--muted);text-decoration:none}.crumbs a:hover{color:var(--ink)}
 main.wrap{padding-top:48px}
 @media (min-width:961px){.ab-hero-in{max-width:56%}}
-main.art{max-width:1080px;padding-inline:clamp(28px,5vw,72px)}
+main.art{max-width:1080px;padding-inline:0;display:grid;grid-template-columns:minmax(0,680px) 300px;justify-content:space-between;column-gap:56px;align-items:start;padding-top:0}
+.byline{grid-column:1/-1;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:16px;padding:18px 0;margin:0 0 40px;border-bottom:1px solid var(--line)}
+.by-l{display:flex;align-items:center;gap:14px;font-size:14px;color:var(--muted)}
+.by-l img{width:40px;height:40px;border-radius:50%;border:1px solid rgba(184,149,100,.45);background:#0A0A0B;padding:4px}
+.by-l b{color:var(--ink);font-weight:600}
+.by-l .dot{opacity:.5}
+.share{display:flex;flex-wrap:wrap;align-items:center;gap:8px}
+.share > span{font:500 11px var(--f-mono);letter-spacing:.12em;text-transform:uppercase;color:var(--muted);margin-right:4px}
+.share a,.share button{font:500 13px var(--f-body);color:var(--ink);background:transparent;border:1px solid var(--line);border-radius:999px;padding:7px 14px;text-decoration:none;cursor:pointer}
+.share a:hover,.share button:hover{border-color:var(--accent);color:var(--accent)}
 .art-main{min-width:0}
-.art-main .body p,.art-main .body li{font-size:17.5px;line-height:1.8}
-.art-main .body h2{font-size:clamp(30px,3.2vw,40px);margin:56px 0 16px}
-.art-main .body > p:first-child::first-letter{float:left;font-family:var(--f-display);font-size:86px;line-height:.82;padding:8px 12px 0 0;background:linear-gradient(135deg,#E4CC9E,#B89564 50%,#87683D);-webkit-background-clip:text;background-clip:text;color:transparent;-webkit-text-fill-color:transparent}
-.art-main .body > p:first-child{font-size:19.5px;color:var(--ink)}
-.glance-box{margin:8px 0 52px;border:1px solid rgba(184,149,100,.32);border-radius:22px;overflow:hidden;background:radial-gradient(ellipse 70% 120% at 0% 0%,rgba(184,149,100,.10),transparent 60%),var(--surface)}
-.gb-facts{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border-bottom:1px solid rgba(184,149,100,.22)}
-.gb-facts > div{padding:18px 24px;border-right:1px solid rgba(184,149,100,.16)}
-.gb-facts > div:last-child{border-right:0}
-.gb-facts span{display:block;font:500 10.5px var(--f-mono);letter-spacing:.14em;text-transform:uppercase;color:var(--accent);margin-bottom:6px}
-.gb-facts strong,.gb-facts a{font-family:var(--f-display);font-size:19px;font-weight:500;color:var(--ink);text-decoration:none}
-.gb-facts a:hover{color:var(--accent)}
-.gb-grid{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr)}
-.gb-grid > div{padding:30px 32px 34px}
-.gb-toc{border-left:1px solid rgba(184,149,100,.22);background:rgba(10,10,11,.35)}
-.gb-h{font:500 11px var(--f-mono);letter-spacing:.16em;text-transform:uppercase;color:var(--accent);margin:0 0 12px}
-.gb-sum > p.gb-lead{font-family:var(--f-display);font-size:22px;line-height:1.45;color:var(--ink);margin:0 0 26px}
-.gb-sum ul{list-style:none;margin:0;padding:0;display:grid;gap:10px}
-.gb-sum li{position:relative;padding-left:24px;font-size:15px;color:var(--muted)}
-.gb-sum li::before{content:"";position:absolute;left:0;top:.62em;width:12px;height:1px;background:#B89564}
-.gb-toc ol{list-style:none;margin:0 0 24px;padding:0;display:grid;gap:11px;counter-reset:t}
-.gb-toc li{counter-increment:t;font-size:14.5px;line-height:1.45}
-.gb-toc li a{color:var(--muted);text-decoration:none;display:grid;grid-template-columns:30px 1fr}
-.gb-toc li a::before{content:counter(t,decimal-leading-zero);font:11px var(--f-mono);color:var(--accent);padding-top:4px}
-.gb-toc li a:hover{color:var(--ink)}
-.toc-cta{display:inline-block;font-size:13px;font-weight:600;text-decoration:none;padding:10px 16px;border-radius:999px;border:1px solid var(--accent);color:var(--accent)}
-.toc-cta:hover{background:var(--accent);color:#0A0A0B}
-@media (max-width:860px){.gb-facts{grid-template-columns:1fr 1fr}.gb-facts > div:nth-child(2){border-right:0}.gb-facts > div:nth-child(-n+2){border-bottom:1px solid rgba(184,149,100,.16)}.gb-grid{grid-template-columns:1fr}.gb-toc{border-left:0;border-top:1px solid rgba(184,149,100,.22)}.gb-grid > div{padding:24px 22px}}
+.art-main .body,.art-main .body p,.art-main .body li{font-family:"Source Serif 4",Georgia,serif;font-size:19.5px;line-height:1.75;color:#E6E0D5}
+.art-main .body p{margin:0 0 22px}
+.art-main .body h2{font-family:var(--f-display);font-size:clamp(30px,3vw,38px);line-height:1.15;margin:52px 0 16px;color:var(--ink)}
+.art-main .body h3{font-family:var(--f-display);font-size:25px;margin:34px 0 10px}
+.art-main .body a{color:#D9BE8E;text-decoration:underline;text-decoration-color:rgba(184,149,100,.5);text-underline-offset:3px}
+.art-main .body figcaption,.art-main .body em.caption{font-family:var(--f-body);font-size:13.5px}
+.art-main .body blockquote{margin:40px 0;padding:22px 0 22px 28px;border-left:2px solid #B89564;font-style:italic}
+.art-main .body blockquote p{font-family:var(--f-display);font-size:28px;line-height:1.35;color:#D9BE8E;margin:0}
+.takeaways{margin:0 0 40px;padding:26px 30px 24px;border-radius:16px;border:1px solid rgba(184,149,100,.4);background:linear-gradient(135deg,rgba(184,149,100,.1),var(--surface) 55%)}
+.takeaways h2{font:500 12px var(--f-mono);letter-spacing:.16em;text-transform:uppercase;color:var(--accent);margin:0 0 14px}
+.takeaways ul{list-style:none;margin:0;padding:0;display:grid;gap:12px}
+.takeaways li{position:relative;padding-left:26px;font-family:"Source Serif 4",Georgia,serif;font-size:17px;line-height:1.55;color:#E6E0D5}
+.takeaways li::before{content:"";position:absolute;left:0;top:.55em;width:9px;height:9px;border-radius:50%;border:1px solid #B89564;background:rgba(184,149,100,.35)}
+.rail{position:sticky;top:24px;display:grid;gap:22px}
+.rail-box{padding:22px 22px 24px;border:1px solid var(--line);border-radius:16px;background:var(--surface)}
+.rail-h{font:500 11px var(--f-mono);letter-spacing:.16em;text-transform:uppercase;color:var(--accent);margin:0 0 14px;padding-bottom:12px;border-bottom:1px solid rgba(184,149,100,.25)}
+.rail ol{list-style:none;margin:0;padding:0;display:grid;gap:10px;counter-reset:t}
+.rail #toc-list li{counter-increment:t;font-size:14px;line-height:1.45}
+.rail #toc-list a{display:grid;grid-template-columns:28px 1fr;color:var(--muted);text-decoration:none}
+.rail #toc-list a::before{content:counter(t,decimal-leading-zero);font:11px var(--f-mono);color:var(--accent);padding-top:3px}
+.rail #toc-list a:hover,.rail #toc-list a.on{color:var(--ink)}
+.latest li{padding-bottom:12px;border-bottom:1px solid var(--line)}
+.latest li:last-child{border-bottom:0;padding-bottom:0}
+.latest a{display:block;font-family:var(--f-display);font-size:18px;line-height:1.25;color:var(--ink);text-decoration:none}
+.latest a:hover{color:#D9BE8E}
+.latest span{display:block;font:11px var(--f-mono);letter-spacing:.06em;text-transform:uppercase;color:var(--muted);margin-top:6px}
+.rail .rel-svc{margin:0;padding:22px}
+.rail .rel-svc h2{font-size:23px;line-height:1.2}
+.rail .rel-svc p{font-size:14px}
+.rail-cta{display:block;text-align:center;font-weight:600;font-size:14px;text-decoration:none;padding:14px 18px;border-radius:999px;background:linear-gradient(135deg,#D9BE8E,#B89564 45%,#87683D);color:#0A0A0B}
+.art-end{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:14px;margin:44px 0 0;padding:18px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.tag{font:500 11px var(--f-mono);letter-spacing:.1em;text-transform:uppercase;color:var(--accent);border:1px solid rgba(184,149,100,.45);border-radius:999px;padding:7px 14px;text-decoration:none}
+.author{display:grid;grid-template-columns:72px 1fr;gap:20px;align-items:start;margin:36px 0 0;padding:26px;border-radius:16px;border:1px solid var(--line);background:var(--surface)}
+.author img{width:72px;height:72px;border-radius:50%;border:1px solid rgba(184,149,100,.5);padding:8px;background:#0A0A0B}
+.author .k{font:500 11px var(--f-mono);letter-spacing:.14em;text-transform:uppercase;color:var(--accent);margin:0 0 4px}
+.author h3{font-family:var(--f-display);font-size:24px;margin:0 0 8px}
+.author p{font-size:15px;color:var(--muted);margin:0 0 10px}
+.author a{color:var(--accent);font-weight:600;font-size:14px;text-decoration:none}
+.art-main .check,.art-main .faq{margin-top:44px}
+.keep{max-width:1080px;margin:64px auto 0;padding-top:40px;border-top:1px solid var(--line)}
+.keep-h{display:flex;justify-content:space-between;align-items:baseline;margin-bottom:22px}
+.keep-h h2{font-family:var(--f-display);font-size:clamp(30px,3vw,40px);margin:0}
+.keep-h a{color:var(--accent);font-size:14px;font-weight:600;text-decoration:none}
+.keep .rel-grid{grid-template-columns:repeat(4,minmax(0,1fr));gap:20px;margin:0}
+.keep .rel-grid a{padding-bottom:18px}
+.keep .rel-grid .t{font-size:19px}
+.keep .rel-grid .d{font:11px var(--f-mono);color:var(--muted);padding:0 16px;text-transform:uppercase;letter-spacing:.06em}
+.cta-wrap{max-width:1080px;margin:48px auto 72px}
+.cta-wrap .cta{margin:0;padding:40px clamp(24px,4vw,56px);border-radius:22px;border:1px solid rgba(184,149,100,.45);background:radial-gradient(ellipse 60% 120% at 0% 50%,rgba(184,149,100,.16),transparent 60%),var(--surface);display:grid;grid-template-columns:1fr auto;gap:12px 40px;align-items:center}
+.cta-wrap .cta h2{grid-column:1;font-size:clamp(28px,3vw,38px);margin:0}
+.cta-wrap .cta p{grid-column:1;color:var(--muted);margin:0}
+.cta-wrap .cta a{grid-column:2;grid-row:1/span 2;border-radius:999px;padding:15px 24px;background:linear-gradient(135deg,#D9BE8E,#B89564 45%,#87683D)}
+@media (max-width:1100px){.keep,.cta-wrap{margin-inline:clamp(20px,4vw,40px)}main.art{padding-inline:clamp(20px,4vw,40px);grid-template-columns:minmax(0,1fr) 280px;column-gap:40px}.keep .rel-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:900px){main.art{grid-template-columns:1fr}.rail{position:static;margin-top:44px}.cta-wrap .cta{grid-template-columns:1fr}.cta-wrap .cta a{grid-column:1;grid-row:auto;justify-self:start}}
+@media (max-width:560px){.keep .rel-grid{grid-template-columns:1fr}.art-main .body,.art-main .body p,.art-main .body li{font-size:18px}.byline{flex-direction:column;align-items:flex-start}}
 header.ab-hero{padding:0}
 @media (max-width:960px){.ab-hero{min-height:0;background:linear-gradient(180deg,rgba(10,10,11,.55),rgba(10,10,11,.96) 70%),var(--ab-img,none) 70% center/cover no-repeat,#0A0A0B}}
 .cover{margin:0 0 30px}
@@ -190,92 +227,112 @@ header.ab-hero{padding:0}
     <p class="crumbs"><a href="/">Home</a> / <a href="/blog/">Blog</a> / {{ page.category }}</p>
     <h1>{{ page.title }}</h1>
     {% if page.excerpt_text %}<p class="lede">{{ page.excerpt_text }}</p>{% endif %}
-    <div class="meta"><span>Chrysaleon Search &amp; Content</span><span>{{ page.date | date: "%-d %B %Y" }}</span>{% if page.read_time %}<span>{{ page.read_time }}</span>{% endif %}</div>
   </div>
 </header>
 
+{% assign rsvc = site.services | where: "slug", page.related_service | first %}
+{% capture share_url %}{{ site.url }}{{ page.url }}{% endcapture %}
 <main class="wrap art">
-<div class="art-main">
-  {% assign gsvc = site.services | where: "slug", page.related_service | first %}
-  <section class="glance-box" aria-label="At a glance">
-    <div class="gb-facts">
-      <div><span>Topic</span><strong>{{ page.category }}</strong></div>
-      <div><span>Reading time</span><strong>{{ page.read_time | default: "5 min read" }}</strong></div>
-      <div><span>Published</span><strong>{{ page.date | date: "%-d %B %Y" }}</strong></div>
-      <div><span>Related service</span>{% if gsvc %}<a href="{{ gsvc.url }}">{{ gsvc.title }}</a>{% else %}<a href="/services">All services</a>{% endif %}</div>
-    </div>
-    <div class="gb-grid">
-      <div class="gb-sum">
-        <p class="gb-h">In brief</p>
-        <p class="gb-lead">{{ page.card_summary | default: page.description }}</p>
-        {% assign kp = page.key_points | default: page.checklist %}{% if kp %}<p class="gb-h">Key points</p>
-        <ul>{% for k in kp limit: 4 %}<li>{{ k }}</li>{% endfor %}</ul>{% endif %}
-      </div>
-      <div class="gb-toc">
-        <p class="gb-h">In this article</p>
-        <ol id="toc-list"></ol>
-        <a class="toc-cta" href="/contact">Fill out the contact form</a>
-      </div>
-    </div>
-  </section>
-  <div class="body">
-{{ content }}
+  <div class="byline">
+    <div class="by-l"><img src="/favicon.svg" alt="" width="40" height="40"><span>By <b>Chrysaleon Search &amp; Content</b></span><span class="dot">·</span><span>{{ page.date | date: "%-d %B %Y" }}</span>{% if page.read_time %}<span class="dot">·</span><span>{{ page.read_time }}</span>{% endif %}</div>
+    <div class="share"><span>Share</span><a href="https://www.linkedin.com/sharing/share-offsite/?url={{ share_url | url_encode }}" target="_blank" rel="noopener">LinkedIn</a><a href="https://twitter.com/intent/tweet?url={{ share_url | url_encode }}&amp;text={{ page.title | url_encode }}" target="_blank" rel="noopener">X</a><a href="https://wa.me/?text={{ page.title | append: ' ' | append: share_url | url_encode }}" target="_blank" rel="noopener">WhatsApp</a><button type="button" class="copy-link" data-url="{{ share_url }}">Copy link</button></div>
   </div>
 
-  {% if page.checklist and page.checklist.size > 0 %}
-  <section class="check" aria-label="Checklist">
-    <h2>{{ page.checklist_heading | default: "The checklist at a glance" }}</h2>
-    <ul>
-      {% for item in page.checklist %}<li>{{ item }}</li>
-      {% endfor %}
-    </ul>
-  </section>
-  {% endif %}
+  <article class="art-main">
+    {% assign kp = page.key_points | default: page.checklist %}{% if kp %}
+    <section class="takeaways" aria-label="Key takeaways">
+      <h2>Key takeaways</h2>
+      <ul>{% for k in kp limit: 4 %}<li>{{ k }}</li>{% endfor %}</ul>
+    </section>{% endif %}
 
-  {% if page.faq and page.faq.size > 0 %}
-  <section class="faq">
-    <h2>Frequently asked questions</h2>
-    <div class="faq-list">
-    {% for f in page.faq %}<details class="faq-item"{% if forloop.first %} open{% endif %}>
-      <summary><h3>{{ f.question }}</h3><span class="faq-icon" aria-hidden="true"></span></summary>
-      <div class="faq-a"><p>{{ f.answer }}</p></div>
-    </details>
-    {% endfor %}
+    <div class="body">
+{{ content }}
     </div>
-  </section>
-  {% endif %}
 
+    {% if page.checklist and page.checklist.size > 0 %}
+    <section class="check" aria-label="Checklist">
+      <h2>{{ page.checklist_heading | default: "The checklist at a glance" }}</h2>
+      <ul>
+        {% for item in page.checklist %}<li>{{ item }}</li>
+        {% endfor %}
+      </ul>
+    </section>
+    {% endif %}
 
-  {% if page.related_service %}{% assign rsvc = site.services | where: "slug", page.related_service | first %}{% if rsvc %}
-  <aside class="rel-svc">
-    <p class="eyebrow">Related service</p>
-    <h2>{{ rsvc.title }}</h2>
-    <p>{{ rsvc.summary }}</p>
-    <a href="{{ rsvc.url }}">Explore {{ rsvc.title }} →</a>
+    {% if page.faq and page.faq.size > 0 %}
+    <section class="faq">
+      <h2>Frequently asked questions</h2>
+      <div class="faq-list">
+      {% for f in page.faq %}<details class="faq-item"{% if forloop.first %} open{% endif %}>
+        <summary><h3>{{ f.question }}</h3><span class="faq-icon" aria-hidden="true"></span></summary>
+        <div class="faq-a"><p>{{ f.answer }}</p></div>
+      </details>
+      {% endfor %}
+      </div>
+    </section>
+    {% endif %}
+
+    <div class="art-end">
+      <a class="tag" href="/blog/">{{ page.category }}</a>
+      <div class="share"><span>Share</span><a href="https://www.linkedin.com/sharing/share-offsite/?url={{ share_url | url_encode }}" target="_blank" rel="noopener">LinkedIn</a><a href="https://twitter.com/intent/tweet?url={{ share_url | url_encode }}&amp;text={{ page.title | url_encode }}" target="_blank" rel="noopener">X</a><a href="https://wa.me/?text={{ page.title | append: ' ' | append: share_url | url_encode }}" target="_blank" rel="noopener">WhatsApp</a><button type="button" class="copy-link" data-url="{{ share_url }}">Copy link</button></div>
+    </div>
+
+    <aside class="author">
+      <img src="/favicon.svg" alt="Chrysaleon monogram" width="72" height="72">
+      <div>
+        <p class="k">Written by</p>
+        <h3>Chrysaleon Search &amp; Content</h3>
+        <p>SEO, content strategy and native localization for premium brands, written in English, Arabic and Turkish by a specialist with more than ten years of senior experience.</p>
+        <a href="/about">More about Chrysaleon →</a>
+      </div>
+    </aside>
+  </article>
+
+  <aside class="rail" aria-label="Article sidebar">
+    <div class="rail-box toc-box">
+      <p class="rail-h">In this article</p>
+      <ol id="toc-list"></ol>
+    </div>
+    <div class="rail-box">
+      <p class="rail-h">Latest</p>
+      <ol class="latest">{% assign n = 0 %}{% for p in site.posts %}{% if p.url != page.url and n < 4 %}{% assign n = n | plus: 1 %}<li><a href="{{ p.url }}">{{ p.title }}</a><span>{{ p.date | date: "%-d %b %Y" }}</span></li>{% endif %}{% endfor %}</ol>
+    </div>
+    {% if rsvc %}<div class="rel-svc">
+      <p class="eyebrow">Related service</p>
+      <h2>{{ rsvc.title }}</h2>
+      <p>{{ rsvc.summary }}</p>
+      <a href="{{ rsvc.url }}">Explore the service →</a>
+    </div>{% endif %}
+    <a class="rail-cta" href="/contact">Fill out the contact form</a>
   </aside>
-  {% endif %}{% endif %}
+</main>
 
-  {% assign rel = "" | split: "" %}
-  {% for sl in page.related_articles %}{% assign target = "/blog/" | append: sl %}{% for p in site.posts %}{% if p.url == target %}{% assign rel = rel | push: p %}{% endif %}{% endfor %}{% endfor %}
-  {% if rel.size > 0 %}
-  <section class="rel-posts" aria-label="Related articles">
-    <p class="eyebrow">Keep reading</p>
-    <div class="rel-grid">
-      {% for p in rel %}<a href="{{ p.url }}">{% if p.cover %}<img src="{{ p.cover }}" alt="{{ p.cover_alt | escape }}" loading="lazy" width="1600" height="900">{% endif %}<span class="cat">{{ p.category }}</span><span class="t">{{ p.title }}</span></a>
-      {% endfor %}
-    </div>
-  </section>
-  {% endif %}
-  {% if page.cta_heading %}
+{% assign rel = "" | split: "" %}
+{% for sl in page.related_articles %}{% assign target = "/blog/" | append: sl %}{% for p in site.posts %}{% if p.url == target %}{% assign rel = rel | push: p %}{% endif %}{% endfor %}{% endfor %}
+{% assign relurls = rel | map: "url" | join: "|" | prepend: "|" | append: "|" %}{% for p in site.posts %}{% capture pk %}|{{ p.url }}|{% endcapture %}{% if rel.size < 4 and p.url != page.url %}{% unless relurls contains pk %}{% assign rel = rel | push: p %}{% endunless %}{% endif %}{% endfor %}
+<section class="keep" aria-label="Keep reading">
+  <div class="keep-h"><h2>Keep reading</h2><a href="/blog/">All articles →</a></div>
+  <div class="rel-grid">
+    {% for p in rel limit: 4 %}<a href="{{ p.url }}">{% if p.cover %}<img src="{{ p.cover }}" alt="{{ p.cover_alt | escape }}" loading="lazy" width="1600" height="900">{% endif %}<span class="cat">{{ p.category }}</span><span class="t">{{ p.title }}</span><span class="d">{{ p.date | date: "%-d %b %Y" }} · {{ p.read_time }}</span></a>
+    {% endfor %}
+  </div>
+</section>
+
+{% if page.cta_heading %}
+<div class="cta-wrap">
   <section class="cta">
     <h2>{{ page.cta_heading }}</h2>
     {% if page.cta_text %}<p>{{ page.cta_text }}</p>{% endif %}
-    <a href="{{ '/' | relative_url }}#contact">{{ page.cta_button | default: "Fill out the contact form" }}</a>
+    <a href="/contact">{{ page.cta_button | default: "Fill out the contact form" }}</a>
   </section>
-  {% endif %}
 </div>
-</main>
-<script>(function(){var l=document.getElementById('toc-list');if(!l)return;var hs=document.querySelectorAll('.body h2');if(!hs.length){document.querySelector('.gb-toc').style.display='none';document.querySelector('.gb-grid').style.gridTemplateColumns='1fr';return;}hs.forEach(function(h,i){if(!h.id){h.id=(h.textContent||'').toLowerCase().replace(/[^a-z0-9\u00c0-\u024f]+/g,'-').replace(/^-|-$/g,'')||('s'+i);}var li=document.createElement('li'),a=document.createElement('a');a.href='#'+h.id;a.textContent=h.textContent;li.appendChild(a);l.appendChild(li);});})();</script>
+{% endif %}
+<script>(function(){
+var l=document.getElementById('toc-list'),hs=document.querySelectorAll('.body h2');
+if(!hs.length){var b=document.querySelector('.toc-box');if(b)b.style.display='none';}
+hs.forEach(function(h,i){if(!h.id){h.id=(h.textContent||'').toLowerCase().replace(/[^a-z0-9\u00c0-\u024f]+/g,'-').replace(/^-|-$/g,'')||('s'+i);}var li=document.createElement('li'),a=document.createElement('a');a.href='#'+h.id;a.textContent=h.textContent;li.appendChild(a);l.appendChild(li);});
+document.querySelectorAll('.copy-link').forEach(function(b){b.addEventListener('click',function(){try{navigator.clipboard.writeText(b.dataset.url);b.textContent='Copied';setTimeout(function(){b.textContent='Copy link'},1800);}catch(e){}});});
+})();</script>
 
 <footer>© Chrysaleon Search &amp; Content · <a href="/" style="color:inherit">Home</a> · <a href="/about" style="color:inherit">About Us</a> · <a href="/services" style="color:inherit">Services</a> · <a href="/blog/" style="color:inherit">Blog</a> · <a href="/contact" style="color:inherit">Contact Us</a></footer>
 </body>
