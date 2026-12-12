@@ -3,7 +3,7 @@ seo:
   description: 'Chrysaleon: SEO, content strategy, link building, AI search optimization and EN/AR/TR localization for premium brands across Türkiye, the Gulf and Europe.'
 nav:
   about_label: About
-  insights_label: Insights
+  insights_label: Blog
   cta_label: Book a consultation
 hero:
   eyebrow: Your SEO & content partner
@@ -167,10 +167,8 @@ insights:
   intro: Practical articles for brands in luxury design, hospitality and real estate.
   card_link_text: Read the guide →
   coming_next_label: Coming next
-  coming_next:
-  - 'Restaurant SEO: building a Google Business Profile that fills tables'
-  - 'AI search visibility for luxury brands: appearing in AI Overviews and assistant answers'
-  - Link building for design brands through international design media
+  coming_next: []
+  all_link_text: View all articles →
 contact:
   eyebrow: Contact
   heading: Start your project

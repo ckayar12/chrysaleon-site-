@@ -22,14 +22,15 @@ slug:
 
 collections:
   - name: insights
-    label: Insights (Blog)
+    label: Blog
     label_singular: Article
-    folder: _insights
+    folder: _posts
     create: true
     delete: true
     extension: md
     format: frontmatter
-    slug: "{{fields.slug}}"
+    slug: "{{year}}-{{month}}-{{day}}-{{fields.slug}}"
+    preview_path: "blog/{{fields.slug}}/"
     summary: "{{title}} · {{date | date('DD MMM YYYY')}}"
     sortable_fields: [date, title]
     view_filters: []
@@ -40,7 +41,7 @@ collections:
       - name: slug
         label: "URL slug"
         widget: string
-        hint: "Lowercase words with hyphens, e.g. restaurant-seo-google-business-profile. Becomes chrysaleon.com/<slug>. Do not change it after publishing."
+        hint: "Lowercase words with hyphens, e.g. restaurant-seo-google-business-profile. Becomes chrysaleon.com/blog/<slug>/. Do not change it after publishing."
         pattern: ['^[a-z0-9]+(?:-[a-z0-9]+)*$', "Use lowercase letters, numbers and hyphens only"]
       - { name: meta_title, label: "Meta title", widget: string, required: false, hint: "Shown in Google. Keep it within about 60 characters. Leave empty to use the H1." }
       - { name: description, label: "Meta description", widget: text, hint: "Shown in Google, about 150–160 characters." }
@@ -49,9 +50,9 @@ collections:
       - { name: read_time, label: "Read time", widget: string, required: false, default: "6 min read" }
       - { name: card_summary, label: "Homepage card summary", widget: text, required: false, hint: "One or two sentences for the Insights card on the homepage. Leave empty to use the meta description." }
       - { name: excerpt_text, label: "Excerpt (italic intro above the opening paragraph)", widget: text, required: false }
-      - { name: cover, label: "Cover image", widget: image, required: false }
+      - { name: cover, label: "Cover image (16:9)", widget: image, required: false }
       - { name: cover_alt, label: "Cover image alt text", widget: string, required: false }
-      - { name: body, label: "Article body", widget: markdown }
+      - { name: body, label: "Article body", widget: markdown, hint: "Use the image button to place pictures inside sections." }
       - name: checklist_heading
         label: "Checklist heading"
         widget: string
@@ -95,7 +96,7 @@ collections:
             collapsed: true
             fields:
               - { name: about_label, label: "About link", widget: string }
-              - { name: insights_label, label: "Insights link", widget: string }
+              - { name: insights_label, label: "Blog link", widget: string }
               - { name: cta_label, label: "Button", widget: string }
           - label: "Hero (top of the page)"
             name: hero
@@ -221,6 +222,7 @@ collections:
               - { name: heading, label: "Heading", widget: string }
               - { name: intro, label: "Intro", widget: text, required: false }
               - { name: card_link_text, label: "Card link text", widget: string }
+              - { name: all_link_text, label: "'View all articles' link text", widget: string, required: false }
               - { name: coming_next_label, label: "'Coming next' label", widget: string }
               - { name: coming_next, label: "Coming next titles", widget: list, required: false, field: { name: title, label: Title, widget: string } }
           - label: "Contact"

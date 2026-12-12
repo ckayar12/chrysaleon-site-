@@ -1,11 +1,10 @@
 ---
 layout: insight
-published: false
 slug: "restaurant-google-business-profile-seo"
 title: "Restaurant SEO: Building a Google Business Profile That Fills Tables"
 meta_title: "Restaurant Google Business Profile SEO Guide | Chrysaleon"
 description: "How restaurants rank in Google Maps: categories, attributes, menus, photos, reviews, posts and reservations, set up so the profile turns searches into booked tables."
-date: 2026-12-12
+date: 2026-12-08
 category: "Restaurant SEO"
 read_time: "8 min read"
 card_summary: "Categories, menus, photography, reviews and reservations: the profile details that move a restaurant into the Google Maps top three and turn searches into covers."

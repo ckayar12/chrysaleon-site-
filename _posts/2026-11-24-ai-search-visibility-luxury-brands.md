@@ -1,11 +1,10 @@
 ---
 layout: insight
-published: false
 slug: "ai-search-visibility-luxury-brands"
 title: "AI Search Visibility for Luxury Brands: Appearing in AI Overviews and Assistant Answers"
 meta_title: "AI Search Visibility for Luxury Brands | Chrysaleon"
 description: "How luxury brands earn mentions in Google AI Overviews, ChatGPT, Gemini and Perplexity: entity clarity, answer-ready pages, specification-level detail and trusted third-party sources."
-date: 2026-12-12
+date: 2026-11-24
 category: "AI Search"
 read_time: "9 min read"
 card_summary: "Entity clarity, answer-ready pages, specification-level detail and trusted press mentions: the signals that bring a luxury brand into AI Overviews and assistant answers."

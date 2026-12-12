@@ -3,20 +3,21 @@ description: SEO, content strategy, link building, AI search optimization and EN
 url: "https://chrysaleon.com"
 baseurl: ""
 
-collections:
-  insights:
-    output: true
-    permalink: /:name
+permalink: /blog/:title/
+paginate: 6
+paginate_path: "/blog/page:num/"
 
 defaults:
   - scope:
       path: ""
-      type: insights
+      type: posts
     values:
       layout: insight
 
 plugins:
   - jekyll-sitemap
+  - jekyll-paginate
+  - jekyll-redirect-from
 
 exclude:
   - README.md

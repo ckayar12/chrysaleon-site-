@@ -1,11 +1,10 @@
 ---
 layout: insight
-published: false
 slug: "design-media-link-building"
 title: "Link Building for Design Brands Through International Design Media"
 meta_title: "Design Media Link Building for Design Brands | Chrysaleon"
 description: "How furniture, lighting and surface brands earn features and links from international design media: story angles, press kits, outlet matching, design-week timing and link follow-up."
-date: 2026-12-12
+date: 2026-11-02
 category: "Digital PR"
 read_time: "8 min read"
 card_summary: "Story angles, press kits, design-week timing and link follow-up: how product and material brands earn features in international design media that build authority and enquiries."
