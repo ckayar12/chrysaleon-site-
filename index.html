@@ -61,21 +61,25 @@ layout: null
   </div>
 
   <section id="about">
-    <div class="about about-split">
-      <div class="about-text about-body">
-        <p class="eyebrow">{{ h.about.eyebrow }}</p>
-        <p class="lead">{{ h.about.lead | markdownify | remove: "<p>" | remove: "</p>" | strip }}</p>
-        {% for para in h.about.paragraphs %}<p>{{ para }}</p>
-        {% endfor %}
+    <div class="about-card">
+      <div class="ac-head">
+        <div>
+          <p class="eyebrow">{{ h.about.eyebrow }}</p>
+          <h2>{{ h.about.heading }}</h2>
+        </div>
+        <a class="btn primary" href="{{ h.about.link | default: '/about' }}">{{ h.about.link_text | default: "Read the full story" }} →</a>
       </div>
-      <aside class="about-panel">
-        <h2>{{ h.about.heading }}</h2>
-        <ol class="about-values">
+      <div class="ac-grid">
+        <div class="ac-story">
+          <p class="ac-lead">{{ h.about.lead | markdownify | remove: "<p>" | remove: "</p>" | strip }}</p>
+          {% for para in h.about.paragraphs %}<p>{{ para }}</p>
+          {% endfor %}
+        </div>
+        <ol class="ac-values">
           {% for x in h.about.values %}<li><span class="num">{{ forloop.index | prepend: "0" }}</span><div><h3>{{ x.title }}</h3><p>{{ x.text }}</p></div></li>
           {% endfor %}
         </ol>
-        <a class="btn primary" href="{{ h.about.link | default: '/about' }}">{{ h.about.link_text | default: "Read the full story" }} →</a>
-      </aside>
+      </div>
     </div>
   </section>
 
