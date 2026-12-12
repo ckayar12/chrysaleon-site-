@@ -112,25 +112,26 @@ background:linear-gradient(90deg,rgba(10,10,11,.97) 0%,rgba(10,10,11,.88) 38%,rg
 .crumbs{font:500 12px var(--f-mono);letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin:0 0 22px}
 .crumbs a{color:var(--muted);text-decoration:none}
 @media (max-width:960px){.ab-hero{min-height:0;background:linear-gradient(180deg,rgba(10,10,11,.55),rgba(10,10,11,.96) 70%),var(--ab-img,none) 70% center/cover no-repeat,#0A0A0B}}
-.wrap.wide{max-width:1080px}
+.wrap.wide{max-width:1320px}
 .bhead{padding-block:60px 30px;max-width:760px}
 .bhead h1{margin-bottom:14px}
 .bhead p{color:var(--muted);font-size:18px}
-.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin:10px 0 40px}
+.grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px;margin:10px 0 40px}
 .card{display:flex;flex-direction:column;text-decoration:none;color:var(--ink);background:var(--surface);border:1px solid var(--line);border-radius:16px;overflow:hidden;transition:border-color .2s,transform .2s}
 .card:hover{border-color:var(--accent);transform:translateY(-2px)}
 .card img{width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;display:block;border-bottom:1px solid var(--line)}
-.card .in{display:flex;flex-direction:column;gap:10px;padding:20px 22px 24px;flex:1}
+.card .in{display:flex;flex-direction:column;gap:10px;padding:18px 18px 22px;flex:1}
 .card .meta{font-size:11px;letter-spacing:.06em;text-transform:uppercase}
-.card h2{font-size:24px;margin:0;line-height:1.18}
-.card p{color:var(--muted);font-size:15px;margin:0}
+.card h2{font-size:21px;margin:0;line-height:1.2}
+.card p{color:var(--muted);font-size:14px;margin:0;display:-webkit-box;-webkit-line-clamp:4;-webkit-box-orient:vertical;overflow:hidden}
 .card .more{margin-top:auto;padding-top:6px;color:var(--accent);font-weight:600;font-size:14px}
 .pager{display:flex;justify-content:center;align-items:center;gap:8px;margin:10px 0 64px;flex-wrap:wrap}
 .pager a,.pager span{font:500 14px var(--f-mono);padding:9px 14px;border-radius:10px;border:1px solid var(--line);text-decoration:none;color:var(--muted)}
 .pager a:hover{border-color:var(--accent);color:var(--ink)}
 .pager .cur{background:var(--accent);color:#0A0A0B;border-color:var(--accent)}
 .pager .off{opacity:.35}
-@media (max-width:960px){.grid{grid-template-columns:1fr 1fr}}
+@media (max-width:1180px){.grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media (max-width:860px){.grid{grid-template-columns:1fr 1fr}}
 @media (max-width:620px){.grid{grid-template-columns:1fr}}
 </style>
 </head>
