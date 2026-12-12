@@ -92,12 +92,27 @@ nav{padding-block:16px}
 background:linear-gradient(90deg,rgba(10,10,11,.97) 0%,rgba(10,10,11,.88) 38%,rgba(10,10,11,.35) 70%,rgba(10,10,11,.1) 100%),var(--ab-img,none) right center/cover no-repeat,#0A0A0B}
 .ab-hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 60%,rgba(10,10,11,.6));pointer-events:none}
 .ab-hero-in{position:relative;z-index:1;padding:60px clamp(28px,5vw,72px);max-width:700px}
-.ab-hero h1{font-size:clamp(36px,4.6vw,56px);line-height:1.08;margin:0 0 18px}
+.ab-hero h1{font-size:clamp(34px,3.7vw,48px);line-height:1.1;margin:0 0 18px}
 .ab-hero .lede{color:var(--muted);font-size:18px;line-height:1.6;margin:0 0 24px}
 .ab-hero .meta{margin:0}
 .crumbs{font:500 12px var(--f-mono);letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin:0 0 22px}
 .crumbs a{color:var(--muted);text-decoration:none}.crumbs a:hover{color:var(--ink)}
 main.wrap{padding-top:48px}
+@media (min-width:961px){.ab-hero-in{max-width:56%}}
+main.art{max-width:1080px;padding-inline:clamp(28px,5vw,72px);display:grid;grid-template-columns:minmax(0,1fr) 250px;column-gap:clamp(40px,5vw,72px);align-items:start}
+.art-main{min-width:0;max-width:720px}
+.art-main > .body > p:first-child{font-size:19px;line-height:1.7;color:var(--ink)}
+.toc{position:sticky;top:28px;padding-top:6px}
+.toc-in{border-left:1px solid rgba(184,149,100,.35);padding-left:22px}
+.toc-h{font:500 11px var(--f-mono);letter-spacing:.14em;text-transform:uppercase;color:var(--accent);margin:0 0 16px}
+.toc ol{list-style:none;margin:0 0 24px;padding:0;display:grid;gap:12px;counter-reset:t}
+.toc li{counter-increment:t;font-size:14px;line-height:1.45}
+.toc li a{color:var(--muted);text-decoration:none;display:grid;grid-template-columns:26px 1fr}
+.toc li a::before{content:counter(t,decimal-leading-zero);font:11px var(--f-mono);color:var(--accent);padding-top:3px}
+.toc li a:hover{color:var(--ink)}
+.toc-cta{display:inline-block;font-size:13px;font-weight:600;text-decoration:none;padding:10px 14px;border-radius:999px;border:1px solid var(--accent);color:var(--accent)}
+.toc-cta:hover{background:var(--accent);color:#0A0A0B}
+@media (max-width:960px){main.art{display:block;max-width:720px}.toc{display:none}}
 header.ab-hero{padding:0}
 @media (max-width:960px){.ab-hero{min-height:0;background:linear-gradient(180deg,rgba(10,10,11,.55),rgba(10,10,11,.96) 70%),var(--ab-img,none) 70% center/cover no-repeat,#0A0A0B}}
 .cover{margin:0 0 30px}
@@ -164,7 +179,8 @@ header.ab-hero{padding:0}
   </div>
 </header>
 
-<main class="wrap">
+<main class="wrap art">
+<div class="art-main">
   <div class="body">
 {{ content }}
   </div>
@@ -220,7 +236,10 @@ header.ab-hero{padding:0}
     <a href="{{ '/' | relative_url }}#contact">{{ page.cta_button | default: "Fill out the contact form" }}</a>
   </section>
   {% endif %}
+</div>
+<aside class="toc" aria-label="In this article"><div class="toc-in"><p class="toc-h">In this article</p><ol id="toc-list"></ol><a class="toc-cta" href="/contact">Fill out the contact form</a></div></aside>
 </main>
+<script>(function(){var l=document.getElementById('toc-list');if(!l)return;var hs=document.querySelectorAll('.body h2');if(!hs.length){document.querySelector('.toc').style.display='none';return;}hs.forEach(function(h,i){if(!h.id){h.id=(h.textContent||'').toLowerCase().replace(/[^a-z0-9\u00c0-\u024f]+/g,'-').replace(/^-|-$/g,'')||('s'+i);}var li=document.createElement('li'),a=document.createElement('a');a.href='#'+h.id;a.textContent=h.textContent;li.appendChild(a);l.appendChild(li);});})();</script>
 
 <footer>© Chrysaleon Search &amp; Content · <a href="/" style="color:inherit">Home</a> · <a href="/about" style="color:inherit">About Us</a> · <a href="/services" style="color:inherit">Services</a> · <a href="/blog/" style="color:inherit">Blog</a> · <a href="/contact" style="color:inherit">Contact Us</a></footer>
 </body>
