@@ -11,7 +11,7 @@ backend:
 
 site_url: https://chrysaleon.com
 display_url: https://chrysaleon.com
-logo_url: https://ckayar12.github.io/chrysaleon-site-/favicon.svg
+logo_url: https://chrysaleon.com/favicon.svg
 
 media_folder: assets/uploads
 public_folder: /assets/uploads

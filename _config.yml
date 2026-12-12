@@ -1,9 +1,7 @@
 title: Chrysaleon Search & Content
 description: SEO, content strategy, link building, AI search optimization and EN/AR/TR localization for premium brands.
 url: "https://chrysaleon.com"
-# Temporary while the site lives at ckayar12.github.io/chrysaleon-site-
-# Set to "" once chrysaleon.com is connected.
-baseurl: "/chrysaleon-site-"
+baseurl: ""
 
 collections:
   insights:
