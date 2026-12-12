@@ -9,8 +9,8 @@ category: "Digital PR"
 read_time: "8 min read"
 card_summary: "Story angles, press kits, design-week timing and link follow-up: how product and material brands earn features in international design media that build authority and enquiries."
 excerpt_text: "A feature in a respected design publication puts a product in front of architects, specifiers and buyers, and a link from that feature tells search engines the brand belongs among the names that matter in its category."
-cover: ""
-cover_alt: ""
+cover: "/assets/blog/design-media-link-building/cover.jpg"
+cover_alt: "design media link building"
 checklist_heading: "Design media outreach checklist"
 checklist:
   - "One clear story angle for each launch or project"
@@ -60,6 +60,8 @@ Editors work quickly and favour submissions they can turn into a story without c
 - Full credits for the designer, photographer and any architect or stylist involved.
 - A short brand description and a named press contact with email and phone.
 
+![design press kit contents](/assets/blog/design-media-link-building/image-1.jpg)
+
 ## Match each pitch to the right outlet
 
 International design media falls into several groups, and each one wants a different story.
@@ -80,6 +82,8 @@ Plan pitches backwards from those dates. Print titles plan their issues months a
 ## Know the difference between earned and paid placements
 
 Many design publications sell sponsored features, product showcases and promotional posts. These deliver visibility with a valuable audience, and they carry sponsored or nofollow link attributes in line with search engine guidelines, so their search value stays limited. Editorial features, earned through a strong story, carry the authority that strengthens rankings. A balanced programme uses paid placements for launch reach and editorial outreach for lasting authority.
+
+![earned and paid design media placements](/assets/blog/design-media-link-building/image-2.jpg)
 
 ## Use awards and directories
 

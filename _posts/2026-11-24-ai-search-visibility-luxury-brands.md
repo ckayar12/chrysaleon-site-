@@ -9,8 +9,8 @@ category: "AI Search"
 read_time: "9 min read"
 card_summary: "Entity clarity, answer-ready pages, specification-level detail and trusted press mentions: the signals that bring a luxury brand into AI Overviews and assistant answers."
 excerpt_text: "Affluent buyers now ask assistants for the best boutique hotel, the most respected watchmaker or the right developer for a branded residence. Luxury brands that AI systems can identify, verify and quote appear in those answers by name."
-cover: ""
-cover_alt: ""
+cover: "/assets/blog/ai-search-visibility-luxury-brands/cover.jpg"
+cover_alt: "AI search visibility for luxury brands"
 checklist_heading: "AI visibility checklist"
 checklist:
   - "One consistent brand description across website, profiles and press"
@@ -46,6 +46,8 @@ Most assistants answer current questions by retrieving pages from a search index
 
 Three qualities decide whether a brand makes the answer: the assistant recognises the brand as a clear, distinct entity, it finds a passage that answers the question precisely, and it sees the brand confirmed by other trusted sources.
 
+![AI assistant brand selection](/assets/blog/ai-search-visibility-luxury-brands/image-1.jpg)
+
 ## Make the brand a clear entity
 
 Assistants map brands as entities: a named organisation with a founder, a location, a category, products and a reputation. Confusion between similar names, or inconsistent descriptions, weakens that picture.
@@ -74,6 +76,8 @@ Assistants cross-check brands against third-party sources. Coverage in respected
 - Pitch editorial stories built around new collections, openings, collaborations and craft, with high-quality photography and a concise press kit.
 - Complete and maintain listings on the review and booking platforms your buyers use.
 - Ask publications that mention the brand to link to the relevant page on your website, and update older mentions that point to outdated pages.
+
+![AI visibility signals](/assets/blog/ai-search-visibility-luxury-brands/image-2.jpg)
 
 ## Speak each market's language
 

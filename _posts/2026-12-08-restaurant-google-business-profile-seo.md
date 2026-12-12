@@ -9,8 +9,8 @@ category: "Restaurant SEO"
 read_time: "8 min read"
 card_summary: "Categories, menus, photography, reviews and reservations: the profile details that move a restaurant into the Google Maps top three and turn searches into covers."
 excerpt_text: "Diners decide within seconds of seeing a restaurant on Google Maps. A complete, active Google Business Profile wins that moment, carrying the menu, the room, the reviews and the booking button into the search result itself."
-cover: ""
-cover_alt: ""
+cover: "/assets/blog/restaurant-google-business-profile-seo/cover.jpg"
+cover_alt: "restaurant Google Business Profile"
 checklist_heading: "Your restaurant profile checklist"
 checklist:
   - "Verified profile with the most specific primary category"
@@ -46,6 +46,8 @@ Google ranks local results on three factors: relevance, distance and prominence.
 
 Distance stays fixed, so the work concentrates on the other two. Every field you complete strengthens relevance, and every review, mention and link builds prominence.
 
+![restaurant local ranking factors](/assets/blog/restaurant-google-business-profile-seo/image-1.jpg)
+
 ## Choose categories and attributes that match how diners search
 
 The primary category carries the most weight. Pick the most specific option available, such as "Lebanese restaurant" or "Seafood restaurant", and reserve broader labels for secondary categories. A steakhouse with a strong brunch service, for example, sets "Steak house" as the primary category and adds "Brunch restaurant" as a secondary one.
@@ -74,6 +76,8 @@ Reviews influence both ranking and choice. Diners read the rating, the number of
 - Invite reviews at the right moment: a QR code on the bill folder, a line in the booking confirmation email, or a follow-up message after a reservation.
 - Reply to every review in the language the guest used, thank them by name, and mention the dish or occasion they described.
 - Answer critical reviews calmly and specifically, describe what the team has done in response, and invite the guest back.
+
+![restaurant profile checklist](/assets/blog/restaurant-google-business-profile-seo/image-2.jpg)
 
 ## Posts, offers and events
 

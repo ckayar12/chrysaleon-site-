@@ -9,8 +9,8 @@ category: "International SEO"
 read_time: "9 min read"
 card_summary: "Site structure, hreflang, Arabic keyword research, local trust signals and regional links for Turkish brands entering Saudi Arabia, the UAE and Qatar."
 excerpt_text: "Turkish brands bring strong products, competitive pricing and a design culture Gulf buyers already admire. Ranking in Saudi Arabia, the UAE and Qatar takes a site built for each market, Arabic content written natively and trust signals that local customers recognise."
-cover: ""
-cover_alt: ""
+cover: "/assets/blog/turkish-brands-gulf-seo/cover.jpg"
+cover_alt: "Gulf SEO for Turkish brands"
 checklist:
   - "Site structure chosen for each Gulf market"
   - "Hreflang annotations with return links and x-default"
@@ -55,6 +55,8 @@ Hreflang annotations tell Google which pages are localized variants of one anoth
 - Add an `x-default` entry for your language selector or international homepage, so visitors outside your target markets land on a sensible page.
 - Pick one method, HTML link tags, HTTP headers or the XML sitemap, and apply it consistently. Google treats the three as equivalent.
 
+![Gulf market SEO steps](/assets/blog/turkish-brands-gulf-seo/image-1.jpg)
+
 ## Research Arabic keywords in Arabic, market by market
 
 Translated keyword lists miss how Gulf buyers actually search. Many users search in both Arabic and English depending on the product, and Arabic queries for the same idea often appear in several spellings. A complete keyword map covers each of these variations.
@@ -82,6 +84,8 @@ Google rewards brands that look established in the market they target. A Turkish
 - Keep your business name, address and phone number identical across your website, your profile and every regional directory.
 - List the company in respected regional business directories, chambers of commerce and industry associations.
 - Encourage Gulf clients to leave reviews in their own language, and reply to each review in the language the client used.
+
+![Gulf website structure options](/assets/blog/turkish-brands-gulf-seo/image-2.jpg)
 
 ## Earn links from Gulf media and partners
 
