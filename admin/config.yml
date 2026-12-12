@@ -49,6 +49,7 @@ collections:
       - { name: category, label: "Category", widget: string, default: "SEO", hint: "Shown above the title, e.g. International SEO, Restaurant SEO, AI Search." }
       - { name: read_time, label: "Read time", widget: string, required: false, default: "6 min read" }
       - { name: card_summary, label: "Homepage card summary", widget: text, required: false, hint: "One or two sentences for the Insights card on the homepage. Leave empty to use the meta description." }
+      - { name: key_points, label: "Key points (At a glance box; leave empty to use the first 4 checklist items)", widget: list, required: false }
       - { name: excerpt_text, label: "Excerpt (italic intro above the opening paragraph)", widget: text, required: false }
       - { name: banner_image, label: "Top cover image (wide banner)", widget: image, required: false }
       - { name: cover, label: "Card image (16:9, blog list and sharing)", widget: image, required: false }

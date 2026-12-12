@@ -99,20 +99,35 @@ background:linear-gradient(90deg,rgba(10,10,11,.97) 0%,rgba(10,10,11,.88) 38%,rg
 .crumbs a{color:var(--muted);text-decoration:none}.crumbs a:hover{color:var(--ink)}
 main.wrap{padding-top:48px}
 @media (min-width:961px){.ab-hero-in{max-width:56%}}
-main.art{max-width:1080px;padding-inline:clamp(28px,5vw,72px);display:grid;grid-template-columns:minmax(0,1fr) 250px;column-gap:clamp(40px,5vw,72px);align-items:start}
-.art-main{min-width:0;max-width:720px}
-.art-main > .body > p:first-child{font-size:19px;line-height:1.7;color:var(--ink)}
-.toc{position:sticky;top:28px;padding-top:6px}
-.toc-in{border-left:1px solid rgba(184,149,100,.35);padding-left:22px}
-.toc-h{font:500 11px var(--f-mono);letter-spacing:.14em;text-transform:uppercase;color:var(--accent);margin:0 0 16px}
-.toc ol{list-style:none;margin:0 0 24px;padding:0;display:grid;gap:12px;counter-reset:t}
-.toc li{counter-increment:t;font-size:14px;line-height:1.45}
-.toc li a{color:var(--muted);text-decoration:none;display:grid;grid-template-columns:26px 1fr}
-.toc li a::before{content:counter(t,decimal-leading-zero);font:11px var(--f-mono);color:var(--accent);padding-top:3px}
-.toc li a:hover{color:var(--ink)}
-.toc-cta{display:inline-block;font-size:13px;font-weight:600;text-decoration:none;padding:10px 14px;border-radius:999px;border:1px solid var(--accent);color:var(--accent)}
+main.art{max-width:1080px;padding-inline:clamp(28px,5vw,72px)}
+.art-main{min-width:0}
+.art-main .body p,.art-main .body li{font-size:17.5px;line-height:1.8}
+.art-main .body h2{font-size:clamp(30px,3.2vw,40px);margin:56px 0 16px}
+.art-main .body > p:first-child::first-letter{float:left;font-family:var(--f-display);font-size:86px;line-height:.82;padding:8px 12px 0 0;background:linear-gradient(135deg,#E4CC9E,#B89564 50%,#87683D);-webkit-background-clip:text;background-clip:text;color:transparent;-webkit-text-fill-color:transparent}
+.art-main .body > p:first-child{font-size:19.5px;color:var(--ink)}
+.glance-box{margin:8px 0 52px;border:1px solid rgba(184,149,100,.32);border-radius:22px;overflow:hidden;background:radial-gradient(ellipse 70% 120% at 0% 0%,rgba(184,149,100,.10),transparent 60%),var(--surface)}
+.gb-facts{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border-bottom:1px solid rgba(184,149,100,.22)}
+.gb-facts > div{padding:18px 24px;border-right:1px solid rgba(184,149,100,.16)}
+.gb-facts > div:last-child{border-right:0}
+.gb-facts span{display:block;font:500 10.5px var(--f-mono);letter-spacing:.14em;text-transform:uppercase;color:var(--accent);margin-bottom:6px}
+.gb-facts strong,.gb-facts a{font-family:var(--f-display);font-size:19px;font-weight:500;color:var(--ink);text-decoration:none}
+.gb-facts a:hover{color:var(--accent)}
+.gb-grid{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr)}
+.gb-grid > div{padding:30px 32px 34px}
+.gb-toc{border-left:1px solid rgba(184,149,100,.22);background:rgba(10,10,11,.35)}
+.gb-h{font:500 11px var(--f-mono);letter-spacing:.16em;text-transform:uppercase;color:var(--accent);margin:0 0 12px}
+.gb-sum > p.gb-lead{font-family:var(--f-display);font-size:22px;line-height:1.45;color:var(--ink);margin:0 0 26px}
+.gb-sum ul{list-style:none;margin:0;padding:0;display:grid;gap:10px}
+.gb-sum li{position:relative;padding-left:24px;font-size:15px;color:var(--muted)}
+.gb-sum li::before{content:"";position:absolute;left:0;top:.62em;width:12px;height:1px;background:#B89564}
+.gb-toc ol{list-style:none;margin:0 0 24px;padding:0;display:grid;gap:11px;counter-reset:t}
+.gb-toc li{counter-increment:t;font-size:14.5px;line-height:1.45}
+.gb-toc li a{color:var(--muted);text-decoration:none;display:grid;grid-template-columns:30px 1fr}
+.gb-toc li a::before{content:counter(t,decimal-leading-zero);font:11px var(--f-mono);color:var(--accent);padding-top:4px}
+.gb-toc li a:hover{color:var(--ink)}
+.toc-cta{display:inline-block;font-size:13px;font-weight:600;text-decoration:none;padding:10px 16px;border-radius:999px;border:1px solid var(--accent);color:var(--accent)}
 .toc-cta:hover{background:var(--accent);color:#0A0A0B}
-@media (max-width:960px){main.art{display:block;max-width:720px}.toc{display:none}}
+@media (max-width:860px){.gb-facts{grid-template-columns:1fr 1fr}.gb-facts > div:nth-child(2){border-right:0}.gb-facts > div:nth-child(-n+2){border-bottom:1px solid rgba(184,149,100,.16)}.gb-grid{grid-template-columns:1fr}.gb-toc{border-left:0;border-top:1px solid rgba(184,149,100,.22)}.gb-grid > div{padding:24px 22px}}
 header.ab-hero{padding:0}
 @media (max-width:960px){.ab-hero{min-height:0;background:linear-gradient(180deg,rgba(10,10,11,.55),rgba(10,10,11,.96) 70%),var(--ab-img,none) 70% center/cover no-repeat,#0A0A0B}}
 .cover{margin:0 0 30px}
@@ -181,6 +196,28 @@ header.ab-hero{padding:0}
 
 <main class="wrap art">
 <div class="art-main">
+  {% assign gsvc = site.services | where: "slug", page.related_service | first %}
+  <section class="glance-box" aria-label="At a glance">
+    <div class="gb-facts">
+      <div><span>Topic</span><strong>{{ page.category }}</strong></div>
+      <div><span>Reading time</span><strong>{{ page.read_time | default: "5 min read" }}</strong></div>
+      <div><span>Published</span><strong>{{ page.date | date: "%-d %B %Y" }}</strong></div>
+      <div><span>Related service</span>{% if gsvc %}<a href="{{ gsvc.url }}">{{ gsvc.title }}</a>{% else %}<a href="/services">All services</a>{% endif %}</div>
+    </div>
+    <div class="gb-grid">
+      <div class="gb-sum">
+        <p class="gb-h">In brief</p>
+        <p class="gb-lead">{{ page.card_summary | default: page.description }}</p>
+        {% assign kp = page.key_points | default: page.checklist %}{% if kp %}<p class="gb-h">Key points</p>
+        <ul>{% for k in kp limit: 4 %}<li>{{ k }}</li>{% endfor %}</ul>{% endif %}
+      </div>
+      <div class="gb-toc">
+        <p class="gb-h">In this article</p>
+        <ol id="toc-list"></ol>
+        <a class="toc-cta" href="/contact">Fill out the contact form</a>
+      </div>
+    </div>
+  </section>
   <div class="body">
 {{ content }}
   </div>
@@ -237,9 +274,8 @@ header.ab-hero{padding:0}
   </section>
   {% endif %}
 </div>
-<aside class="toc" aria-label="In this article"><div class="toc-in"><p class="toc-h">In this article</p><ol id="toc-list"></ol><a class="toc-cta" href="/contact">Fill out the contact form</a></div></aside>
 </main>
-<script>(function(){var l=document.getElementById('toc-list');if(!l)return;var hs=document.querySelectorAll('.body h2');if(!hs.length){document.querySelector('.toc').style.display='none';return;}hs.forEach(function(h,i){if(!h.id){h.id=(h.textContent||'').toLowerCase().replace(/[^a-z0-9\u00c0-\u024f]+/g,'-').replace(/^-|-$/g,'')||('s'+i);}var li=document.createElement('li'),a=document.createElement('a');a.href='#'+h.id;a.textContent=h.textContent;li.appendChild(a);l.appendChild(li);});})();</script>
+<script>(function(){var l=document.getElementById('toc-list');if(!l)return;var hs=document.querySelectorAll('.body h2');if(!hs.length){document.querySelector('.gb-toc').style.display='none';document.querySelector('.gb-grid').style.gridTemplateColumns='1fr';return;}hs.forEach(function(h,i){if(!h.id){h.id=(h.textContent||'').toLowerCase().replace(/[^a-z0-9\u00c0-\u024f]+/g,'-').replace(/^-|-$/g,'')||('s'+i);}var li=document.createElement('li'),a=document.createElement('a');a.href='#'+h.id;a.textContent=h.textContent;li.appendChild(a);l.appendChild(li);});})();</script>
 
 <footer>© Chrysaleon Search &amp; Content · <a href="/" style="color:inherit">Home</a> · <a href="/about" style="color:inherit">About Us</a> · <a href="/services" style="color:inherit">Services</a> · <a href="/blog/" style="color:inherit">Blog</a> · <a href="/contact" style="color:inherit">Contact Us</a></footer>
 </body>
