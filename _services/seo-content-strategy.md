@@ -2,6 +2,7 @@
 layout: service
 slug: seo-content-strategy
 order: 1
+banner_image: /assets/services/seo-content-strategy/banner.jpg
 hero_image: /assets/services/seo-content-strategy/hero.jpg
 cover: /assets/services/seo-content-strategy/card.jpg
 share_image: /assets/services/seo-content-strategy/cover.jpg

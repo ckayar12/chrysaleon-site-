@@ -2,6 +2,7 @@
 layout: service
 slug: website-restructuring-on-page-seo
 order: 5
+banner_image: /assets/services/website-restructuring-on-page-seo/banner.jpg
 hero_image: /assets/services/website-restructuring-on-page-seo/hero.jpg
 cover: /assets/services/website-restructuring-on-page-seo/card.jpg
 share_image: /assets/services/website-restructuring-on-page-seo/cover.jpg

@@ -2,6 +2,7 @@
 layout: service
 slug: multilingual-localization
 order: 4
+banner_image: /assets/services/multilingual-localization/banner.jpg
 hero_image: /assets/services/multilingual-localization/hero.jpg
 cover: /assets/services/multilingual-localization/card.jpg
 share_image: /assets/services/multilingual-localization/cover.jpg

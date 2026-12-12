@@ -2,6 +2,7 @@
 layout: service
 slug: social-content-graphics
 order: 6
+banner_image: /assets/services/social-content-graphics/banner.jpg
 hero_image: /assets/services/social-content-graphics/hero.jpg
 cover: /assets/services/social-content-graphics/card.jpg
 share_image: /assets/services/social-content-graphics/cover.jpg

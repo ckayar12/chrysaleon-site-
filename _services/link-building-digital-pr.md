@@ -2,6 +2,7 @@
 layout: service
 slug: link-building-digital-pr
 order: 2
+banner_image: /assets/services/link-building-digital-pr/banner.jpg
 hero_image: /assets/services/link-building-digital-pr/hero.jpg
 cover: /assets/services/link-building-digital-pr/card.jpg
 share_image: /assets/services/link-building-digital-pr/cover.jpg

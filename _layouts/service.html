@@ -1,8 +1,9 @@
 ---
 layout: page
 ---
-<header class="svc-hero">
-  <div>
+{% assign ban = page.banner_image | default: "/assets/pages/services-cover.jpg" %}
+<header class="ab-hero" style="--ab-img:url('{{ ban }}')">
+  <div class="ab-hero-in">
     <p class="crumbs"><a href="/">Home</a> / <a href="/services">Services</a> / {{ page.tag }}</p>
     <h1>{{ page.title }}</h1>
     <p class="lede">{{ page.intro }}</p>
@@ -11,7 +12,6 @@ layout: page
       <a class="btn" href="#included">What's included</a>
     </div>
   </div>
-  {% if page.hero_image %}<figure class="svc-art"><img src="{{ page.hero_image }}" alt="{{ page.title | escape }} service" width="1000" height="1000"></figure>{% endif %}
 </header>
 
 <section class="pg-sec svc-split">
