@@ -15,8 +15,8 @@
         <fieldset class="field">
           <legend>Services you're interested in</legend>
           <div class="chips-in">
-            {% for x in h.services.items %}<label><input type="checkbox" name="services" value="{{ x.title | escape }}"><span>{{ x.title }}</span></label>
-            {% endfor %}{% if h.services.extra.title %}<label><input type="checkbox" name="services" value="{{ h.services.extra.title | escape }}"><span>{{ h.services.extra.title }}</span></label>{% endif %}
+            {% assign form_svcs = site.services | sort: "order" %}{% for x in form_svcs %}<label><input type="checkbox" name="services" value="{{ x.title | escape }}"><span>{{ x.title }}</span></label>
+            {% endfor %}
           </div>
         </fieldset>
         <div class="row2">
