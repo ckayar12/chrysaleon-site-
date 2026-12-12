@@ -206,6 +206,45 @@ header.ab-hero{padding:0}
 .date{font:12px var(--f-mono);color:var(--muted)}
 .body blockquote{margin:28px 0;padding:4px 0 4px 20px;border-left:2px solid var(--accent);color:var(--muted);font-style:italic}
 .navl{display:flex;gap:20px;align-items:center;flex-wrap:wrap}.navl a{font-size:14px;text-decoration:none;color:var(--muted)}.navl a:hover{color:var(--ink)}.navl a.back{color:var(--ink)}@media (max-width:560px){.navl{gap:12px}.navl a{font-size:13px}}
+
+/* ivory reading paper below the cover */
+.paper{--surface:#FFFDF8;--ink:#1D1A16;--muted:#5F574B;--line:rgba(29,26,22,.12);--accent:#8A6A3B;background:#F5EFE4;color:var(--ink);margin-top:44px;padding:8px 0 1px;border-top:1px solid rgba(184,149,100,.35)}
+.paper .byline{border-bottom-color:rgba(29,26,22,.12)}
+.paper .share a,.paper .share button{color:#1D1A16;border-color:rgba(29,26,22,.18);background:#FFFDF8}
+.paper .share a:hover,.paper .share button:hover{border-color:#8A6A3B;color:#8A6A3B}
+.paper .art-main .body,.paper .art-main .body p,.paper .art-main .body li{color:#2B2721}
+.paper .art-main .body h2,.paper .art-main .body h3{color:#1D1A16}
+.paper .art-main .body a{color:#7A5C2E;text-decoration-color:rgba(138,106,59,.55)}
+.paper .art-main .body blockquote{border-left-color:#B89564}
+.paper .art-main .body blockquote p{color:#7A5C2E}
+.paper .art-main .body figcaption,.paper .art-main .body em.caption{color:#6B6356}
+.paper .art-main .body p > img,.paper .art-main .body figure img{border-color:rgba(29,26,22,.15)}
+.paper .takeaways{background:linear-gradient(135deg,rgba(184,149,100,.16),#FFFDF8 60%);border-color:rgba(138,106,59,.35)}
+.paper .takeaways li{color:#2B2721}
+.paper .takeaways li::before{border-color:#8A6A3B;background:rgba(184,149,100,.45)}
+.paper .check{background:#FFFDF8;border-color:rgba(29,26,22,.12)}
+.paper .faq-item{background:#FFFDF8;border-color:rgba(29,26,22,.12)}
+.paper .faq-item[open],.paper .faq-item:hover{border-color:rgba(138,106,59,.55)}
+.paper .faq-icon{border-color:#8A6A3B}.paper .faq-icon::before,.paper .faq-icon::after{background:#8A6A3B}
+.paper .faq-a p{border-top-color:rgba(29,26,22,.1)}
+.paper .rail-box{background:#FFFDF8;border-color:rgba(29,26,22,.12)}
+.paper .rail-h{border-bottom-color:rgba(138,106,59,.3)}
+.paper .latest a{color:#1D1A16}.paper .latest a:hover{color:#7A5C2E}
+.paper .rail .rel-svc{background:linear-gradient(135deg,rgba(184,149,100,.18),#FFFDF8 60%);border-color:rgba(138,106,59,.4)}
+.paper .rail .rel-svc a{color:#7A5C2E}
+.paper .art-end{border-color:rgba(29,26,22,.12)}
+.paper .tag{color:#7A5C2E;border-color:rgba(138,106,59,.45)}
+.paper .author{background:#FFFDF8;border-color:rgba(29,26,22,.12)}
+.paper .author a{color:#7A5C2E}
+.paper .keep{border-top-color:rgba(29,26,22,.12)}
+.paper .keep-h a{color:#7A5C2E}
+.paper .keep .rel-grid a{background:#FFFDF8;border-color:rgba(29,26,22,.12);color:#1D1A16}
+.paper .keep .rel-grid a:hover{border-color:#8A6A3B}
+.paper .keep .rel-grid img{border-bottom:1px solid rgba(29,26,22,.1)}
+.paper .cta-wrap .cta{--ink:#F1EDE4;--muted:#A39D91;background:radial-gradient(ellipse 60% 120% at 0% 50%,rgba(184,149,100,.22),transparent 60%),#0E0E10;border-color:rgba(184,149,100,.55);color:#F1EDE4}
+.paper .cta-wrap .cta h2{color:#F1EDE4}
+.paper .cta-wrap .cta p{color:#B9B2A6}
+.paper .cta-wrap .cta a{color:#0A0A0B}
 </style>
 
 <script type="application/ld+json">
@@ -232,6 +271,7 @@ header.ab-hero{padding:0}
   </div>
 </header>
 
+<div class="paper">
 {% assign rsvc = site.services | where: "slug", page.related_service | first %}
 {% capture share_url %}{{ site.url }}{{ page.url }}{% endcapture %}
 <main class="wrap art">
@@ -336,6 +376,7 @@ hs.forEach(function(h,i){if(!h.id){h.id=(h.textContent||'').toLowerCase().replac
 document.querySelectorAll('.copy-link').forEach(function(b){b.addEventListener('click',function(){try{navigator.clipboard.writeText(b.dataset.url);b.textContent='Copied';setTimeout(function(){b.textContent='Copy link'},1800);}catch(e){}});});
 })();</script>
 
+</div>
 <footer>© Chrysaleon Search &amp; Content · <a href="/" style="color:inherit">Home</a> · <a href="/about" style="color:inherit">About Us</a> · <a href="/services" style="color:inherit">Services</a> · <a href="/blog/" style="color:inherit">Blog</a> · <a href="/contact" style="color:inherit">Contact Us</a></footer>
 </body>
 </html>
