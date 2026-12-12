@@ -177,11 +177,30 @@ collections:
         fields:
           - { name: layout, widget: hidden, default: about }
           - { name: permalink, widget: hidden, default: /about }
+          - { name: cover_image, label: "Cover image (behind the heading)", widget: image, required: false }
+          - { name: eyebrow, label: "Small label", widget: string }
           - { name: title, label: "Heading (H1)", widget: string }
           - { name: meta_title, label: "Meta title", widget: string }
           - { name: description, label: "Meta description", widget: text }
           - { name: intro, label: "Intro", widget: text }
-          - { name: body, label: "Story", widget: markdown }
+          - { name: story_eyebrow, label: "Story label", widget: string }
+          - { name: story_heading, label: "Story heading", widget: string }
+          - { name: body, label: "Story text (first paragraph is shown large)", widget: markdown }
+          - name: facts
+            label: "Facts card"
+            widget: list
+            summary: "{{fields.label}}: {{fields.value}}"
+            fields:
+              - { name: label, label: Label, widget: string }
+              - { name: value, label: Value, widget: string }
+          - { name: pillars_heading, label: "Background heading", widget: string }
+          - name: pillars
+            label: "Background columns"
+            widget: list
+            summary: "{{fields.title}}"
+            fields:
+              - { name: title, label: Title, widget: string }
+              - { name: text, label: Text, widget: text }
           - { name: values_heading, label: "Principles heading", widget: string, required: false }
           - name: values
             label: "Principles (cards)"
@@ -190,14 +209,9 @@ collections:
             fields:
               - { name: title, label: Title, widget: string }
               - { name: text, label: Text, widget: text }
-          - { name: facts_heading, label: "Facts heading", widget: string, required: false }
-          - name: facts
-            label: "Facts"
-            widget: list
-            summary: "{{fields.label}}: {{fields.value}}"
-            fields:
-              - { name: label, label: Label, widget: string }
-              - { name: value, label: Value, widget: string }
+          - { name: industries_heading, label: "Sectors heading", widget: string, required: false }
+          - { name: industries, label: "Sectors", widget: list, required: false, field: { name: sector, label: Sector, widget: string } }
+          - { name: languages, label: "Languages", widget: list, required: false, field: { name: language, label: Language, widget: string } }
           - { name: cta_heading, label: "CTA heading", widget: string, required: false }
           - { name: cta_text, label: "CTA text", widget: text, required: false }
           - { name: cta_button, label: "CTA button", widget: string, required: false }

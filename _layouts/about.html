@@ -1,17 +1,45 @@
 ---
 layout: page
 ---
-<header class="pg-hero">
-  <p class="crumbs"><a href="/">Home</a> / About</p>
-  <h1>{{ page.title }}</h1>
-  <p class="lede">{{ page.intro }}</p>
+<header class="ab-hero"{% if page.cover_image %} style="--ab-img:url('{{ page.cover_image }}')"{% endif %}>
+  <div class="ab-hero-in">
+    <p class="crumbs"><a href="/">Home</a> / About Us</p>
+    <p class="eyebrow">{{ page.eyebrow }}</p>
+    <h1>{{ page.title }}</h1>
+    <p class="lede">{{ page.intro }}</p>
+    <div class="ctas" style="margin-top:28px">
+      <a class="btn primary" href="/contact">{{ page.cta_button | default: "Fill out the contact form" }}</a>
+      <a class="btn" href="/services">Explore the services</a>
+    </div>
+  </div>
 </header>
 
-<section class="pg-sec">
-  <div class="prose">
+<section class="pg-sec ab-story">
+  <div>
+    <p class="eyebrow">{{ page.story_eyebrow }}</p>
+    <h2>{{ page.story_heading }}</h2>
+    <div class="prose ab-prose">
 {{ content }}
+    </div>
+  </div>
+  {% if page.facts and page.facts.size > 0 %}
+  <div class="facts ab-facts">
+    {% for x in page.facts %}<div class="fact"><span>{{ x.label }}</span><strong>{{ x.value }}</strong></div>
+    {% endfor %}
+  </div>
+  {% endif %}
+</section>
+
+{% if page.pillars and page.pillars.size > 0 %}
+<section class="pg-sec">
+  <p class="eyebrow">Background</p>
+  <h2>{{ page.pillars_heading }}</h2>
+  <div class="ab-pillars">
+    {% for x in page.pillars %}<div class="ab-pillar"><b>{% if forloop.index < 10 %}0{% endif %}{{ forloop.index }}</b><h3>{{ x.title }}</h3><p>{{ x.text }}</p></div>
+    {% endfor %}
   </div>
 </section>
+{% endif %}
 
 {% if page.values and page.values.size > 0 %}
 <section class="pg-sec">
@@ -24,13 +52,17 @@ layout: page
 </section>
 {% endif %}
 
-{% if page.facts and page.facts.size > 0 %}
-<section class="pg-sec">
-  <p class="eyebrow">At a glance</p>
-  <h2>{{ page.facts_heading | default: "Chrysaleon in brief" }}</h2>
-  <div class="numsteps">
-    {% for x in page.facts %}<div class="st"><b>{{ x.label }}</b><h3>{{ x.value }}</h3></div>
-    {% endfor %}
+{% if page.industries and page.industries.size > 0 %}
+<section class="pg-sec ab-sectors">
+  <div>
+    <p class="eyebrow">Focus</p>
+    <h2>{{ page.industries_heading | default: "Sectors and languages" }}</h2>
+  </div>
+  <div class="ab-chips">
+    <p class="glance-h">Sectors</p>
+    <div>{% for i in page.industries %}<span>{{ i }}</span>{% endfor %}</div>
+    {% if page.languages %}<p class="glance-h" style="margin-top:18px">Languages</p>
+    <div>{% for l in page.languages %}<span>{{ l }}</span>{% endfor %}</div>{% endif %}
   </div>
 </section>
 {% endif %}
