@@ -91,11 +91,12 @@ background:linear-gradient(90deg,rgba(10,10,11,.97) 0%,rgba(10,10,11,.88) 38%,rg
 .ab-pillar b{font:500 13px var(--f-mono);color:var(--accent)}
 .ab-pillar h3{font-size:28px;margin:12px 0 10px}
 .ab-pillar p{color:var(--muted);margin:0;font-size:15.5px;line-height:1.65}
-.ab-sectors{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:56px;align-items:start}
-.ab-sectors h2{margin:10px 0 0}
-.ab-chips div{display:flex;flex-wrap:wrap;gap:10px}
+.ab-sectors h2{margin:10px 0 24px}
+.ab-chips{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:20px}
+.ab-grp{padding:26px 28px;border-radius:18px;border:1px solid var(--line);background:linear-gradient(180deg,rgba(184,149,100,.06),var(--surface) 60%)}
+.ab-grp > div{display:flex;flex-wrap:wrap;gap:10px}
 .ab-chips span{padding:10px 16px;border-radius:999px;border:1px solid var(--gold-line);font-size:14.5px;background:rgba(184,149,100,.06)}
-@media (max-width:960px){.ab-hero{min-height:0;background:linear-gradient(180deg,rgba(10,10,11,.55),rgba(10,10,11,.96) 70%),var(--ab-img,none) 70% center/cover no-repeat,#0A0A0B}.ab-story,.ab-sectors{grid-template-columns:1fr;gap:36px}.ab-facts{justify-self:center}.ab-pillars{grid-template-columns:1fr}.ab-pillar{border-left:0;border-top:1px solid var(--line)}.ab-pillar:first-child{border-top:0}}
+@media (max-width:960px){.ab-hero{min-height:0;background:linear-gradient(180deg,rgba(10,10,11,.55),rgba(10,10,11,.96) 70%),var(--ab-img,none) 70% center/cover no-repeat,#0A0A0B}.ab-story,.ab-chips{grid-template-columns:1fr;gap:20px}.ab-facts{justify-self:center}.ab-pillars{grid-template-columns:1fr}.ab-pillar{border-left:0;border-top:1px solid var(--line)}.ab-pillar:first-child{border-top:0}}
 .cta-band{margin:56px 0 72px;padding:40px;border-radius:20px;border:1px solid var(--accent);background:linear-gradient(135deg,rgba(184,149,100,.14),var(--surface) 60%);display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:24px}
 .cta-band h2{font-size:clamp(28px,3vw,38px);margin:0 0 8px}
 .cta-band p{color:var(--muted);margin:0;max-width:60ch}

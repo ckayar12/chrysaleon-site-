@@ -54,15 +54,11 @@ layout: page
 
 {% if page.industries and page.industries.size > 0 %}
 <section class="pg-sec ab-sectors">
-  <div>
-    <p class="eyebrow">Focus</p>
-    <h2>{{ page.industries_heading | default: "Sectors and languages" }}</h2>
-  </div>
+  <p class="eyebrow">Focus</p>
+  <h2>{{ page.industries_heading | default: "Sectors and languages" }}</h2>
   <div class="ab-chips">
-    <p class="glance-h">Sectors</p>
-    <div>{% for i in page.industries %}<span>{{ i }}</span>{% endfor %}</div>
-    {% if page.languages %}<p class="glance-h" style="margin-top:18px">Languages</p>
-    <div>{% for l in page.languages %}<span>{{ l }}</span>{% endfor %}</div>{% endif %}
+    <div class="ab-grp"><p class="glance-h">Sectors</p><div>{% for i in page.industries %}<span>{{ i }}</span>{% endfor %}</div></div>
+    {% if page.languages %}<div class="ab-grp"><p class="glance-h">Languages</p><div>{% for l in page.languages %}<span>{{ l }}</span>{% endfor %}</div></div>{% endif %}
   </div>
 </section>
 {% endif %}
