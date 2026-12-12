@@ -3,7 +3,7 @@ layout: service
 slug: seo-content-strategy
 order: 1
 hero_image: /assets/services/seo-content-strategy/hero.jpg
-cover: /assets/services/seo-content-strategy/cover.jpg
+cover: /assets/services/seo-content-strategy/card.jpg
 share_image: /assets/services/seo-content-strategy/cover.jpg
 tag: SEO
 title: SEO & Content Strategy

@@ -3,7 +3,7 @@ layout: service
 slug: ai-search-optimization
 order: 3
 hero_image: /assets/services/ai-search-optimization/hero.jpg
-cover: /assets/services/ai-search-optimization/cover.jpg
+cover: /assets/services/ai-search-optimization/card.jpg
 share_image: /assets/services/ai-search-optimization/cover.jpg
 tag: GEO
 title: AI Search Optimization

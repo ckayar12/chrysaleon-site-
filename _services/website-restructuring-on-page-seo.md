@@ -3,7 +3,7 @@ layout: service
 slug: website-restructuring-on-page-seo
 order: 5
 hero_image: /assets/services/website-restructuring-on-page-seo/hero.jpg
-cover: /assets/services/website-restructuring-on-page-seo/cover.jpg
+cover: /assets/services/website-restructuring-on-page-seo/card.jpg
 share_image: /assets/services/website-restructuring-on-page-seo/cover.jpg
 tag: Web
 title: Website Restructuring & On-Page SEO
