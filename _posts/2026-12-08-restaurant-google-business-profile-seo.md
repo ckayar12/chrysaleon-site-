@@ -36,7 +36,7 @@ faq:
 cta_heading: "Ready for a profile that books tables?"
 cta_text: "Chrysaleon builds Google Business Profiles, menu content and local search plans for restaurants and hospitality groups. Fill out the contact form with your restaurant's name and locations to receive a first review of your profile."
 cta_button: "Request a profile review"
-related_service: "social-content-graphics"
+related_service: "local-seo"
 related_articles:
   - "boutique-hotel-seo-direct-bookings"
   - "content-gap-analysis"
@@ -88,7 +88,7 @@ Reviews influence both ranking and choice. Diners read the rating, the number of
 
 Posts keep the profile active and give diners a reason to choose you this week. Publish a short post with a strong photograph for each new menu, chef's special, holiday set menu, live music night or private dining package. Event and offer posts carry dates and buttons, which turn interest straight into a booking or a call.
 
-Ready-made [social content and graphics](/services/social-content-graphics) keep posts flowing each week with on-brand photos and captions.
+Ready-made [social media content](/services/social-media-content) keeps posts flowing each week with on-brand photos and captions.
 
 A weekly rhythm works well for most restaurants, with extra posts around holidays and local events.
 

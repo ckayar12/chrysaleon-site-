@@ -1,17 +1,19 @@
 ---
 layout: service
-slug: social-content-graphics
-order: 6
-banner_image: /assets/services/social-content-graphics/banner.jpg
-hero_image: /assets/services/social-content-graphics/hero.jpg
-cover: /assets/services/social-content-graphics/card.jpg
-share_image: /assets/services/social-content-graphics/cover.jpg
+slug: social-media-content
+order: 10
+group: Add-on
+banner_image: /assets/services/social-media-content/banner.jpg
+cover: /assets/services/social-media-content/card.jpg
+share_image: /assets/services/social-media-content/cover.jpg
 tag: Add-on
-title: Social Content & Graphics
-meta_title: Social Content & Graphics for SEO Campaigns | Chrysaleon
+title: Social Media Content
+meta_title: Social Media Content for SEO Campaigns | Chrysaleon
 description: Pinterest pins, Google Business Profile posts and LinkedIn and Instagram visuals designed to carry your articles further and bring visitors back to your website.
 summary: Pinterest pins, Google Business Profile posts and LinkedIn and Instagram visuals that carry your articles further and bring visitors back to your website.
 intro: 'An add-on to search and content programmes: Pinterest pins, Google Business Profile posts and LinkedIn and Instagram visuals that carry each article further and bring visitors back to your website.'
+redirect_from:
+- /services/social-content-graphics
 included_heading: What the add-on covers
 included:
 - title: Pinterest pins

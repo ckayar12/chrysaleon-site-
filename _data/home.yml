@@ -38,7 +38,7 @@ services:
     - Content gap analysis
     - Article programmes and internal linking
     full_width: false
-    link: /services/seo-content-strategy
+    link: /services/seo-audit-strategy
   - tag: LINKS & PR
     title: Link building & digital PR
     text: Features and links from relevant publications, design and industry media and curated directories, plus updates to outdated mentions so they point to your own website.
@@ -47,7 +47,7 @@ services:
     - Industry directories and listings
     - Brand mention and source link corrections
     full_width: false
-    link: /services/link-building-digital-pr
+    link: /services/link-building
   - tag: GEO
     title: AI search optimization
     text: Pages structured for AI assistants and answer engines to quote, with clear entities, precise answers, FAQ sections and specification-level detail.
@@ -65,7 +65,7 @@ services:
     - Multilingual keyword research
     - Publish-ready Arabic and Turkish files
     full_width: false
-    link: /services/multilingual-localization
+    link: /services/international-seo-localization
   - tag: WEB
     title: Website restructuring & on-page SEO
     text: Post-launch restructuring of your pages for search and readability, from information architecture and heading hierarchy to page templates, meta data, schema and internal links, implemented page by page alongside your developers.
@@ -75,7 +75,7 @@ services:
     - Meta data and schema markup
     - Post-launch SEO fixes and page rewrites
     full_width: true
-    link: /services/website-restructuring-on-page-seo
+    link: /services/technical-on-page-seo
   extra:
     label: Also available
     title: Social content & graphics
@@ -85,7 +85,7 @@ services:
     - Google Business Profile
     - LinkedIn
     - Instagram
-    link: /services/social-content-graphics
+    link: /services/social-media-content
   card_link_text: Explore the service →
 industries:
   eyebrow: Industries

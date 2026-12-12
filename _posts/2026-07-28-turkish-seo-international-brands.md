@@ -35,7 +35,7 @@ faq:
 cta_heading: "Enter Türkiye with a site that speaks Turkish"
 cta_text: "Chrysaleon builds Turkish SEO and localization programmes for international brands, with native Turkish copy, local keyword research and links from Turkish media. Fill out the contact form with your website and launch plans to receive a Türkiye market review."
 cta_button: "Request a Türkiye market review"
-related_service: "multilingual-localization"
+related_service: "international-seo-localization"
 related_articles:
   - "turkish-brands-gulf-seo"
   - "arabic-website-localization-seo"
@@ -57,7 +57,7 @@ Translated keywords rarely match how Turkish users search. Turkish is an aggluti
 
 Native Turkish writers rebuild the message for Turkish readers: sentence order, tone, idioms and calls to action. Turkish sentences end with the verb, so headlines and buttons written as direct translations often read awkwardly. Keep every Turkish character intact in the content, and localize proper nouns into their Turkish forms, such as Kopenhag and Londra.
 
-For brands without an in-house Turkish team, [Turkish localization](/services/multilingual-localization) by a native writer covers copy, metadata and alt texts in one pass.
+For brands without an in-house Turkish team, [Turkish localization](/services/international-seo-localization) by a native writer covers copy, metadata and alt texts in one pass.
 
 Choose the level of formality to match the brand: the respectful siz form suits most premium and professional brands.
 

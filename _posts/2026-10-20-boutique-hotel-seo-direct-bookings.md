@@ -35,7 +35,7 @@ faq:
 cta_heading: "Fill more rooms through your own website"
 cta_text: "Chrysaleon plans search strategy, room and destination content and multilingual pages for boutique hotels and hospitality groups. Fill out the contact form with your hotel's website and main source markets to receive a direct-booking search review."
 cta_button: "Request a hotel search review"
-related_service: "seo-content-strategy"
+related_service: "local-seo"
 related_articles:
   - "restaurant-google-business-profile-seo"
   - "luxury-real-estate-seo"
@@ -54,7 +54,7 @@ Experience pages work the same way. A rooftop restaurant, a hammam, a private be
 
 Travellers research a destination long before they choose a room. Destination guides capture that research and introduce the hotel at the right moment. Write them around real questions: the best neighbourhoods to stay in, how to reach the hotel from the airport, what to do in the area in each season, where to eat nearby, which day trips suit families or couples.
 
-A structured [SEO and content strategy](/services/seo-content-strategy) maps each destination guide to the room and offer pages it should feed.
+A structured [local SEO](/services/local-seo) plan connects each destination guide to the room and offer pages it should feed.
 
 Each guide links to the relevant room, offer or experience page, so a reader planning a romantic weekend lands on the suite and the dinner package that match.
 

@@ -35,7 +35,7 @@ faq:
 cta_heading: "Launch an Arabic website built to rank"
 cta_text: "Chrysaleon writes and localizes Arabic, English and Turkish websites with native keyword research, localized meta data and publish-ready files. Fill out the contact form with your website and the Gulf markets you want to reach for a localization plan."
 cta_button: "Plan my Arabic website"
-related_service: "multilingual-localization"
+related_service: "international-seo-localization"
 related_articles:
   - "turkish-brands-gulf-seo"
   - "turkish-seo-international-brands"
@@ -55,7 +55,7 @@ Translated keyword lists miss the way Gulf users search. Arabic queries for the 
 
 Native Arabic writing follows its own rhythm. Sentences run longer, connectors carry the argument, and persuasion relies on credibility and respect. Brief native writers with the keyword map, the audience and the purpose of each page, and let them rewrite headlines and calls to action from scratch.
 
-Brands entering the Gulf without native writers in-house can commission [native Arabic localization](/services/multilingual-localization), with keyword research, metadata and alt texts delivered ready to publish.
+Brands entering the Gulf without native writers in-house can commission [native Arabic localization](/services/international-seo-localization), with keyword research, metadata and alt texts delivered ready to publish.
 
 Modern Standard Arabic suits most business pages, with a light Gulf register in headlines and buttons. Keep brand names, product names and place names identical across the site, and decide once whether each brand name appears in Arabic script, Latin script or both.
 

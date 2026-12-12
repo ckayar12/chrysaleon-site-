@@ -91,7 +91,7 @@ layout: null
     </div>
     {% assign hs = site.services | sort: "order" %}
     <div class="hsvc">
-      {% for x in hs %}
+      {% for x in hs %}{% if x.group == "Add-on" %}{% continue %}{% endif %}
       <a class="hsvc-card" href="{{ x.url }}">
         {% if x.cover %}<img src="{{ x.cover }}" alt="{{ x.title | escape }}" loading="lazy" width="1600" height="900">{% endif %}
         <div class="hsvc-in">
@@ -103,6 +103,13 @@ layout: null
       </a>
       {% endfor %}
     </div>
+    {% for x in hs %}{% if x.group == "Add-on" %}
+    <a class="addon-strip" href="{{ x.url }}">
+      {% if x.cover %}<img src="{{ x.cover }}" alt="{{ x.title | escape }}" loading="lazy" width="1600" height="900">{% endif %}
+      <div><p class="eyebrow">Also available</p><h3>{{ x.title }}</h3><p>{{ x.summary }}</p></div>
+      <span class="hsvc-more">Explore the add-on →</span>
+    </a>
+    {% endif %}{% endfor %}
   </section>
 
   <section id="industries">

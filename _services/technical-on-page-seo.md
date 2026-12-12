@@ -1,36 +1,38 @@
 ---
 layout: service
-slug: website-restructuring-on-page-seo
-order: 5
-banner_image: /assets/services/website-restructuring-on-page-seo/banner.jpg
-hero_image: /assets/services/website-restructuring-on-page-seo/hero.jpg
-cover: /assets/services/website-restructuring-on-page-seo/card.jpg
-share_image: /assets/services/website-restructuring-on-page-seo/cover.jpg
-tag: Web
-title: Website Restructuring & On-Page SEO
-meta_title: Website Restructuring & On-Page SEO Services | Chrysaleon
-description: 'Post-launch website restructuring and on-page SEO: information architecture, heading hierarchy, page templates, metadata, schema, internal links and redirects, implemented with your developers.'
-summary: Post-launch restructuring of your pages for search and readability, from information architecture and heading hierarchy to templates, metadata, schema and internal links.
-intro: 'A post-launch restructuring that keeps your design and rebuilds the foundations beneath it: architecture, headings, templates, metadata, schema and internal links, implemented page by page alongside your developers.'
+slug: technical-on-page-seo
+order: 2
+group: SEO
+banner_image: /assets/services/technical-on-page-seo/banner.jpg
+cover: /assets/services/technical-on-page-seo/card.jpg
+share_image: /assets/services/technical-on-page-seo/cover.jpg
+tag: Technical
+title: Technical & On-Page SEO
+meta_title: Technical & On-Page SEO Services | Chrysaleon
+description: 'Technical and on-page SEO for premium brands: site architecture, indexing, page speed, heading hierarchy, metadata, schema, internal links and redirects, implemented with your developers.'
+summary: Architecture, indexing, speed, headings, metadata, schema and internal links, set up so search engines read every page clearly.
+intro: 'The technical and on-page foundations that let search engines read your website: architecture, indexing, speed, headings, metadata, schema and internal links, implemented page by page alongside your developers.'
+redirect_from:
+- /services/website-restructuring-on-page-seo
 included_heading: What the service covers
 included:
 - title: Site architecture
   text: Navigation and page hierarchy planned from the keyword map, with every key page within three clicks.
-- title: URL & redirect planning
-  text: Clean URLs and a complete 301 redirect map that protects existing rankings.
-- title: Heading hierarchy
-  text: One H1 per page and logical H2 and H3 structure, separated from visual styling.
-- title: Template specifications
-  text: Fields for metadata, canonical tags, Open Graph images, alt texts and related links.
+- title: Indexing & crawl control
+  text: Robots rules, XML sitemaps, canonical tags and noindex settings that guide search engines to the right pages.
+- title: Page speed & Core Web Vitals
+  text: Image, script and template improvements prioritised for the pages that bring enquiries.
+- title: Headings & metadata
+  text: One H1 per page, a logical H2 and H3 structure, and meta titles and descriptions written to the keyword map.
 - title: Schema markup
   text: Organization, Service, Article, FAQ and Product schema matched to each template.
-- title: Page rewrites & fixes
-  text: Thin, duplicate and outdated pages rewritten or merged, plus post-launch SEO fixes.
+- title: Redirects & restructuring
+  text: Clean URLs, complete 301 redirect maps and post-launch restructuring that protects existing rankings.
 deliverables:
 - Crawl and traffic baseline
-- Keyword-to-page map
-- New site architecture diagram
-- URL list and redirect map
+- Technical issue log with priorities
+- Architecture and URL plan
+- Redirect map
 - Template specifications for developers
 - Schema requirements per template
 - Post-launch QA report
@@ -51,8 +53,8 @@ steps:
 - title: Monitor
   text: Rankings and errors tracked for eight weeks.
 faq:
-- question: Will restructuring hurt my rankings?
-  answer: A planned restructuring with a complete redirect map and matched content protects existing rankings, and the clearer structure usually lifts them.
+- question: Will technical changes affect my rankings?
+  answer: Planned changes with a complete redirect map and matched content protect existing rankings, and a clearer structure usually lifts them.
 - question: Do you build the website?
   answer: The service covers SEO planning, specifications, content and checks. Your developers implement the changes, with close support throughout.
 - question: Which platforms do you work with?

@@ -35,7 +35,7 @@ faq:
 cta_heading: "Reach buyers while they are still researching"
 cta_text: "Chrysaleon plans search strategy and writes project, community and buyer-guide content for luxury developers and agencies in English, Arabic and Turkish. Fill out the contact form with your website and target buyer markets to receive a content plan."
 cta_button: "Request a property content plan"
-related_service: "seo-content-strategy"
+related_service: "seo-content-writing"
 related_articles:
   - "arabic-website-localization-seo"
   - "content-gap-analysis"
@@ -89,4 +89,4 @@ Coverage in property, design, business and lifestyle publications raises a devel
 Connect enquiry forms and calls to analytics, so every lead carries its landing page and language. Monthly reports reveal which projects, guides and markets generate qualified buyers, and where new content will bring the strongest return.
 
 
-A long-term [SEO strategy](/services/seo-content-strategy) ties project pages, guides and press coverage into one plan measured against qualified enquiries.
+Long-term [SEO content writing](/services/seo-content-writing) ties project pages, guides and press coverage into one programme measured against qualified enquiries.

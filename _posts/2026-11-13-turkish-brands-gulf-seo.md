@@ -34,7 +34,7 @@ faq:
 cta_heading: "Planning your move into the Gulf?"
 cta_text: "Chrysaleon builds Gulf SEO and localization programmes for Turkish brands, in Arabic, English and Turkish. Fill out the contact form with your website and the markets you want to reach, and expect a first assessment within two working days."
 cta_button: "Fill out the contact form"
-related_service: "multilingual-localization"
+related_service: "international-seo-localization"
 related_articles:
   - "arabic-website-localization-seo"
   - "turkish-seo-international-brands"
@@ -77,7 +77,7 @@ A dedicated guide explains [Arabic keyword research and native writing](/blog/ar
 
 Localization covers far more than language. Gulf buyers judge credibility within seconds, and the details they check are practical ones.
 
-Native [multilingual localization](/services/multilingual-localization) covers Arabic, English and Turkish copy, metadata and alt texts for each Gulf market.
+Native [multilingual localization](/services/international-seo-localization) covers Arabic, English and Turkish copy, metadata and alt texts for each Gulf market.
 
 - Show prices in SAR, AED or QAR, and use local phone numbers with WhatsApp contact, which Gulf customers expect for first enquiries.
 - Rewrite headlines, product descriptions and calls to action natively, in the register each market prefers, instead of translating the Turkish sentence structure.

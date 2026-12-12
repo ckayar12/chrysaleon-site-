@@ -1,13 +1,24 @@
 services_hub:
-  meta_title: SEO, Content, Link Building & Localization Services | Chrysaleon
-  description: 'Chrysaleon services: SEO and content strategy, link building and digital PR, AI search optimization, Arabic, English and Turkish localization, and website restructuring.'
+  meta_title: SEO, Content & Digital PR Services | Chrysaleon
+  description: 'Chrysaleon services: SEO audits, technical and local SEO, content strategy and SEO content writing, international SEO and localization, digital PR, link building and AI search optimization.'
   heading: Services for brands that want to lead search
-  intro: Strategy, content, links, AI visibility and native localization in English, Arabic and Turkish, each available as a single deliverable or combined into a full programme.
+  intro: SEO, content and digital PR in English, Arabic and Turkish, each service available on its own or combined into a full programme.
   cta_heading: Not sure where to start?
   cta_text: Fill out the contact form with your website and goals, and receive a recommendation for the services that fit.
   cta_button: Fill out the contact form
   cover_image: /assets/pages/services-cover.jpg
   eyebrow: Services
+  groups:
+  - name: SEO
+    heading: Search foundations
+    intro: Audits, technical and on-page work, and local visibility that give every page a fair chance to rank.
+  - name: Content
+    heading: Content that ranks
+    intro: Strategy, writing and localization that turn your expertise into pages buyers find and trust.
+  - name: Digital PR & Authority
+    heading: Authority and reputation
+    intro: Media coverage, relevant links and AI search visibility that build trust with buyers and search engines.
+  addon_label: Also available
 blog_hub:
   meta_title: SEO, Content and Localization Insights | Chrysaleon Blog
   description: Guides on SEO, AI search, link building, website restructuring and Arabic, English and Turkish localization for premium brands.

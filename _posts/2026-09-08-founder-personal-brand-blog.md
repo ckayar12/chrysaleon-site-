@@ -35,7 +35,7 @@ faq:
 cta_heading: "Give your ideas a permanent home"
 cta_text: "Chrysaleon plans and writes long-form personal brand articles for founders and entrepreneurs, from topic strategy and interviews to search-ready publishing. Fill out the contact form with your name, companies and goals to start a founder content plan."
 cta_button: "Start a founder content plan"
-related_service: "seo-content-strategy"
+related_service: "content-strategy"
 related_articles:
   - "ai-search-visibility-luxury-brands"
   - "content-gap-analysis"
@@ -70,7 +70,7 @@ Add Person schema to the About page with the founder's name, roles, companies an
 
 Consistency builds both audience and search authority. Two well-researched articles a month outperform a burst of short posts followed by silence. Plan a quarterly calendar across the pillars, and interview the founder once a month to gather material for the next set of articles.
 
-A planned [content strategy](/services/seo-content-strategy) keeps the calendar full, with topics chosen for search demand and the founder's expertise.
+A planned [content strategy](/services/content-strategy) keeps the calendar full, with topics chosen for search demand and the founder's expertise.
 
 ![founder article workflow](/assets/blog/founder-personal-brand-blog/image-2.jpg)
 

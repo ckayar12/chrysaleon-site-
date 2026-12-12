@@ -1,19 +1,23 @@
 ---
 layout: service
-slug: multilingual-localization
-order: 4
-banner_image: /assets/services/multilingual-localization/banner.jpg
-hero_image: /assets/services/multilingual-localization/hero.jpg
-cover: /assets/services/multilingual-localization/card.jpg
-share_image: /assets/services/multilingual-localization/cover.jpg
+slug: international-seo-localization
+order: 6
+group: Content
+banner_image: /assets/services/international-seo-localization/banner.jpg
+cover: /assets/services/international-seo-localization/card.jpg
+share_image: /assets/services/international-seo-localization/cover.jpg
 tag: EN · AR · TR
-title: Multilingual Localization
-meta_title: Arabic, English & Turkish Website Localization | Chrysaleon
-description: Native Arabic, English and Turkish website and blog localization with multilingual keyword research, localized metadata, alt texts and internal links, delivered ready to publish.
-summary: A native version for each market, written in its own register, with localized meta titles, image alt texts and internal links, delivered ready to publish.
-intro: Native versions of your website and blog in Arabic, English and Turkish, each written for its own market, researched for its own keywords and delivered ready to publish.
+title: International SEO & Localization
+meta_title: International SEO & Website Localization | Chrysaleon
+description: 'International SEO and native website localization in Arabic, English and Turkish: market keyword research, hreflang and site structure, plus localized pages, metadata and alt texts.'
+summary: Market-by-market keyword research, hreflang and site structure, with native Arabic, English and Turkish versions of every page.
+intro: 'Rank in every market you enter: international site structure and hreflang, keyword research for each country, and native Arabic, English and Turkish versions written for each audience.'
+redirect_from:
+- /services/multilingual-localization
 included_heading: What the service covers
 included:
+- title: International site structure
+  text: Country and language folders, hreflang tags and language switchers planned so each version ranks in its own market.
 - title: Multilingual keyword research
   text: Keyword research per language and market, including spelling variants and local vocabulary.
 - title: Native website localization
@@ -22,8 +26,6 @@ included:
   text: Articles adapted with local examples, terminology and internal links.
 - title: Localized metadata
   text: Meta titles, descriptions, captions and alt texts written in each language.
-- title: Hreflang & structure guidance
-  text: Language folder structure, hreflang setup and language switcher recommendations.
 - title: Quality review
   text: Native proofreading and consistency checks for names, terms and formatting.
 deliverables:
@@ -58,7 +60,7 @@ faq:
   answer: Yes. Existing articles are adapted with local keywords, examples and internal links, and can be refreshed for the new market at the same time.
 - question: In which format do files arrive?
   answer: Publish-ready Word documents per page, with metadata, captions and alt texts included, or direct entry into your CMS on request.
-cta_heading: Speak natively in every market
+cta_heading: Rank natively in every market
 cta_text: Fill out the contact form with your website and target languages to receive a localization plan.
 cta_button: Request a localization plan
 related_articles:
@@ -66,6 +68,10 @@ related_articles:
 - turkish-seo-international-brands
 - turkish-brands-gulf-seo
 ---
+## One website, many markets
+
+International rankings start with structure. Language and country folders, hreflang tags and a clear language switcher tell search engines which version to show in each market, so your Arabic, English and Turkish pages each rank where they belong.
+
 ## Localization, written natively
 
 Each language version is written by a native writer for readers in that market, with its own rhythm, register and calls to action. Proper nouns, prices, contact details and examples change with the market, so every page reads as if it began in that language.

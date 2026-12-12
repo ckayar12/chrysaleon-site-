@@ -73,7 +73,7 @@ collections:
         fields:
           - { name: question, label: Question, widget: string }
           - { name: answer, label: Answer, widget: text }
-      - { name: related_service, label: "Related service (slug)", widget: select, required: false, options: ["seo-content-strategy","link-building-digital-pr","ai-search-optimization","multilingual-localization","website-restructuring-on-page-seo","social-content-graphics"] }
+      - { name: related_service, label: "Related service (slug)", widget: select, required: false, options: ["seo-audit-strategy","technical-on-page-seo","local-seo","content-strategy","seo-content-writing","international-seo-localization","digital-pr","link-building","ai-search-optimization","social-media-content"] }
       - { name: related_articles, label: "Related articles (slugs, up to 2)", widget: list, required: false, field: { name: slug, label: "Article slug", widget: string } }
       - { name: cta_heading, label: "Closing CTA heading", widget: string, required: false, hint: "Vary this per article." }
       - { name: cta_text, label: "Closing CTA text", widget: text, required: false }
@@ -96,9 +96,9 @@ collections:
       - { name: title, label: "Service name (H1)", widget: string }
       - { name: slug, label: "URL slug", widget: string, hint: "Becomes chrysaleon.com/services/<slug>. Do not change it after publishing." }
       - { name: order, label: "Order in lists", widget: number, value_type: int }
+      - { name: group, label: "Group", widget: select, options: ["SEO","Content","Digital PR & Authority","Add-on"] }
       - { name: tag, label: "Short tag", widget: string }
       - { name: banner_image, label: "Top cover image", widget: image, required: false }
-      - { name: hero_image, label: "Hero artwork (square, beside the heading)", widget: image, required: false }
       - { name: cover, label: "Card image (16:9, Services page)", widget: image, required: false }
       - { name: share_image, label: "Social sharing image", widget: image, required: false }
       - { name: meta_title, label: "Meta title", widget: string }
@@ -159,6 +159,8 @@ collections:
             fields:
               - { name: cover_image, label: "Cover image", widget: image, required: false }
               - { name: eyebrow, label: "Small label", widget: string, required: false }
+              - { name: groups, label: "Service groups", widget: list, required: false, fields: [{ name: name, label: "Group name (must match the Group on each service)", widget: string }, { name: heading, label: "Heading", widget: string }, { name: intro, label: "Intro", widget: text }] }
+              - { name: addon_label, label: "Add-on label", widget: string, required: false }
               - { name: meta_title, label: "Meta title", widget: string }
               - { name: description, label: "Meta description", widget: text }
               - { name: heading, label: "Heading (H1)", widget: string }

@@ -36,7 +36,7 @@ faq:
 cta_heading: "Take your next launch to the design press"
 cta_text: "Chrysaleon plans design media outreach, press kits and link follow-up for furniture, lighting, material and hospitality brands across Europe, the Gulf and Türkiye. Fill out the contact form with your brand and your next launch to receive an outreach plan."
 cta_button: "Plan my design media outreach"
-related_service: "link-building-digital-pr"
+related_service: "digital-pr"
 related_articles:
   - "ai-search-visibility-luxury-brands"
   - "boutique-hotel-seo-direct-bookings"
@@ -98,7 +98,7 @@ Design awards, material libraries and curated designer directories add credible,
 
 Coverage only builds search authority when it links to your website. After each feature, check whether the article links to the brand, and to the right page.
 
-Ongoing [digital PR and link building](/services/link-building-digital-pr) programmes handle outreach, press kits and mention corrections across each launch.
+Ongoing [digital PR](/services/digital-pr) and link building programmes handle outreach, press kits and mention corrections across each launch.
 
 - Ask editors to add a link where the brand is named without one, offering the exact product or collection page.
 - Request updates where an article links to a retailer, a distributor or an outdated page.
