@@ -92,7 +92,7 @@ layout: null
     {% assign hs = site.services | sort: "order" %}
     <div class="hsvc">
       {% for x in hs %}
-      <a class="hsvc-card{% if forloop.index > 4 %} hsvc-wide{% endif %}" href="{{ x.url }}">
+      <a class="hsvc-card" href="{{ x.url }}">
         {% if x.cover %}<img src="{{ x.cover }}" alt="{{ x.title | escape }}" loading="lazy" width="1600" height="900">{% endif %}
         <div class="hsvc-in">
           <span class="hsvc-tag">{{ x.tag }}</span>
