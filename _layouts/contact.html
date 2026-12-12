@@ -12,7 +12,7 @@ layout: page
     <div class="contact">
       {% if page.details and page.details.size > 0 %}
       <div class="facts" style="position:relative">
-        {% for x in page.details %}<div class="fact"><span>{{ x.label }}</span><strong>{{ x.value }}</strong></div>
+        {% for x in page.details %}<div class="fact"><span>{{ x.label }}</span><strong>{% if x.value contains "@" %}<a href="mailto:{{ x.value }}" style="color:inherit;text-decoration:none">{{ x.value }}</a>{% else %}{{ x.value }}{% endif %}</strong></div>
         {% endfor %}
       </div>
       {% endif %}

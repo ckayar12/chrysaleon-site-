@@ -405,3 +405,4 @@ collections:
             collapsed: true
             fields:
               - { name: tagline, label: "Tagline", widget: string }
+              - { name: email, label: "Email shown in the footer", widget: string, required: false }
