@@ -107,18 +107,6 @@ layout: null
       </div>
     </div>
     {% endfor %}
-    {% for x in hs %}{% if x.group == "Add-on" %}{% continue %}{% endif %}
-      <a class="hsvc-card" href="{{ x.url }}">
-        {% if x.cover %}<img src="{{ x.cover }}" alt="{{ x.title | escape }}" loading="lazy" width="1600" height="900">{% endif %}
-        <div class="hsvc-in">
-          <span class="hsvc-tag">{{ x.tag }}</span>
-          <h3>{{ x.title }}</h3>
-          <p>{{ x.summary | truncatewords: 16, "…" }}</p>
-          <span class="hsvc-more">{{ h.services.card_link_text | default: "Explore the service →" }}</span>
-        </div>
-      </a>
-      {% endfor %}
-    </div>
     {% for x in hs %}{% if x.group == "Add-on" %}
     <a class="addon-strip" href="{{ x.url }}">
       {% if x.cover %}<img src="{{ x.cover }}" alt="{{ x.title | escape }}" loading="lazy" width="1600" height="900">{% endif %}
