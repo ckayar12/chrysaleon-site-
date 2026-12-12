@@ -348,23 +348,18 @@ nav{padding-block:16px}
 .hsvc-wide .hsvc-in{justify-content:center;padding:28px 30px}
 @media (max-width:1100px){.hsvc{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media (max-width:640px){.hsvc{grid-template-columns:1fr}.hsvc-wide{grid-column:auto;flex-direction:column}.hsvc-wide img{width:100%;aspect-ratio:16/10;border-right:0;border-bottom:1px solid rgba(184,149,100,.2)}}
-.work-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px}
-.wk{position:relative;display:flex;flex-direction:column;gap:18px;padding:30px 32px 30px;border-radius:22px;border:1px solid var(--line);background:linear-gradient(160deg,rgba(184,149,100,.08),rgba(19,19,21,.92) 45%);transition:border-color .25s,transform .25s}
-.wk::before{content:"";position:absolute;left:32px;right:32px;top:-1px;height:1px;background:var(--gold-grad);opacity:.55}
-.wk:hover{border-color:rgba(184,149,100,.6);transform:translateY(-2px)}
-.wk-top{display:flex;align-items:center;gap:14px}
-.wk-num{font-family:var(--f-display);font-style:italic;font-size:30px;line-height:1;background:var(--gold-grad);-webkit-background-clip:text;background-clip:text;color:transparent}
-.wk-who{margin:0;font:500 11px/1.5 var(--f-mono);letter-spacing:.1em;text-transform:uppercase;color:var(--accent)}
-.wk h3{font-size:clamp(22px,2vw,27px);line-height:1.2;font-weight:500;color:var(--ink);margin:0 0 10px}
-.wk-body p{font-family:"Source Serif 4",Georgia,serif;font-size:15.5px;line-height:1.7;color:#B9B2A6;margin:0}
-.wk-tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}
+.work-grid{display:grid;grid-template-columns:1fr;gap:18px}
+.wk{position:relative;display:grid;grid-template-columns:minmax(0,4fr) minmax(0,8fr);gap:40px;align-items:center;padding:34px 40px;border-radius:22px;border:1px solid var(--line);background:radial-gradient(ellipse 50% 120% at 0% 0%,rgba(184,149,100,.10),transparent 60%),linear-gradient(180deg,rgba(20,19,18,.92),rgba(12,12,13,.92));transition:border-color .25s}
+.wk::before{content:"";position:absolute;left:40px;right:40px;top:-1px;height:1px;background:var(--gold-grad);opacity:.5}
+.wk:hover{border-color:rgba(184,149,100,.55)}
+.wk-top{display:flex;flex-direction:column;align-items:flex-start;gap:14px}
+.wk-num{font-family:var(--f-display);font-style:italic;font-size:52px;line-height:1;background:var(--gold-grad);-webkit-background-clip:text;background-clip:text;color:transparent}
+.wk-who{margin:0;font:500 11px/1.6 var(--f-mono);letter-spacing:.1em;text-transform:uppercase;color:var(--accent);max-width:28ch}
+.wk h3{font-size:clamp(22px,2.2vw,28px);line-height:1.2;font-weight:500;color:var(--ink);margin:0 0 10px}
+.wk-body p{font-family:"Source Serif 4",Georgia,serif;font-size:16px;line-height:1.7;color:#B9B2A6;margin:0}
+.wk-tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
 .wk-tags span{font:500 11px var(--f-mono);letter-spacing:.06em;text-transform:uppercase;color:#D9BE8E;border:1px solid rgba(184,149,100,.35);border-radius:999px;padding:6px 12px;background:rgba(184,149,100,.06)}
-.wk-feat{grid-column:1/-1;display:grid;grid-template-columns:minmax(0,4fr) minmax(0,8fr);gap:40px;align-items:center;padding:40px 44px;background:radial-gradient(ellipse 60% 120% at 0% 0%,rgba(184,149,100,.16),transparent 60%),linear-gradient(180deg,rgba(22,21,20,.95),rgba(12,12,13,.95));border-color:rgba(184,149,100,.4)}
-.wk-feat .wk-top{flex-direction:column;align-items:flex-start;gap:16px}
-.wk-feat .wk-num{font-size:64px}
-.wk-feat h3{font-size:clamp(26px,2.6vw,34px)}
-.wk-feat .wk-body p{font-size:17px}
-@media (max-width:860px){.work-grid{grid-template-columns:1fr}.wk-feat{grid-template-columns:1fr;gap:18px;padding:30px 26px}.wk-feat .wk-num{font-size:44px}.wk{padding:26px 24px}}
+@media (max-width:860px){.wk{grid-template-columns:1fr;gap:16px;padding:28px 24px}.wk-num{font-size:40px}}
 .ac-grid{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:clamp(32px,5vw,72px);align-items:start}
 .ac-story p{font-family:"Source Serif 4",Georgia,serif;font-size:17px;line-height:1.75;color:#B9B2A6;margin:0 0 18px}
 .ac-story p.ac-lead{font-size:clamp(20px,1.7vw,23px);line-height:1.6;color:#EDE7DC;margin-bottom:24px}
