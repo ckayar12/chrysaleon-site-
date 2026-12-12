@@ -9,6 +9,7 @@ category: "On-page SEO"
 read_time: "9 min read"
 card_summary: "Information architecture, heading hierarchy, page templates, internal links and redirects: the post-launch restructuring checklist that lifts rankings while protecting existing traffic."
 excerpt_text: "Many websites launch with a beautiful design and a structure that search engines struggle to read. A careful restructuring, planned page by page, turns the same content into a site that ranks, converts and grows."
+banner_image: /assets/blog/website-restructuring-seo-checklist/banner.jpg
 cover: "/assets/blog/website-restructuring-seo-checklist/cover.jpg"
 cover_alt: "website restructuring SEO"
 checklist_heading: "Restructuring checklist"

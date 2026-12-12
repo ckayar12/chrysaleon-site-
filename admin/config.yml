@@ -50,7 +50,8 @@ collections:
       - { name: read_time, label: "Read time", widget: string, required: false, default: "6 min read" }
       - { name: card_summary, label: "Homepage card summary", widget: text, required: false, hint: "One or two sentences for the Insights card on the homepage. Leave empty to use the meta description." }
       - { name: excerpt_text, label: "Excerpt (italic intro above the opening paragraph)", widget: text, required: false }
-      - { name: cover, label: "Cover image (16:9)", widget: image, required: false }
+      - { name: banner_image, label: "Top cover image (wide banner)", widget: image, required: false }
+      - { name: cover, label: "Card image (16:9, blog list and sharing)", widget: image, required: false }
       - { name: cover_alt, label: "Cover image alt text", widget: string, required: false }
       - { name: body, label: "Article body", widget: markdown, hint: "Use the image button to place pictures inside sections." }
       - name: checklist_heading

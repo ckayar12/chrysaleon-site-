@@ -9,6 +9,7 @@ category: "Digital PR"
 read_time: "8 min read"
 card_summary: "Story angles, press kits, design-week timing and link follow-up: how product and material brands earn features in international design media that build authority and enquiries."
 excerpt_text: "A feature in a respected design publication puts a product in front of architects, specifiers and buyers, and a link from that feature tells search engines the brand belongs among the names that matter in its category."
+banner_image: /assets/blog/design-media-link-building/banner.jpg
 cover: "/assets/blog/design-media-link-building/cover.jpg"
 cover_alt: "design media link building"
 checklist_heading: "Design media outreach checklist"

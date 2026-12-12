@@ -9,6 +9,7 @@ category: "International SEO"
 read_time: "9 min read"
 card_summary: "Site structure, hreflang, Arabic keyword research, local trust signals and regional links for Turkish brands entering Saudi Arabia, the UAE and Qatar."
 excerpt_text: "Turkish brands bring strong products, competitive pricing and a design culture Gulf buyers already admire. Ranking in Saudi Arabia, the UAE and Qatar takes a site built for each market, Arabic content written natively and trust signals that local customers recognise."
+banner_image: /assets/blog/turkish-brands-gulf-seo/banner.jpg
 cover: "/assets/blog/turkish-brands-gulf-seo/cover.jpg"
 cover_alt: "Gulf SEO for Turkish brands"
 checklist:

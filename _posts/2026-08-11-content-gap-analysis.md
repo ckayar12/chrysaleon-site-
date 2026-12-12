@@ -9,6 +9,7 @@ category: "Content Strategy"
 read_time: "7 min read"
 card_summary: "Real competitors, keyword comparisons, intent groups and opportunity scores: how to find the topics your audience searches for and turn them into a publishing plan that ranks."
 excerpt_text: "Every market holds searches your audience makes and your website leaves unanswered. A content gap analysis finds them, ranks them by value and turns them into a clear plan for the pages and articles to publish next."
+banner_image: /assets/blog/content-gap-analysis/banner.jpg
 cover: "/assets/blog/content-gap-analysis/cover.jpg"
 cover_alt: "content gap analysis"
 checklist_heading: "Content gap checklist"

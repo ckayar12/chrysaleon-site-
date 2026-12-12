@@ -9,6 +9,7 @@ category: "International SEO"
 read_time: "8 min read"
 card_summary: "Turkish keyword research, native copy, local trust signals and links from Turkish media: the search foundations for international brands launching in Türkiye."
 excerpt_text: "Türkiye combines a large, digitally active population with buyers who expect brands to speak to them in natural Turkish. International brands that localize with care gain trust quickly and rank for the searches that matter."
+banner_image: /assets/blog/turkish-seo-international-brands/banner.jpg
 cover: "/assets/blog/turkish-seo-international-brands/cover.jpg"
 cover_alt: "Turkish SEO for international brands"
 checklist_heading: "Türkiye launch search checklist"

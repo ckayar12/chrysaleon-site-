@@ -9,6 +9,7 @@ category: "Restaurant SEO"
 read_time: "8 min read"
 card_summary: "Categories, menus, photography, reviews and reservations: the profile details that move a restaurant into the Google Maps top three and turn searches into covers."
 excerpt_text: "Diners decide within seconds of seeing a restaurant on Google Maps. A complete, active Google Business Profile wins that moment, carrying the menu, the room, the reviews and the booking button into the search result itself."
+banner_image: /assets/blog/restaurant-google-business-profile-seo/banner.jpg
 cover: "/assets/blog/restaurant-google-business-profile-seo/cover.jpg"
 cover_alt: "restaurant Google Business Profile"
 checklist_heading: "Your restaurant profile checklist"

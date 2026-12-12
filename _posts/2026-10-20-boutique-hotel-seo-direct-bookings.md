@@ -9,6 +9,7 @@ category: "Hospitality SEO"
 read_time: "8 min read"
 card_summary: "Room pages, destination guides, hotel schema and a polished Google profile: the search foundations that move boutique hotel guests from booking platforms to your own website."
 excerpt_text: "Every booking that arrives through your own website keeps the commission, the guest relationship and the data inside the hotel. Strong search visibility gives travellers a reason to book direct."
+banner_image: /assets/blog/boutique-hotel-seo-direct-bookings/banner.jpg
 cover: "/assets/blog/boutique-hotel-seo-direct-bookings/cover.jpg"
 cover_alt: "boutique hotel SEO"
 checklist_heading: "Direct booking search checklist"

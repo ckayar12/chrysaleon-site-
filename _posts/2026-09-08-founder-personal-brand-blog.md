@@ -9,6 +9,7 @@ category: "Personal Branding"
 read_time: "7 min read"
 card_summary: "Topic pillars, a recognisable voice and long-form articles that rank: how founders turn a personal blog into a lasting source of authority, press and opportunities."
 excerpt_text: "Investors, partners, journalists and future hires search for a founder's name before every meeting. A personal blog with thoughtful long-form articles shapes what they find and how they see the founder behind the companies."
+banner_image: /assets/blog/founder-personal-brand-blog/banner.jpg
 cover: "/assets/blog/founder-personal-brand-blog/cover.jpg"
 cover_alt: "founder personal brand blog"
 checklist_heading: "Founder blog checklist"

@@ -9,6 +9,7 @@ category: "Real Estate SEO"
 read_time: "8 min read"
 card_summary: "Project pages with specification-level detail, community guides, buyer resources and international versions: the content that brings high-value property buyers to a developer's own website."
 excerpt_text: "Buyers of premium property research for months before they enquire. Developers and agencies that answer their questions with precise, trustworthy content become the names those buyers call first."
+banner_image: /assets/blog/luxury-real-estate-seo/banner.jpg
 cover: "/assets/blog/luxury-real-estate-seo/cover.jpg"
 cover_alt: "luxury real estate SEO"
 checklist_heading: "Luxury property search checklist"

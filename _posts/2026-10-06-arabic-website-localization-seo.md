@@ -9,6 +9,7 @@ category: "Localization"
 read_time: "8 min read"
 card_summary: "Native writing, Arabic keyword research, right-to-left design and localized meta data: how to build an Arabic website that Gulf buyers trust and Google ranks."
 excerpt_text: "An Arabic website succeeds when Gulf readers feel it was written for them from the first line. Native copy, Arabic keyword research and a layout built for right-to-left reading turn a translation into a page that ranks and converts."
+banner_image: /assets/blog/arabic-website-localization-seo/banner.jpg
 cover: "/assets/blog/arabic-website-localization-seo/cover.jpg"
 cover_alt: "Arabic website localization"
 checklist_heading: "Arabic localization checklist"

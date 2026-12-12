@@ -9,6 +9,7 @@ category: "AI Search"
 read_time: "9 min read"
 card_summary: "Entity clarity, answer-ready pages, specification-level detail and trusted press mentions: the signals that bring a luxury brand into AI Overviews and assistant answers."
 excerpt_text: "Affluent buyers now ask assistants for the best boutique hotel, the most respected watchmaker or the right developer for a branded residence. Luxury brands that AI systems can identify, verify and quote appear in those answers by name."
+banner_image: /assets/blog/ai-search-visibility-luxury-brands/banner.jpg
 cover: "/assets/blog/ai-search-visibility-luxury-brands/cover.jpg"
 cover_alt: "AI search visibility for luxury brands"
 checklist_heading: "AI visibility checklist"

@@ -88,6 +88,18 @@ footer{border-top:1px solid var(--line);padding-block:24px 40px;font-size:13px;c
 nav{padding-block:16px}
 @media (max-width:560px){.hdr-logo{height:70px}}
 
+.ab-hero{position:relative;max-width:1080px;margin:28px auto 8px;border-radius:28px;overflow:hidden;border:1px solid rgba(184,149,100,.28);min-height:460px;display:flex;align-items:center;
+background:linear-gradient(90deg,rgba(10,10,11,.97) 0%,rgba(10,10,11,.88) 38%,rgba(10,10,11,.35) 70%,rgba(10,10,11,.1) 100%),var(--ab-img,none) right center/cover no-repeat,#0A0A0B}
+.ab-hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 60%,rgba(10,10,11,.6));pointer-events:none}
+.ab-hero-in{position:relative;z-index:1;padding:60px clamp(28px,5vw,72px);max-width:700px}
+.ab-hero h1{font-size:clamp(36px,4.6vw,56px);line-height:1.08;margin:0 0 18px}
+.ab-hero .lede{color:var(--muted);font-size:18px;line-height:1.6;margin:0 0 24px}
+.ab-hero .meta{margin:0}
+.crumbs{font:500 12px var(--f-mono);letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin:0 0 22px}
+.crumbs a{color:var(--muted);text-decoration:none}.crumbs a:hover{color:var(--ink)}
+main.wrap{padding-top:48px}
+header.ab-hero{padding:0}
+@media (max-width:960px){.ab-hero{min-height:0;background:linear-gradient(180deg,rgba(10,10,11,.55),rgba(10,10,11,.96) 70%),var(--ab-img,none) 70% center/cover no-repeat,#0A0A0B}}
 .cover{margin:0 0 30px}
 .cover img{width:100%;height:auto;border-radius:14px;border:1px solid var(--line);display:block}
 .body img{max-width:100%;height:auto;border-radius:12px}
@@ -142,16 +154,17 @@ nav{padding-block:16px}
   <div class="navl"><a href="/">Home</a><a href="/about">About Us</a><a href="/services">Services</a><a href="/blog/">Blog</a><a class="back" href="/contact">Contact Us</a></div>
 </nav>
 
-<main class="wrap">
-  <header>
-    <p class="eyebrow">Insights · {{ page.category }}</p>
+{% assign ban = page.banner_image | default: "/assets/pages/blog-cover.jpg" %}
+<header class="ab-hero" style="--ab-img:url('{{ ban }}')">
+  <div class="ab-hero-in">
+    <p class="crumbs"><a href="/">Home</a> / <a href="/blog/">Blog</a> / {{ page.category }}</p>
     <h1>{{ page.title }}</h1>
+    {% if page.excerpt_text %}<p class="lede">{{ page.excerpt_text }}</p>{% endif %}
     <div class="meta"><span>Chrysaleon Search &amp; Content</span><span>{{ page.date | date: "%-d %B %Y" }}</span>{% if page.read_time %}<span>{{ page.read_time }}</span>{% endif %}</div>
-  </header>
+  </div>
+</header>
 
-  {% if page.excerpt_text %}<p class="excerpt">{{ page.excerpt_text }}</p>{% endif %}
-  {% if page.cover %}<figure class="cover"><img src="{{ page.cover | relative_url }}" alt="{{ page.cover_alt | escape }}"></figure>{% endif %}
-
+<main class="wrap">
   <div class="body">
 {{ content }}
   </div>
