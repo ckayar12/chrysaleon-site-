@@ -33,6 +33,10 @@ faq:
 cta_heading: "Planning your move into the Gulf?"
 cta_text: "Chrysaleon builds Gulf SEO and localization programmes for Turkish brands, in Arabic, English and Turkish. Fill out the contact form with your website and the markets you want to reach, and expect a first assessment within two working days."
 cta_button: "Fill out the contact form"
+related_service: "multilingual-localization"
+related_articles:
+  - "arabic-website-localization-seo"
+  - "turkish-seo-international-brands"
 ---
 Gulf SEO for Turkish brands starts with one decision that shapes everything afterwards: treating each Gulf country as its own market with its own search behaviour, currency, vocabulary and expectations. Google handles the overwhelming majority of searches across the region, so the rules of the game are familiar to any team that already ranks in Türkiye. What changes is the execution, from the structure of your URLs to the spelling variations of a single Arabic keyword. The checklist below follows the order that works best when a Turkish brand enters the Gulf.
 
@@ -61,6 +65,8 @@ Hreflang annotations tell Google which pages are localized variants of one anoth
 
 Translated keyword lists miss how Gulf buyers actually search. Many users search in both Arabic and English depending on the product, and Arabic queries for the same idea often appear in several spellings. A complete keyword map covers each of these variations.
 
+A dedicated guide explains [Arabic keyword research and native writing](/blog/arabic-website-localization-seo) in more depth.
+
 - **Spelling variants:** searchers interchange ة and ه at the end of words, write أ and إ as a plain ا, and drop diacritics entirely. Track the variants that carry real volume and use the dominant form in titles and headings.
 - **Regional vocabulary:** Saudi, Emirati and Qatari searchers sometimes favour different words for the same service, and a term that leads in Riyadh can trail in Dubai. Research each market separately.
 - **English queries:** premium categories such as interiors, real estate and hospitality attract a large share of English searches in the UAE and Qatar, so a Gulf English version often deserves its own keyword research.
@@ -69,6 +75,8 @@ Translated keyword lists miss how Gulf buyers actually search. Many users search
 ## Localize meaning, prices and proof
 
 Localization covers far more than language. Gulf buyers judge credibility within seconds, and the details they check are practical ones.
+
+Native [multilingual localization](/services/multilingual-localization) covers Arabic, English and Turkish copy, metadata and alt texts for each Gulf market.
 
 - Show prices in SAR, AED or QAR, and use local phone numbers with WhatsApp contact, which Gulf customers expect for first enquiries.
 - Rewrite headlines, product descriptions and calls to action natively, in the register each market prefers, instead of translating the Turkish sentence structure.

@@ -33,6 +33,10 @@ faq:
 cta_heading: "Find the topics worth owning"
 cta_text: "Chrysaleon runs content gap analyses and turns the results into keyword maps and article programmes with clear internal linking plans. Fill out the contact form with your website and main competitors to receive a content gap review."
 cta_button: "Request a content gap review"
+related_service: "seo-content-strategy"
+related_articles:
+  - "website-restructuring-seo-checklist"
+  - "luxury-real-estate-seo"
 ---
 Content gap analysis compares what your audience searches for with what your website offers, and shows where competitors capture traffic that could be yours. The result is a ranked list of topics, each assigned to a page, so every new article serves a real search with real value.
 
@@ -64,9 +68,13 @@ Rank each topic by three factors: demand, measured by combined search volume; re
 
 Before planning new pages, check whether an existing page can cover the topic. Expanding a page that already holds authority and links often brings faster results than starting a new one. Reserve new pages for topics with their own intent and enough demand.
 
+
+When the analysis reveals overlapping or poorly structured pages, a [post-launch website restructuring](/blog/website-restructuring-seo-checklist) often brings faster gains than new content.
 ## Turn the gaps into a publishing plan
 
 Build a plan that lists, for each topic, the page type, the primary keyword, supporting keywords, the questions to answer, the internal links to and from existing pages, and a target publishing date. Group related topics into clusters around a hub page, so each new article strengthens the others.
+
+A professional [SEO content audit](/services/seo-content-strategy) combines the gap analysis, keyword map and publishing plan into one deliverable.
 
 ![content gap publishing plan](/assets/blog/content-gap-analysis/image-2.jpg)
 

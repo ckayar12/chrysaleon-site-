@@ -71,6 +71,8 @@ collections:
         fields:
           - { name: question, label: Question, widget: string }
           - { name: answer, label: Answer, widget: text }
+      - { name: related_service, label: "Related service (slug)", widget: select, required: false, options: ["seo-content-strategy","link-building-digital-pr","ai-search-optimization","multilingual-localization","website-restructuring-on-page-seo","social-content-graphics"] }
+      - { name: related_articles, label: "Related articles (slugs, up to 2)", widget: list, required: false, field: { name: slug, label: "Article slug", widget: string } }
       - { name: cta_heading, label: "Closing CTA heading", widget: string, required: false, hint: "Vary this per article." }
       - { name: cta_text, label: "Closing CTA text", widget: text, required: false }
       - { name: cta_button, label: "CTA button text", widget: string, required: false, default: "Fill out the contact form" }

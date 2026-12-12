@@ -35,6 +35,10 @@ faq:
 cta_heading: "Put your brand into the answer"
 cta_text: "Chrysaleon audits how AI assistants describe your brand and builds the pages, structured data and press coverage that bring it into their answers, in English, Arabic and Turkish. Fill out the contact form with your website and target markets to start with an AI visibility review."
 cta_button: "Request an AI visibility review"
+related_service: "ai-search-optimization"
+related_articles:
+  - "design-media-link-building"
+  - "founder-personal-brand-blog"
 ---
 AI search visibility describes how often, and how accurately, a brand appears when people ask Google AI Overviews, AI Mode, ChatGPT, Gemini or Perplexity for advice. For luxury brands the stakes are high. A buyer asking an assistant to recommend a private jeweller, a boutique hotel or a developer of branded residences receives a short list of names, and the brands on that list collect the enquiry.
 
@@ -73,6 +77,8 @@ Precise numbers, named techniques and verifiable provenance also signal expertis
 
 Assistants cross-check brands against third-party sources. Coverage in respected trade, travel, design and business publications, listings in premium directories and guides, and reviews on established platforms all confirm that a brand is real, active and well regarded.
 
+Design and product brands can follow the outreach process in [link building through international design media](/blog/design-media-link-building).
+
 - Pitch editorial stories built around new collections, openings, collaborations and craft, with high-quality photography and a concise press kit.
 - Complete and maintain listings on the review and booking platforms your buyers use.
 - Ask publications that mention the brand to link to the relevant page on your website, and update older mentions that point to outdated pages.
@@ -90,3 +96,6 @@ Assistants can only cite pages they can reach. Allow Googlebot and the major AI 
 ## Measure your share of the answer
 
 Track AI visibility with a fixed set of prompts that mirror real buyer questions, from broad category searches to direct comparisons with competitors. Run them monthly across the main assistants, and record whether the brand appears, how it is described, which competitors appear beside it and which sources each answer cites. The cited sources show precisely which publications and pages to target next.
+
+
+Specialist [AI search optimization](/services/ai-search-optimization) runs these checks every month and turns the cited sources into an action plan.

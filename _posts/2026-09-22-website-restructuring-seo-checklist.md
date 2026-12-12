@@ -34,6 +34,10 @@ faq:
 cta_heading: "Restructure your site without losing ground"
 cta_text: "Chrysaleon restructures websites after launch, page by page alongside your developers, from information architecture and heading hierarchy to templates, schema and redirects. Fill out the contact form with your website to receive a restructuring review."
 cta_button: "Request a restructuring review"
+related_service: "website-restructuring-on-page-seo"
+related_articles:
+  - "content-gap-analysis"
+  - "arabic-website-localization-seo"
 ---
 Website restructuring after launch fixes the gap between how a site looks and how search engines read it. Designers and developers often build a site around visuals and navigation, and the structure that results can bury important pages, split one topic across several URLs or leave headings that describe nothing. A methodical restructuring keeps the design and rebuilds the foundations beneath it.
 
@@ -46,6 +50,8 @@ The baseline shows which pages carry traffic and links, so the restructuring pro
 ## Map one primary topic to each page
 
 Group the site's keywords by intent, then assign each group to a single page. Pages that compete for the same topic merge into one stronger page, and topics with real demand and no page become new pages in the plan.
+
+A full [content gap analysis](/blog/content-gap-analysis) adds the missing topics to the map before the new architecture is drawn.
 
 The keyword map becomes the blueprint for the architecture, the URLs, the headings and the internal links that follow.
 
@@ -75,6 +81,8 @@ Add structured internal link areas to each template, such as related services, r
 
 Every old URL that changes needs a permanent 301 redirect to its closest new equivalent. Build the redirect map in a spreadsheet, test it on a staging site, and avoid chains by pointing each old URL straight to its final destination. Update internal links to the new URLs directly, so visitors and crawlers skip the redirects entirely.
 
+
+Specialist [website restructuring](/services/website-restructuring-on-page-seo) support covers the redirect map, template specifications and post-launch checks alongside your developers.
 ## Launch, submit and monitor
 
 After launch, submit the new XML sitemap in Search Console, crawl the site again to catch broken links and missing redirects, and request indexing for the most important pages. Monitor rankings, traffic and crawl errors weekly for eight weeks, comparing each page against the baseline, and fix any drop at its source before it settles.

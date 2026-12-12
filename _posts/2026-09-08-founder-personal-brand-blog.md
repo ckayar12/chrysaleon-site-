@@ -34,6 +34,10 @@ faq:
 cta_heading: "Give your ideas a permanent home"
 cta_text: "Chrysaleon plans and writes long-form personal brand articles for founders and entrepreneurs, from topic strategy and interviews to search-ready publishing. Fill out the contact form with your name, companies and goals to start a founder content plan."
 cta_button: "Start a founder content plan"
+related_service: "seo-content-strategy"
+related_articles:
+  - "ai-search-visibility-luxury-brands"
+  - "content-gap-analysis"
 ---
 A founder personal brand blog gives an entrepreneur a home for ideas that outlast any single company. Social posts fade within days, while a well-written article that answers a real question keeps ranking in search, keeps appearing in AI answers and keeps reaching investors, partners and journalists for years. For founders who build and run several companies, the blog also connects those ventures under one recognised name.
 
@@ -57,11 +61,15 @@ Structure each article around one clear question, open with the answer, and supp
 
 Each article should target the question people actually search, from "how to expand a restaurant brand to the Gulf" to "how founders structure a holding company". Research the main keyword, use it in the title, opening paragraph and headings, and write a meta description that promises the specific insight.
 
+Founders who want to be named when people ask AI assistants for experts can apply the principles in [AI search visibility for luxury brands](/blog/ai-search-visibility-luxury-brands).
+
 Add Person schema to the About page with the founder's name, roles, companies and official profiles, and link the founder's companies to the blog and back.
 
 ## Publish on a steady rhythm
 
 Consistency builds both audience and search authority. Two well-researched articles a month outperform a burst of short posts followed by silence. Plan a quarterly calendar across the pillars, and interview the founder once a month to gather material for the next set of articles.
+
+A planned [content strategy](/services/seo-content-strategy) keeps the calendar full, with topics chosen for search demand and the founder's expertise.
 
 ![founder article workflow](/assets/blog/founder-personal-brand-blog/image-2.jpg)
 

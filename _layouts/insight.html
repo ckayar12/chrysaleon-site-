@@ -107,6 +107,18 @@ nav{padding-block:16px}
 .faq-a{padding:0 24px 20px;color:var(--muted)}
 .faq-a p{margin:0;padding-top:14px;border-top:1px solid var(--line)}
 @media (prefers-reduced-motion:reduce){.faq-icon::before,.faq-icon::after{transition:none}}
+.rel-svc{margin:44px 0 0;padding:28px;border-radius:16px;border:1px solid rgba(184,149,100,.55);background:linear-gradient(135deg,rgba(184,149,100,.12),var(--surface) 60%)}
+.rel-svc h2{margin:6px 0 8px;font-size:28px}
+.rel-svc p{color:var(--muted);margin:0 0 12px}
+.rel-svc a{color:var(--accent);font-weight:600;text-decoration:none}
+.rel-posts{margin:40px 0 0}
+.rel-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:12px}
+.rel-grid a{display:flex;flex-direction:column;gap:6px;text-decoration:none;color:var(--ink);border:1px solid var(--line);border-radius:14px;overflow:hidden;background:var(--surface);padding-bottom:16px}
+.rel-grid a:hover{border-color:var(--accent)}
+.rel-grid img{width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;display:block;margin-bottom:6px}
+.rel-grid .cat{font:11px var(--f-mono);letter-spacing:.06em;text-transform:uppercase;color:var(--muted);padding:0 16px}
+.rel-grid .t{font-family:var(--f-display);font-size:20px;line-height:1.25;padding:0 16px}
+@media (max-width:560px){.rel-grid{grid-template-columns:1fr}}
 .body figure{margin:34px 0}
 .body p > img,.body figure img{display:block;width:100%;height:auto;border-radius:14px;border:1px solid var(--line);margin:30px 0 10px}
 .body em.caption,.body figcaption{display:block;font-size:13px;color:var(--muted);text-align:center;margin-top:8px}
@@ -167,6 +179,27 @@ nav{padding-block:16px}
   </section>
   {% endif %}
 
+
+  {% if page.related_service %}{% assign rsvc = site.services | where: "slug", page.related_service | first %}{% if rsvc %}
+  <aside class="rel-svc">
+    <p class="eyebrow">Related service</p>
+    <h2>{{ rsvc.title }}</h2>
+    <p>{{ rsvc.summary }}</p>
+    <a href="{{ rsvc.url }}">Explore {{ rsvc.title }} →</a>
+  </aside>
+  {% endif %}{% endif %}
+
+  {% assign rel = "" | split: "" %}
+  {% for sl in page.related_articles %}{% assign target = "/blog/" | append: sl %}{% for p in site.posts %}{% if p.url == target %}{% assign rel = rel | push: p %}{% endif %}{% endfor %}{% endfor %}
+  {% if rel.size > 0 %}
+  <section class="rel-posts" aria-label="Related articles">
+    <p class="eyebrow">Keep reading</p>
+    <div class="rel-grid">
+      {% for p in rel %}<a href="{{ p.url }}">{% if p.cover %}<img src="{{ p.cover }}" alt="{{ p.cover_alt | escape }}" loading="lazy" width="1600" height="900">{% endif %}<span class="cat">{{ p.category }}</span><span class="t">{{ p.title }}</span></a>
+      {% endfor %}
+    </div>
+  </section>
+  {% endif %}
   {% if page.cta_heading %}
   <section class="cta">
     <h2>{{ page.cta_heading }}</h2>

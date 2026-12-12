@@ -35,6 +35,10 @@ faq:
 cta_heading: "Ready for a profile that books tables?"
 cta_text: "Chrysaleon builds Google Business Profiles, menu content and local search plans for restaurants and hospitality groups. Fill out the contact form with your restaurant's name and locations to receive a first review of your profile."
 cta_button: "Request a profile review"
+related_service: "social-content-graphics"
+related_articles:
+  - "boutique-hotel-seo-direct-bookings"
+  - "content-gap-analysis"
 ---
 A restaurant Google Business Profile works as a second front door. Diners searching for a cuisine, a neighbourhood or an occasion meet the profile first, compare photos and ratings with the venues around it, and decide where to book before they ever open a website. Restaurants that treat the profile as a living storefront, kept complete, current and active, take a larger share of those decisions.
 
@@ -83,6 +87,8 @@ Reviews influence both ranking and choice. Diners read the rating, the number of
 
 Posts keep the profile active and give diners a reason to choose you this week. Publish a short post with a strong photograph for each new menu, chef's special, holiday set menu, live music night or private dining package. Event and offer posts carry dates and buttons, which turn interest straight into a booking or a call.
 
+Ready-made [social content and graphics](/services/social-content-graphics) keep posts flowing each week with on-brand photos and captions.
+
 A weekly rhythm works well for most restaurants, with extra posts around holidays and local events.
 
 ## Reservations and ordering from the profile
@@ -92,6 +98,8 @@ Every step between the search and the booking costs covers. Connect your reserva
 ## Connect the profile to your website
 
 The profile and the website reinforce each other. Keep the restaurant name, address and phone number identical on the website, the profile and every directory listing. Add Restaurant schema to the website with cuisine, opening hours, price range, menu link and reservation link, and give each location its own page if the group runs several venues.
+
+Hotel groups with restaurants can extend the same approach with the guide to [boutique hotel direct bookings](/blog/boutique-hotel-seo-direct-bookings).
 
 Links from local food guides, city magazines and tourism websites raise prominence, so share press coverage and award mentions on the website and ask publications to link to the location page.
 

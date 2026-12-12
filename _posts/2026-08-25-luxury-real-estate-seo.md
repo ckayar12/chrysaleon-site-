@@ -34,6 +34,10 @@ faq:
 cta_heading: "Reach buyers while they are still researching"
 cta_text: "Chrysaleon plans search strategy and writes project, community and buyer-guide content for luxury developers and agencies in English, Arabic and Turkish. Fill out the contact form with your website and target buyer markets to receive a content plan."
 cta_button: "Request a property content plan"
+related_service: "seo-content-strategy"
+related_articles:
+  - "arabic-website-localization-seo"
+  - "content-gap-analysis"
 ---
 Luxury real estate SEO serves a buyer who takes time. A family relocating, an investor building a portfolio or a buyer choosing a second home reads about communities, compares projects, checks developers and studies ownership rules for months. The developer or agency whose website answers those questions with precision becomes the trusted source, and the enquiry follows.
 
@@ -63,6 +67,8 @@ Review these guides regularly, since ownership rules and fees change, and state 
 
 Luxury property attracts buyers from many countries, and each nationality searches in its own language with its own questions. Identify the main buyer markets from enquiry data and create native versions of the key project, community and buyer-guide pages, with local currencies and the legal questions relevant to each nationality.
 
+Arabic-speaking buyers deserve particular care, and the guide to [Arabic website localization](/blog/arabic-website-localization-seo) covers keyword research, native writing and right-to-left design.
+
 ![international property buyer content](/assets/blog/luxury-real-estate-seo/image-2.jpg)
 
 ## Mark up projects for search engines
@@ -80,3 +86,6 @@ Coverage in property, design, business and lifestyle publications raises a devel
 ## Track enquiries by page and language
 
 Connect enquiry forms and calls to analytics, so every lead carries its landing page and language. Monthly reports reveal which projects, guides and markets generate qualified buyers, and where new content will bring the strongest return.
+
+
+A long-term [SEO strategy](/services/seo-content-strategy) ties project pages, guides and press coverage into one plan measured against qualified enquiries.
