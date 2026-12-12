@@ -1,0 +1,29 @@
+---
+layout: page
+title: Services
+permalink: /services
+meta_title: "SEO, Content, Link Building & Localization Services | Chrysaleon"
+description: "Chrysaleon services: SEO and content strategy, link building and digital PR, AI search optimization, Arabic, English and Turkish localization, and website restructuring."
+---
+<header class="pg-hero">
+  <p class="crumbs"><a href="/">Home</a> / Services</p>
+  <h1>Services for brands that want to lead search</h1>
+  <p class="lede">Strategy, content, links, AI visibility and native localization in English, Arabic and Turkish, each available as a single deliverable or combined into a full programme.</p>
+</header>
+
+<section class="pg-sec">
+  <div class="svc-grid">
+    {% assign svcs = site.services | sort: "order" %}
+    {% for s in svcs %}
+    <a class="svc-link" href="{{ s.url }}"><span class="tag">{{ s.tag }}</span><h2>{{ s.title }}</h2><p>{{ s.summary }}</p><span class="go">Explore the service →</span></a>
+    {% endfor %}
+  </div>
+</section>
+
+<div class="cta-band">
+  <div>
+    <h2>Not sure where to start?</h2>
+    <p>Fill out the contact form with your website and goals, and receive a recommendation for the services that fit.</p>
+  </div>
+  <a class="btn primary" href="/contact">Fill out the contact form</a>
+</div>

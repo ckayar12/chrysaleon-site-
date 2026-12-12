@@ -3,7 +3,7 @@ description: SEO, content strategy, link building, AI search optimization and EN
 url: "https://chrysaleon.com"
 baseurl: ""
 
-permalink: /blog/:title/
+permalink: /blog/:title
 paginate: 6
 paginate_path: "/blog/page:num/"
 
@@ -13,6 +13,11 @@ defaults:
       type: posts
     values:
       layout: insight
+  - scope:
+      path: ""
+      type: services
+    values:
+      layout: service
 
 plugins:
   - jekyll-sitemap
@@ -22,3 +27,9 @@ plugins:
 exclude:
   - README.md
   - netlify.toml
+collections:
+  redirects:
+    output: true
+  services:
+    output: true
+    permalink: /services/:name

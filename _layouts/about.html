@@ -1,0 +1,48 @@
+---
+layout: page
+---
+<header class="pg-hero">
+  <p class="crumbs"><a href="/">Home</a> / About</p>
+  <h1>{{ page.title }}</h1>
+  <p class="lede">{{ page.intro }}</p>
+</header>
+
+<section class="pg-sec">
+  <div class="prose">
+{{ content }}
+  </div>
+</section>
+
+{% if page.values and page.values.size > 0 %}
+<section class="pg-sec">
+  <p class="eyebrow">Principles</p>
+  <h2>{{ page.values_heading | default: "How every project runs" }}</h2>
+  <div class="cards">
+    {% for x in page.values %}<div class="cardx"><h3>{{ x.title }}</h3><p>{{ x.text }}</p></div>
+    {% endfor %}
+  </div>
+</section>
+{% endif %}
+
+{% if page.facts and page.facts.size > 0 %}
+<section class="pg-sec">
+  <p class="eyebrow">At a glance</p>
+  <h2>{{ page.facts_heading | default: "Chrysaleon in brief" }}</h2>
+  <div class="numsteps">
+    {% for x in page.facts %}<div class="st"><b>{{ x.label }}</b><h3>{{ x.value }}</h3></div>
+    {% endfor %}
+  </div>
+</section>
+{% endif %}
+
+<div class="cta-band">
+  <div>
+    <h2>{{ page.cta_heading | default: "Start your project" }}</h2>
+    <p>{{ page.cta_text }}</p>
+  </div>
+  <a class="btn primary" href="/contact">{{ page.cta_button | default: "Fill out the contact form" }}</a>
+</div>
+
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"AboutPage","url":"{{ site.url }}{{ page.url }}","mainEntity":{"@type":"Organization","name":"Chrysaleon Search & Content","url":"{{ site.url }}/","logo":"{{ site.url }}/favicon.svg","description":{{ page.description | jsonify }},"knowsLanguage":["en","ar","tr"],"areaServed":["Türkiye","Gulf Cooperation Council","Europe"]}}
+</script>

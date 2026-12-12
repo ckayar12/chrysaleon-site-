@@ -1,0 +1,120 @@
+---
+layout: page
+---
+<header class="pg-hero">
+  <p class="crumbs"><a href="/">Home</a> / <a href="/services">Services</a> / {{ page.tag }}</p>
+  <h1>{{ page.title }}</h1>
+  <p class="lede">{{ page.intro }}</p>
+  <div class="ctas" style="margin-top:28px">
+    <a class="btn primary" href="/contact">{{ page.cta_button | default: "Fill out the contact form" }}</a>
+    <a class="btn" href="#included">What's included</a>
+  </div>
+</header>
+
+{% if content != "" %}
+<section class="pg-sec">
+  <div class="prose">
+{{ content }}
+  </div>
+</section>
+{% endif %}
+
+{% if page.included and page.included.size > 0 %}
+<section class="pg-sec" id="included">
+  <p class="eyebrow">What's included</p>
+  <h2>{{ page.included_heading | default: "What the service covers" }}</h2>
+  <div class="cards">
+    {% for x in page.included %}<div class="cardx"><h3>{{ x.title }}</h3><p>{{ x.text }}</p></div>
+    {% endfor %}
+  </div>
+</section>
+{% endif %}
+
+{% if page.deliverables and page.deliverables.size > 0 %}
+<section class="pg-sec">
+  <p class="eyebrow">Deliverables</p>
+  <h2>{{ page.deliverables_heading | default: "What you receive" }}</h2>
+  <ul class="ticks">
+    {% for d in page.deliverables %}<li>{{ d }}</li>
+    {% endfor %}
+  </ul>
+</section>
+{% endif %}
+
+{% if page.ideal_for and page.ideal_for.size > 0 %}
+<section class="pg-sec">
+  <p class="eyebrow">Ideal for</p>
+  <h2>{{ page.ideal_for_heading | default: "Who the service suits" }}</h2>
+  <div class="cards">
+    {% for x in page.ideal_for %}<div class="cardx"><h3>{{ x.title }}</h3><p>{{ x.text }}</p></div>
+    {% endfor %}
+  </div>
+</section>
+{% endif %}
+
+{% if page.steps and page.steps.size > 0 %}
+<section class="pg-sec">
+  <p class="eyebrow">How it runs</p>
+  <h2>{{ page.steps_heading | default: "From first call to results" }}</h2>
+  <div class="numsteps">
+    {% for x in page.steps %}<div class="st"><b>{% if forloop.index < 10 %}0{% endif %}{{ forloop.index }}</b><h3>{{ x.title }}</h3><p>{{ x.text }}</p></div>
+    {% endfor %}
+  </div>
+</section>
+{% endif %}
+
+{% if page.faq and page.faq.size > 0 %}
+<section class="pg-sec">
+  <p class="eyebrow">FAQ</p>
+  <h2>Frequently asked questions</h2>
+  <div class="faq-list">
+    {% for f in page.faq %}<details class="faq-item"{% if forloop.first %} open{% endif %}>
+      <summary><h3>{{ f.question }}</h3><span class="faq-icon" aria-hidden="true"></span></summary>
+      <div class="faq-a"><p>{{ f.answer }}</p></div>
+    </details>
+    {% endfor %}
+  </div>
+</section>
+{% endif %}
+
+{% assign relposts = "" | split: "" %}
+{% for sl in page.related_articles %}{% for p in site.posts %}{% assign pslug = p.slug | default: p.title %}{% if p.url contains sl %}{% assign relposts = relposts | push: p %}{% endif %}{% endfor %}{% endfor %}
+{% if relposts.size > 0 %}
+<section class="pg-sec">
+  <p class="eyebrow">From the blog</p>
+  <h2>Related reading</h2>
+  <div class="rel">
+    {% for p in relposts limit: 3 %}<a href="{{ p.url }}">{% if p.cover %}<img src="{{ p.cover }}" alt="{{ p.cover_alt | escape }}" loading="lazy" width="1600" height="900">{% endif %}<span>{{ p.title }}</span></a>
+    {% endfor %}
+  </div>
+</section>
+{% endif %}
+
+<section class="pg-sec">
+  <p class="eyebrow">More services</p>
+  <h2>Explore other services</h2>
+  <div class="svc-grid">
+    {% assign others = site.services | sort: "order" %}
+    {% assign shown = 0 %}
+    {% for s in others %}{% if s.url != page.url and shown < 4 %}{% assign shown = shown | plus: 1 %}
+    <a class="svc-link" href="{{ s.url }}"><span class="tag">{{ s.tag }}</span><h3>{{ s.title }}</h3><p>{{ s.summary }}</p><span class="go">Explore the service →</span></a>
+    {% endif %}{% endfor %}
+  </div>
+</section>
+
+<div class="cta-band">
+  <div>
+    <h2>{{ page.cta_heading | default: "Start your project" }}</h2>
+    <p>{{ page.cta_text }}</p>
+  </div>
+  <a class="btn primary" href="/contact">{{ page.cta_button | default: "Fill out the contact form" }}</a>
+</div>
+
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Service","name":{{ page.title | jsonify }},"description":{{ page.description | jsonify }},"serviceType":{{ page.tag | jsonify }},"url":"{{ site.url }}{{ page.url }}","areaServed":["Türkiye","Gulf Cooperation Council","Europe"],"provider":{"@type":"Organization","name":"Chrysaleon Search & Content","url":"{{ site.url }}/"}}
+</script>
+{% if page.faq and page.faq.size > 0 %}
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{% for f in page.faq %}{"@type":"Question","name":{{ f.question | jsonify }},"acceptedAnswer":{"@type":"Answer","text":{{ f.answer | jsonify }}}}{% unless forloop.last %},{% endunless %}{% endfor %}]}
+</script>
+{% endif %}

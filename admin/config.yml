@@ -30,7 +30,7 @@ collections:
     extension: md
     format: frontmatter
     slug: "{{year}}-{{month}}-{{day}}-{{fields.slug}}"
-    preview_path: "blog/{{fields.slug}}/"
+    preview_path: "blog/{{fields.slug}}"
     summary: "{{title}} · {{date | date('DD MMM YYYY')}}"
     sortable_fields: [date, title]
     view_filters: []
@@ -41,7 +41,7 @@ collections:
       - name: slug
         label: "URL slug"
         widget: string
-        hint: "Lowercase words with hyphens, e.g. restaurant-seo-google-business-profile. Becomes chrysaleon.com/blog/<slug>/. Do not change it after publishing."
+        hint: "Lowercase words with hyphens, e.g. restaurant-seo-google-business-profile. Becomes chrysaleon.com/blog/<slug>. Do not change it after publishing."
         pattern: ['^[a-z0-9]+(?:-[a-z0-9]+)*$', "Use lowercase letters, numbers and hyphens only"]
       - { name: meta_title, label: "Meta title", widget: string, required: false, hint: "Shown in Google. Keep it within about 60 characters. Leave empty to use the H1." }
       - { name: description, label: "Meta description", widget: text, hint: "Shown in Google, about 150–160 characters." }
@@ -75,10 +75,119 @@ collections:
       - { name: cta_text, label: "Closing CTA text", widget: text, required: false }
       - { name: cta_button, label: "CTA button text", widget: string, required: false, default: "Fill out the contact form" }
 
+  - name: services
+    label: Services
+    label_singular: Service page
+    folder: _services
+    create: true
+    delete: true
+    extension: md
+    format: frontmatter
+    slug: "{{fields.slug}}"
+    preview_path: "services/{{fields.slug}}"
+    summary: "{{order}}. {{title}}"
+    sortable_fields: [order, title]
+    fields:
+      - { name: layout, widget: hidden, default: service }
+      - { name: title, label: "Service name (H1)", widget: string }
+      - { name: slug, label: "URL slug", widget: string, hint: "Becomes chrysaleon.com/services/<slug>. Do not change it after publishing." }
+      - { name: order, label: "Order in lists", widget: number, value_type: int }
+      - { name: tag, label: "Short tag", widget: string }
+      - { name: meta_title, label: "Meta title", widget: string }
+      - { name: description, label: "Meta description", widget: text }
+      - { name: summary, label: "Card summary (Services page and related lists)", widget: text }
+      - { name: intro, label: "Intro under the heading", widget: text }
+      - { name: body, label: "Overview text", widget: markdown }
+      - { name: included_heading, label: "'Included' section heading", widget: string, required: false }
+      - name: included
+        label: "What's included (cards)"
+        widget: list
+        summary: "{{fields.title}}"
+        fields:
+          - { name: title, label: Title, widget: string }
+          - { name: text, label: Text, widget: text }
+      - { name: deliverables, label: "Deliverables", widget: list, required: false, field: { name: item, label: Item, widget: string } }
+      - name: ideal_for
+        label: "Ideal for (cards)"
+        widget: list
+        required: false
+        summary: "{{fields.title}}"
+        fields:
+          - { name: title, label: Title, widget: string }
+          - { name: text, label: Text, widget: text }
+      - name: steps
+        label: "Process steps"
+        widget: list
+        required: false
+        summary: "{{fields.title}}"
+        fields:
+          - { name: title, label: Title, widget: string }
+          - { name: text, label: Text, widget: text }
+      - name: faq
+        label: "FAQ (collapsible, with FAQ schema)"
+        widget: list
+        required: false
+        summary: "{{fields.question}}"
+        fields:
+          - { name: question, label: Question, widget: string }
+          - { name: answer, label: Answer, widget: text }
+      - { name: related_articles, label: "Related blog articles (slugs)", widget: list, required: false, field: { name: slug, label: "Article slug", widget: string } }
+      - { name: cta_heading, label: "Closing CTA heading", widget: string, required: false }
+      - { name: cta_text, label: "Closing CTA text", widget: text, required: false }
+      - { name: cta_button, label: "CTA button text", widget: string, required: false }
+
   - name: pages
     label: Website pages
     editor: { preview: false }
     files:
+      - name: about
+        label: About page
+        file: about.md
+        fields:
+          - { name: layout, widget: hidden, default: about }
+          - { name: permalink, widget: hidden, default: /about }
+          - { name: title, label: "Heading (H1)", widget: string }
+          - { name: meta_title, label: "Meta title", widget: string }
+          - { name: description, label: "Meta description", widget: text }
+          - { name: intro, label: "Intro", widget: text }
+          - { name: body, label: "Story", widget: markdown }
+          - { name: values_heading, label: "Principles heading", widget: string, required: false }
+          - name: values
+            label: "Principles (cards)"
+            widget: list
+            summary: "{{fields.title}}"
+            fields:
+              - { name: title, label: Title, widget: string }
+              - { name: text, label: Text, widget: text }
+          - { name: facts_heading, label: "Facts heading", widget: string, required: false }
+          - name: facts
+            label: "Facts"
+            widget: list
+            summary: "{{fields.label}}: {{fields.value}}"
+            fields:
+              - { name: label, label: Label, widget: string }
+              - { name: value, label: Value, widget: string }
+          - { name: cta_heading, label: "CTA heading", widget: string, required: false }
+          - { name: cta_text, label: "CTA text", widget: text, required: false }
+          - { name: cta_button, label: "CTA button", widget: string, required: false }
+      - name: contact
+        label: Contact page
+        file: contact.md
+        fields:
+          - { name: layout, widget: hidden, default: contact }
+          - { name: permalink, widget: hidden, default: /contact }
+          - { name: title, label: "Heading (H1)", widget: string }
+          - { name: meta_title, label: "Meta title", widget: string }
+          - { name: description, label: "Meta description", widget: text }
+          - { name: intro, label: "Intro", widget: text }
+          - name: details
+            label: "Details card"
+            widget: list
+            summary: "{{fields.label}}: {{fields.value}}"
+            fields:
+              - { name: label, label: Label, widget: string }
+              - { name: value, label: Value, widget: string }
+          - { name: body, label: "Text under the details", widget: markdown, required: false }
       - name: home
         label: Homepage
         file: _data/home.yml
@@ -95,6 +204,7 @@ collections:
             widget: object
             collapsed: true
             fields:
+              - { name: services_label, label: "Services link", widget: string }
               - { name: about_label, label: "About link", widget: string }
               - { name: insights_label, label: "Blog link", widget: string }
               - { name: cta_label, label: "Button", widget: string }
@@ -137,6 +247,7 @@ collections:
                   - { name: text, label: "Description", widget: text }
                   - { name: points, label: "Bullet points", widget: list, required: false, field: { name: point, label: Point, widget: string } }
                   - { name: full_width, label: "Full-width card", widget: boolean, required: false, default: false }
+                  - { name: link, label: "Service page link", widget: string, required: false, hint: "e.g. /services/seo-content-strategy" }
               - label: "Add-on service box"
                 name: extra
                 widget: object
@@ -145,6 +256,8 @@ collections:
                   - { name: title, label: "Title", widget: string }
                   - { name: text, label: "Description", widget: text }
                   - { name: tags, label: "Tags", widget: list, required: false, field: { name: tag, label: Tag, widget: string } }
+                  - { name: link, label: "Service page link", widget: string, required: false }
+              - { name: card_link_text, label: "Card link text", widget: string, required: false }
           - label: "Industries"
             name: industries
             widget: object

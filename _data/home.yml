@@ -5,6 +5,7 @@ nav:
   about_label: About
   insights_label: Blog
   cta_label: Book a consultation
+  services_label: Services
 hero:
   eyebrow: Your SEO & content partner
   heading_start: SEO and content that put
@@ -36,6 +37,7 @@ services:
     - Content gap analysis
     - Article programmes and internal linking
     full_width: false
+    link: /services/seo-content-strategy
   - tag: LINKS & PR
     title: Link building & digital PR
     text: Features and links from relevant publications, design and industry media and curated directories, plus updates to outdated mentions so they point to your own website.
@@ -44,6 +46,7 @@ services:
     - Industry directories and listings
     - Brand mention and source link corrections
     full_width: false
+    link: /services/link-building-digital-pr
   - tag: GEO
     title: AI search optimization
     text: Pages structured for AI assistants and answer engines to quote, with clear entities, precise answers, FAQ sections and specification-level detail.
@@ -52,6 +55,7 @@ services:
     - FAQ and entity markup
     - Visibility in AI Overviews and assistants
     full_width: false
+    link: /services/ai-search-optimization
   - tag: EN · AR · TR
     title: Multilingual localization
     text: A native version for each market, written in its own register, with localized meta titles, image alt texts and internal links, and Arabic and Turkish content delivered ready to publish.
@@ -60,6 +64,7 @@ services:
     - Multilingual keyword research
     - Publish-ready Arabic and Turkish files
     full_width: false
+    link: /services/multilingual-localization
   - tag: WEB
     title: Website restructuring & on-page SEO
     text: Post-launch restructuring of your pages for search and readability, from information architecture and heading hierarchy to page templates, meta data, schema and internal links, implemented page by page alongside your developers.
@@ -69,6 +74,7 @@ services:
     - Meta data and schema markup
     - Post-launch SEO fixes and page rewrites
     full_width: true
+    link: /services/website-restructuring-on-page-seo
   extra:
     label: Also available
     title: Social content & graphics
@@ -78,6 +84,8 @@ services:
     - Google Business Profile
     - LinkedIn
     - Instagram
+    link: /services/social-content-graphics
+  card_link_text: Explore the service →
 industries:
   eyebrow: Industries
   heading: Sectors known from the inside
