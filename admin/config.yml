@@ -145,6 +145,32 @@ collections:
     label: Website pages
     editor: { preview: false }
     files:
+      - name: services_hub
+        label: Services & Blog overview pages
+        file: _data/pages.yml
+        format: yaml
+        fields:
+          - label: "Services overview page"
+            name: services_hub
+            widget: object
+            fields:
+              - { name: meta_title, label: "Meta title", widget: string }
+              - { name: description, label: "Meta description", widget: text }
+              - { name: heading, label: "Heading (H1)", widget: string }
+              - { name: intro, label: "Intro", widget: text }
+              - { name: cta_heading, label: "CTA heading", widget: string }
+              - { name: cta_text, label: "CTA text", widget: text }
+              - { name: cta_button, label: "CTA button", widget: string }
+          - label: "Blog page"
+            name: blog_hub
+            widget: object
+            fields:
+              - { name: meta_title, label: "Meta title", widget: string }
+              - { name: description, label: "Meta description", widget: text }
+              - { name: eyebrow, label: "Small label", widget: string }
+              - { name: heading, label: "Heading (H1)", widget: string }
+              - { name: intro, label: "Intro", widget: text }
+              - { name: card_link_text, label: "Card link text", widget: string }
       - name: about
         label: About page
         file: about.md

@@ -1,14 +1,13 @@
 ---
 layout: page
 title: Services
+data_key: services_hub
 permalink: /services
-meta_title: "SEO, Content, Link Building & Localization Services | Chrysaleon"
-description: "Chrysaleon services: SEO and content strategy, link building and digital PR, AI search optimization, Arabic, English and Turkish localization, and website restructuring."
 ---
 <header class="pg-hero">
   <p class="crumbs"><a href="/">Home</a> / Services</p>
-  <h1>Services for brands that want to lead search</h1>
-  <p class="lede">Strategy, content, links, AI visibility and native localization in English, Arabic and Turkish, each available as a single deliverable or combined into a full programme.</p>
+  <h1>{{ site.data.pages.services_hub.heading }}</h1>
+  <p class="lede">{{ site.data.pages.services_hub.intro }}</p>
 </header>
 
 <section class="pg-sec">
@@ -22,8 +21,8 @@ description: "Chrysaleon services: SEO and content strategy, link building and d
 
 <div class="cta-band">
   <div>
-    <h2>Not sure where to start?</h2>
-    <p>Fill out the contact form with your website and goals, and receive a recommendation for the services that fit.</p>
+    <h2>{{ site.data.pages.services_hub.cta_heading }}</h2>
+    <p>{{ site.data.pages.services_hub.cta_text }}</p>
   </div>
-  <a class="btn primary" href="/contact">Fill out the contact form</a>
+  <a class="btn primary" href="/contact">{{ site.data.pages.services_hub.cta_button }}</a>
 </div>

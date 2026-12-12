@@ -8,8 +8,8 @@ title: Blog
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 {% assign pn = paginator.page | default: 1 %}
-<title>{% if pn > 1 %}SEO, Content and Localization Insights – Page {{ pn }} | Chrysaleon{% else %}SEO, Content and Localization Insights | Chrysaleon Blog{% endif %}</title>
-<meta name="description" content="Guides on SEO, AI search, link building, website restructuring and Arabic, English and Turkish localization for premium brands.">
+<title>{% assign bh = site.data.pages.blog_hub %}{{ bh.meta_title }}{% if pn > 1 %} – Page {{ pn }}{% endif %}</title>
+<meta name="description" content="{{ site.data.pages.blog_hub.description | escape }}">
 <link rel="canonical" href="{{ site.url }}{% if pn > 1 %}/blog/page{{ pn }}/{% else %}/blog/{% endif %}">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Chrysaleon Blog">
@@ -133,9 +133,9 @@ nav{padding-block:16px}
 
 <main class="wrap wide">
   <header class="bhead">
-    <p class="eyebrow">Blog</p>
-    <h1>Insights on search, content and new markets</h1>
-    <p>Practical guides on SEO, AI search, link building and localization for brands in luxury real estate, design, hospitality and beyond.</p>
+    <p class="eyebrow">{{ site.data.pages.blog_hub.eyebrow }}</p>
+    <h1>{{ site.data.pages.blog_hub.heading }}</h1>
+    <p>{{ site.data.pages.blog_hub.intro }}</p>
   </header>
 
   <div class="grid">
@@ -146,7 +146,7 @@ nav{padding-block:16px}
         <div class="meta"><span>{{ post.category }}</span><span>{{ post.date | date: "%-d %b %Y" }}</span>{% if post.read_time %}<span>{{ post.read_time }}</span>{% endif %}</div>
         <h2>{{ post.title }}</h2>
         <p>{{ post.card_summary | default: post.description }}</p>
-        <span class="more">Read the article →</span>
+        <span class="more">{{ site.data.pages.blog_hub.card_link_text }}</span>
       </div>
     </a>
     {% endfor %}

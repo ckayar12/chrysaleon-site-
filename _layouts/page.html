@@ -6,14 +6,14 @@ layout: null
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-{% assign pt = page.meta_title | default: page.title | append: " | Chrysaleon" %}{% if page.meta_title %}{% assign pt = page.meta_title %}{% endif %}
+{% assign pd = page.description %}{% assign pt = page.title | append: " | Chrysaleon" %}{% if page.meta_title %}{% assign pt = page.meta_title %}{% endif %}{% if page.data_key %}{% assign dk = site.data.pages[page.data_key] %}{% assign pt = dk.meta_title %}{% assign pd = dk.description %}{% endif %}
 <title>{{ pt | escape }}</title>
-<meta name="description" content="{{ page.description | escape }}">
+<meta name="description" content="{{ pd | escape }}">
 <link rel="canonical" href="{{ site.url }}{{ page.url }}">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Chrysaleon Search &amp; Content">
 <meta property="og:title" content="{{ pt | escape }}">
-<meta property="og:description" content="{{ page.description | escape }}">
+<meta property="og:description" content="{{ pd | escape }}">
 <meta property="og:url" content="{{ site.url }}{{ page.url }}">
 <meta property="og:image" content="{{ site.url }}{{ page.share_image | default: '/assets/img/chrysaleon-share.png' }}">
 <meta name="twitter:card" content="summary_large_image">
