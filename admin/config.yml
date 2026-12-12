@@ -35,6 +35,7 @@ collections:
     view_filters: []
     fields:
       - { name: layout, widget: hidden, default: insight }
+      - { name: published, label: "Published (visible on the website)", widget: boolean, default: true, required: false, hint: "Switch off to keep an article as a draft. It stays here in the dashboard but is hidden from the site." }
       - { name: title, label: "Title (H1)", widget: string }
       - name: slug
         label: "URL slug"
