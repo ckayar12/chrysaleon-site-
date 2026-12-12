@@ -597,8 +597,11 @@ nav{padding-block:16px}
         <h2 data-i18n="ct_h2">Start your project</h2>
         <p data-i18n="ct_p">Fill out the form with your website and the markets you want to reach. Expect a reply with a first assessment within two working days.</p>
       </div>
-      <form class="form" id="enquiry" name="enquiry" method="POST" data-netlify="true" netlify-honeypot="bot-field" novalidate>
-        <input type="hidden" name="form-name" value="enquiry"><p hidden><label>Leave empty <input name="bot-field"></label></p>
+      <form class="form" id="enquiry" action="https://api.web3forms.com/submit" method="POST" novalidate>
+        <input type="hidden" name="access_key" value="f0ed68ba-15c8-4977-9986-bd77e35ae232">
+        <input type="hidden" name="subject" value="New enquiry from chrysaleon.com">
+        <input type="hidden" name="from_name" value="Chrysaleon website">
+        <input type="checkbox" name="botcheck" class="hidden" style="display:none" tabindex="-1" autocomplete="off">
         <div class="row2">
           <label class="field"><span data-i18n="fm_name">Full name</span><input id="fm-name" name="name" type="text" autocomplete="name" required></label>
           <label class="field"><span data-i18n="fm_email">Work email</span><input id="fm-email" name="email" type="email" autocomplete="email" required></label>
@@ -673,7 +676,7 @@ document.querySelectorAll(".lang button").forEach(b=>b.addEventListener("click",
 document.querySelectorAll("[data-i18n-ph]").forEach(el=>{EN["ph_"+el.dataset.i18nPh]=el.getAttribute("placeholder");});
 const _setLang=setLang;
 setLang=function(l){_setLang(l);document.querySelectorAll("[data-i18n-ph]").forEach(el=>{const k=el.dataset.i18nPh;const v=l==="tr"?TR[k]:EN["ph_"+k];if(v)el.setAttribute("placeholder",v);});};
-/* Enquiry form: submissions go to Netlify Forms. */
+/* Enquiry form: submissions go to Web3Forms, which emails them. */
 document.getElementById("enquiry").addEventListener("submit",e=>{
   e.preventDefault();
   const f=e.target, name=f.name.value.trim(), email=f.email.value.trim();
@@ -682,8 +685,12 @@ document.getElementById("enquiry").addEventListener("submit",e=>{
   if(!ok) return;
   const btn=f.querySelector('button[type="submit"]');
   btn.disabled=true;
-  fetch("/",{method:"POST",headers:{"Content-Type":"application/x-www-form-urlencoded"},body:new URLSearchParams(new FormData(f)).toString()})
-    .then(r=>{if(!r.ok) throw 0; btn.hidden=true; document.getElementById("fm-ok").hidden=false;})
+  const fd=new FormData(f), data={};
+  for (const [k,v] of fd.entries()) { if (k==="services") data.services = data.services ? data.services+", "+v : v; else if (k!=="consent") data[k]=v; }
+  data.consent = f.consent.checked ? "Agreed to privacy notice" : "";
+  data.replyto = data.email;
+  fetch("https://api.web3forms.com/submit",{method:"POST",headers:{"Content-Type":"application/json",Accept:"application/json"},body:JSON.stringify(data)})
+    .then(r=>r.json()).then(j=>{if(!j.success) throw 0; btn.hidden=true; document.getElementById("fm-ok").hidden=false;})
     .catch(()=>{btn.disabled=false; document.getElementById("fm-err").hidden=false;});
 });
 document.getElementById("pn-toggle").addEventListener("click",e=>{e.preventDefault();const n=document.getElementById("privacy-notice");n.hidden=!n.hidden;});
