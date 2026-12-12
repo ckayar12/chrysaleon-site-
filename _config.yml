@@ -1,0 +1,25 @@
+title: Chrysaleon Search & Content
+description: SEO, content strategy, link building, AI search optimization and EN/AR/TR localization for premium brands.
+url: "https://chrysaleon.com"
+# Temporary while the site lives at ckayar12.github.io/chrysaleon-site-
+# Set to "" once chrysaleon.com is connected.
+baseurl: "/chrysaleon-site-"
+
+collections:
+  insights:
+    output: true
+    permalink: /:name
+
+defaults:
+  - scope:
+      path: ""
+      type: insights
+    values:
+      layout: insight
+
+plugins:
+  - jekyll-sitemap
+
+exclude:
+  - README.md
+  - netlify.toml

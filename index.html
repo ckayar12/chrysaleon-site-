@@ -1,3 +1,6 @@
+---
+layout: null
+---
 <!doctype html>
 <html lang="en">
 <head>
@@ -569,12 +572,15 @@ nav{padding-block:16px}
       <p data-i18n="ins_p">Practical articles for brands in luxury design, hospitality and real estate.</p>
     </div>
     <div class="insights">
-      <a class="post" href="turkish-brands-gulf-seo.html">
-        <div class="meta"><span data-i18n="post1_cat">International SEO</span><span data-i18n="post1_time">9 min read</span></div>
-        <h3 data-i18n="post1_h">Gulf SEO for Turkish Brands: A Localization and Ranking Checklist</h3>
-        <p data-i18n="post1_p">Site structure, hreflang, Arabic keyword research, local trust signals and regional links for Turkish brands entering Saudi Arabia, the UAE and Qatar.</p>
-        <span class="more" data-i18n="post_more">Read the guide →</span>
+      {% assign posts = site.insights | sort: "date" | reverse %}
+      {% for post in posts limit: 4 %}
+      <a class="post" href="{{ post.url | relative_url }}">
+        <div class="meta"><span>{{ post.category }}</span>{% if post.read_time %}<span>{{ post.read_time }}</span>{% endif %}</div>
+        <h3>{{ post.title }}</h3>
+        <p>{{ post.card_summary | default: post.description }}</p>
+        <span class="more">Read the guide →</span>
       </a>
+      {% endfor %}
       <div class="upnext">
         <p class="eyebrow" data-i18n="ins_next">Coming next</p>
         <div data-i18n="next1">Restaurant SEO: building a Google Business Profile that fills tables</div>

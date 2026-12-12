@@ -1,0 +1,74 @@
+backend:
+  name: github
+  repo: ckayar12/chrysaleon-site-
+  branch: main
+  commit_messages:
+    create: "Add insight: {{slug}}"
+    update: "Update insight: {{slug}}"
+    delete: "Delete insight: {{slug}}"
+    uploadMedia: "Upload image: {{path}}"
+    deleteMedia: "Delete image: {{path}}"
+
+site_url: https://chrysaleon.com
+display_url: https://chrysaleon.com
+logo_url: https://ckayar12.github.io/chrysaleon-site-/favicon.svg
+
+media_folder: assets/uploads
+public_folder: /assets/uploads
+
+slug:
+  encoding: ascii
+  clean_accents: true
+
+collections:
+  - name: insights
+    label: Insights (Blog)
+    label_singular: Article
+    folder: _insights
+    create: true
+    delete: true
+    extension: md
+    format: frontmatter
+    slug: "{{fields.slug}}"
+    summary: "{{title}} · {{date | date('DD MMM YYYY')}}"
+    sortable_fields: [date, title]
+    view_filters: []
+    fields:
+      - { name: layout, widget: hidden, default: insight }
+      - { name: title, label: "Title (H1)", widget: string }
+      - name: slug
+        label: "URL slug"
+        widget: string
+        hint: "Lowercase words with hyphens, e.g. restaurant-seo-google-business-profile. Becomes chrysaleon.com/<slug>. Do not change it after publishing."
+        pattern: ['^[a-z0-9]+(?:-[a-z0-9]+)*$', "Use lowercase letters, numbers and hyphens only"]
+      - { name: meta_title, label: "Meta title", widget: string, required: false, hint: "Shown in Google. Keep it within about 60 characters. Leave empty to use the H1." }
+      - { name: description, label: "Meta description", widget: text, hint: "Shown in Google, about 150–160 characters." }
+      - { name: date, label: "Publish date", widget: datetime, date_format: "YYYY-MM-DD", time_format: false, format: "YYYY-MM-DD" }
+      - { name: category, label: "Category", widget: string, default: "SEO", hint: "Shown above the title, e.g. International SEO, Restaurant SEO, AI Search." }
+      - { name: read_time, label: "Read time", widget: string, required: false, default: "6 min read" }
+      - { name: card_summary, label: "Homepage card summary", widget: text, required: false, hint: "One or two sentences for the Insights card on the homepage. Leave empty to use the meta description." }
+      - { name: excerpt_text, label: "Excerpt (italic intro above the opening paragraph)", widget: text, required: false }
+      - { name: cover, label: "Cover image", widget: image, required: false }
+      - { name: cover_alt, label: "Cover image alt text", widget: string, required: false }
+      - { name: body, label: "Article body", widget: markdown }
+      - name: checklist_heading
+        label: "Checklist heading"
+        widget: string
+        required: false
+        hint: "Optional. Defaults to 'The checklist at a glance'."
+      - name: checklist
+        label: "Checklist (optional box after the article)"
+        widget: list
+        required: false
+        field: { name: item, label: Item, widget: string }
+      - name: faq
+        label: "FAQ (adds FAQ schema for Google)"
+        widget: list
+        required: false
+        summary: "{{fields.question}}"
+        fields:
+          - { name: question, label: Question, widget: string }
+          - { name: answer, label: Answer, widget: text }
+      - { name: cta_heading, label: "Closing CTA heading", widget: string, required: false, hint: "Vary this per article." }
+      - { name: cta_text, label: "Closing CTA text", widget: text, required: false }
+      - { name: cta_button, label: "CTA button text", widget: string, required: false, default: "Fill out the contact form" }
