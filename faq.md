@@ -1,0 +1,56 @@
+---
+layout: faq
+permalink: /faq
+title: "Frequently asked questions"
+meta_title: "FAQ: SEO, Content & Digital PR Services | Chrysaleon"
+description: "Answers to common questions about working with Chrysaleon: how projects start, pricing and payment, SEO timelines, reporting, languages, AI and content ownership."
+eyebrow: "FAQ"
+intro: "Clear answers about how Chrysaleon works, from the first enquiry to monthly reporting, in one place."
+cover_image: /assets/pages/faq-cover.jpg
+groups:
+  - title: "Working together"
+    intro: "Who you work with, which markets and industries Chrysaleon serves, and how a project begins."
+    items:
+      - question: "Who will I work with?"
+        answer: "You work directly with the founder of Chrysaleon, a senior specialist with more than ten years in SEO, content and digital marketing. The same person researches your market, plans the work and writes or reviews every deliverable, so you always deal with the expert doing the work."
+      - question: "Do you work with clients outside Türkiye?"
+        answer: "Yes. Chrysaleon works remotely with brands in Türkiye, the Gulf, Europe and beyond, schedules calls across time zones and runs projects in English or Turkish, with Arabic content handled through native localization."
+      - question: "Which industries do you specialise in?"
+        answer: "Chrysaleon focuses on luxury real estate, interior design and architecture, hospitality and restaurants, engineering and construction, and founders building a personal brand. Specialist knowledge of each field gives the content the named materials, methods and details buyers recognise."
+      - question: "How does a project start?"
+        answer: "Every project starts with the contact form. You receive a first assessment within two working days, then a short call to agree the scope, deliverables and timeline, followed by a written proposal with a fixed price."
+  - title: "Pricing and payment"
+    intro: "How projects, retainers and programmes are priced and paid."
+    items:
+      - question: "How much do your services cost?"
+        answer: "Each project receives a fixed written quote based on its scope, and nothing is billed outside it. Services are available as single deliverables, monthly retainers or six-month programmes, and the full price guide comes with the first reply to your enquiry."
+      - question: "How does payment work?"
+        answer: "Single projects are paid 50% to begin and 50% on delivery. Retainers and programmes are billed monthly in advance. Prices are in US dollars, and publisher fees or paid tools are billed at cost only with your approval first."
+      - question: "Is there a minimum commitment?"
+        answer: "Single projects carry no commitment beyond the agreed scope. Retainers run for a minimum of three months and programmes for six months, because search results build steadily over that period."
+  - title: "Results and reporting"
+    intro: "What to expect from SEO work and how progress is measured."
+    items:
+      - question: "How long does SEO take to show results?"
+        answer: "Technical fixes and improved pages can move rankings within weeks. New content and competitive keywords usually build over three to six months, and results grow as each topic cluster expands."
+      - question: "Can you guarantee first-page rankings?"
+        answer: "Rankings depend on search engines and on what competitors publish, so Chrysaleon commits to the work itself: proven methods, clear targets agreed at the start and transparent monthly reporting on every action and result."
+      - question: "How will I know the work is performing?"
+        answer: "Monthly reports show rankings, traffic, enquiries and the work completed, followed by a short call to agree the next priorities. Programmes also include a live reporting dashboard."
+      - question: "Do you need access to our website?"
+        answer: "Read access to Google Search Console and analytics gives the most accurate picture. Content arrives as publish-ready Word files with metadata and alt texts, or goes straight into your CMS on request."
+  - title: "Languages and content"
+    intro: "How multilingual work, writing and ownership are handled."
+    items:
+      - question: "Which languages do you work in?"
+        answer: "Chrysaleon writes natively in English and Turkish and manages Arabic localization end to end, with keyword research, metadata and alt texts prepared for each market."
+      - question: "How does localization differ from translation?"
+        answer: "Localization rewrites each page for its market, with local keywords, examples, prices, names and calls to action, so the page reads as if it began in that language. Translation renders the original sentences into another language."
+      - question: "Do you use AI to write content?"
+        answer: "Every piece is researched, written and edited by a specialist. Software supports research and quality checks, while the writing itself carries human judgement and industry knowledge."
+      - question: "Who owns the content?"
+        answer: "Once a project is paid in full, every deliverable belongs to you, including articles, page copy, metadata, reports and keyword maps."
+cta_heading: "Still have a question?"
+cta_text: "Fill out the contact form with your website and your question, and receive a reply within two working days."
+cta_button: "Fill out the contact form"
+---

@@ -234,6 +234,46 @@ collections:
               - { name: label, label: Label, widget: string }
               - { name: value, label: Value, widget: string }
           - { name: body, label: "Text under the details", widget: markdown, required: false }
+      - name: faq
+        label: FAQ page
+        file: faq.md
+        fields:
+          - { name: layout, widget: hidden, default: faq }
+          - { name: permalink, widget: hidden, default: /faq }
+          - { name: title, label: "Heading (H1)", widget: string }
+          - { name: meta_title, label: "Meta title", widget: string }
+          - { name: description, label: "Meta description", widget: text }
+          - { name: eyebrow, label: "Small label", widget: string, required: false }
+          - { name: intro, label: "Intro", widget: text, required: false }
+          - { name: cover_image, label: "Cover image", widget: image, required: false }
+          - name: groups
+            label: "Question groups"
+            widget: list
+            summary: "{{fields.title}}"
+            fields:
+              - { name: title, label: "Group title", widget: string }
+              - { name: intro, label: "Group intro", widget: text, required: false }
+              - name: items
+                label: "Questions"
+                widget: list
+                summary: "{{fields.question}}"
+                fields:
+                  - { name: question, label: Question, widget: string }
+                  - { name: answer, label: Answer, widget: text }
+          - { name: cta_heading, label: "CTA heading", widget: string, required: false }
+          - { name: cta_text, label: "CTA text", widget: text, required: false }
+          - { name: cta_button, label: "CTA button", widget: string, required: false }
+      - name: privacy
+        label: Privacy Policy
+        file: privacy-policy.md
+        fields:
+          - { name: layout, widget: hidden, default: page }
+          - { name: permalink, widget: hidden, default: /privacy-policy }
+          - { name: title, label: "Title", widget: string }
+          - { name: meta_title, label: "Meta title", widget: string }
+          - { name: description, label: "Meta description", widget: text }
+          - { name: updated, label: "Last updated (date shown on the page)", widget: string }
+          - { name: body, label: "Policy text (HTML and Markdown)", widget: code, output_code_only: true, default_language: html }
       - name: home
         label: Homepage
         file: _data/home.yml

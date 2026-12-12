@@ -131,6 +131,22 @@ background:linear-gradient(90deg,rgba(10,10,11,.97) 0%,rgba(10,10,11,.88) 38%,rg
 .tag{font:500 12px var(--f-mono);color:var(--accent);letter-spacing:.06em;text-transform:uppercase}
 @media (max-width:860px){.cards,.rel,.svc-grid{grid-template-columns:1fr}.numsteps{grid-template-columns:1fr 1fr}.ticks{grid-template-columns:1fr}}
 @media (max-width:560px){.numsteps{grid-template-columns:1fr}.cta-band{padding:28px}}
+/* FAQ page */
+.faq-group{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,8fr);gap:clamp(28px,5vw,72px);align-items:start;padding-block:48px;border-top:1px solid var(--line)}
+.faq-group-h{position:sticky;top:24px;display:flex;flex-direction:column;gap:10px}
+.faq-group-h .sg-num{font-family:var(--f-display);font-style:italic;font-size:48px;line-height:.9;background:var(--gold-grad);-webkit-background-clip:text;background-clip:text;color:transparent}
+.faq-group-h h2{font-size:clamp(26px,2.6vw,34px);line-height:1.1;margin:0;background:var(--gold-grad);-webkit-background-clip:text;background-clip:text;color:transparent}
+.faq-group-h p{font-family:"Source Serif 4",Georgia,serif;font-size:15.5px;line-height:1.65;color:#B9B2A6;margin:0}
+.faq-group .faq-a p{font-family:"Source Serif 4",Georgia,serif;font-size:16px;line-height:1.7;color:#CFC7B9}
+.faq-group .faq-item h3{font-size:20px}
+@media (max-width:860px){.faq-group{grid-template-columns:1fr;gap:20px}.faq-group-h{position:static}}
+/* legal page */
+.legal{max-width:760px;padding-block:24px 64px}
+.legal h1{font-size:clamp(36px,4.4vw,52px);margin:8px 0 10px}
+.legal .updated{font:500 12px var(--f-mono);letter-spacing:.1em;text-transform:uppercase;color:var(--accent);margin:0 0 32px}
+.legal .prose p,.legal .prose li{font-family:"Source Serif 4",Georgia,serif;font-size:16.5px;line-height:1.75;color:#CFC7B9}
+.legal .prose h2{font-size:clamp(24px,2.4vw,30px);margin:40px 0 12px;background:var(--gold-grad);-webkit-background-clip:text;background-clip:text;color:transparent}
+.legal .prose a{color:#D9BE8E}
 /* calmer editorial split sizing */
 .svc-split{padding-block:56px}
 .split-prose{column-gap:clamp(28px,5vw,72px)}
