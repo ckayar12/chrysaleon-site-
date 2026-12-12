@@ -2,10 +2,11 @@ seo:
   title: Chrysaleon Search & Content
   description: 'Chrysaleon: SEO, content strategy, link building, AI search optimization and EN/AR/TR localization for premium brands across Türkiye, the Gulf and Europe.'
 nav:
-  about_label: About
-  insights_label: Blog
-  cta_label: Book a consultation
+  home_label: Home
+  about_label: About Us
   services_label: Services
+  insights_label: Blog
+  cta_label: Contact Us
 hero:
   eyebrow: Your SEO & content partner
   heading_start: SEO and content that put

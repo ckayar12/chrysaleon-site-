@@ -204,10 +204,11 @@ collections:
             widget: object
             collapsed: true
             fields:
+              - { name: home_label, label: "Home link", widget: string }
               - { name: services_label, label: "Services link", widget: string }
               - { name: about_label, label: "About link", widget: string }
               - { name: insights_label, label: "Blog link", widget: string }
-              - { name: cta_label, label: "Button", widget: string }
+              - { name: cta_label, label: "Contact button", widget: string }
           - label: "Hero (top of the page)"
             name: hero
             widget: object
