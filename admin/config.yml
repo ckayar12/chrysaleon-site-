@@ -154,6 +154,8 @@ collections:
             name: services_hub
             widget: object
             fields:
+              - { name: cover_image, label: "Cover image", widget: image, required: false }
+              - { name: eyebrow, label: "Small label", widget: string, required: false }
               - { name: meta_title, label: "Meta title", widget: string }
               - { name: description, label: "Meta description", widget: text }
               - { name: heading, label: "Heading (H1)", widget: string }
@@ -165,6 +167,7 @@ collections:
             name: blog_hub
             widget: object
             fields:
+              - { name: cover_image, label: "Cover image", widget: image, required: false }
               - { name: meta_title, label: "Meta title", widget: string }
               - { name: description, label: "Meta description", widget: text }
               - { name: eyebrow, label: "Small label", widget: string }

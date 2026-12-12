@@ -103,6 +103,15 @@ nav{padding-block:16px}
 .navl{display:flex;gap:20px;align-items:center;flex-wrap:wrap}.navl a{font-size:14px;text-decoration:none;color:var(--muted)}.navl a:hover{color:var(--ink)}.navl a.back{color:var(--ink)}@media (max-width:560px){.navl{gap:12px}.navl a{font-size:13px}}
 </style>
 <style>
+.ab-hero{position:relative;margin:28px 0 36px;border-radius:28px;overflow:hidden;border:1px solid rgba(184,149,100,.28);min-height:460px;display:flex;align-items:center;
+background:linear-gradient(90deg,rgba(10,10,11,.97) 0%,rgba(10,10,11,.88) 38%,rgba(10,10,11,.35) 70%,rgba(10,10,11,.1) 100%),var(--ab-img,none) right center/cover no-repeat,#0A0A0B}
+.ab-hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 60%,rgba(10,10,11,.6));pointer-events:none}
+.ab-hero-in{position:relative;z-index:1;padding:64px clamp(28px,5vw,72px);max-width:680px}
+.ab-hero h1{font-size:clamp(40px,5vw,62px);line-height:1.05;margin:14px 0 18px}
+.ab-hero .lede{color:var(--muted);font-size:18px;margin:0}
+.crumbs{font:500 12px var(--f-mono);letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin:0 0 22px}
+.crumbs a{color:var(--muted);text-decoration:none}
+@media (max-width:960px){.ab-hero{min-height:0;background:linear-gradient(180deg,rgba(10,10,11,.55),rgba(10,10,11,.96) 70%),var(--ab-img,none) 70% center/cover no-repeat,#0A0A0B}}
 .wrap.wide{max-width:1080px}
 .bhead{padding-block:60px 30px;max-width:760px}
 .bhead h1{margin-bottom:14px}
@@ -132,10 +141,14 @@ nav{padding-block:16px}
 </nav>
 
 <main class="wrap wide">
-  <header class="bhead">
-    <p class="eyebrow">{{ site.data.pages.blog_hub.eyebrow }}</p>
-    <h1>{{ site.data.pages.blog_hub.heading }}</h1>
-    <p>{{ site.data.pages.blog_hub.intro }}</p>
+  {% assign bh = site.data.pages.blog_hub %}
+  <header class="ab-hero"{% if bh.cover_image %} style="--ab-img:url('{{ bh.cover_image }}')"{% endif %}>
+    <div class="ab-hero-in">
+      <p class="crumbs"><a href="/">Home</a> / Blog{% if paginator.page > 1 %} / Page {{ paginator.page }}{% endif %}</p>
+      <p class="eyebrow">{{ bh.eyebrow }}</p>
+      <h1>{{ bh.heading }}</h1>
+      <p class="lede">{{ bh.intro }}</p>
+    </div>
   </header>
 
   <div class="grid">

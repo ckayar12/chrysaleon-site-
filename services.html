@@ -4,13 +4,21 @@ title: Services
 data_key: services_hub
 permalink: /services
 ---
-<header class="pg-hero">
-  <p class="crumbs"><a href="/">Home</a> / Services</p>
-  <h1>{{ site.data.pages.services_hub.heading }}</h1>
-  <p class="lede">{{ site.data.pages.services_hub.intro }}</p>
+{% assign sh = site.data.pages.services_hub %}
+<header class="ab-hero"{% if sh.cover_image %} style="--ab-img:url('{{ sh.cover_image }}')"{% endif %}>
+  <div class="ab-hero-in">
+    <p class="crumbs"><a href="/">Home</a> / Services</p>
+    <p class="eyebrow">{{ sh.eyebrow | default: "Services" }}</p>
+    <h1>{{ sh.heading }}</h1>
+    <p class="lede">{{ sh.intro }}</p>
+    <div class="ctas" style="margin-top:28px">
+      <a class="btn primary" href="/contact">{{ sh.cta_button }}</a>
+      <a class="btn" href="#all-services">View all services</a>
+    </div>
+  </div>
 </header>
 
-<section class="pg-sec">
+<section class="pg-sec" id="all-services">
   <div class="svc-grid">
     {% assign svcs = site.services | sort: "order" %}
     {% for s in svcs %}
