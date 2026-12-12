@@ -72,3 +72,171 @@ collections:
       - { name: cta_heading, label: "Closing CTA heading", widget: string, required: false, hint: "Vary this per article." }
       - { name: cta_text, label: "Closing CTA text", widget: text, required: false }
       - { name: cta_button, label: "CTA button text", widget: string, required: false, default: "Fill out the contact form" }
+
+  - name: pages
+    label: Website pages
+    editor: { preview: false }
+    files:
+      - name: home
+        label: Homepage
+        file: _data/home.yml
+        format: yaml
+        fields:
+          - label: "Google listing (SEO)"
+            name: seo
+            widget: object
+            fields:
+              - { name: title, label: "Meta title", widget: string, hint: "About 60 characters." }
+              - { name: description, label: "Meta description", widget: text, hint: "About 150–160 characters." }
+          - label: "Top menu"
+            name: nav
+            widget: object
+            collapsed: true
+            fields:
+              - { name: about_label, label: "About link", widget: string }
+              - { name: insights_label, label: "Insights link", widget: string }
+              - { name: cta_label, label: "Button", widget: string }
+          - label: "Hero (top of the page)"
+            name: hero
+            widget: object
+            fields:
+              - { name: eyebrow, label: "Small label above the heading", widget: string }
+              - { name: heading_start, label: "Heading – first part", widget: string }
+              - { name: heading_highlight, label: "Heading – gold italic part", widget: string }
+              - { name: heading_end, label: "Heading – last part", widget: string }
+              - { name: lede, label: "Intro text", widget: text }
+              - { name: button_primary, label: "Main button", widget: string }
+              - { name: button_secondary, label: "Second button", widget: string }
+              - { name: search_example, label: "Search bar text in the gold arch", widget: string }
+              - { name: result_example, label: "Top result text in the gold arch", widget: string }
+          - label: "Highlights strip (under the hero)"
+            name: highlights
+            widget: list
+            summary: "{{fields.value}} – {{fields.label}}"
+            fields:
+              - { name: value, label: "Big text", widget: string }
+              - { name: label, label: "Small text", widget: string }
+          - label: "Services"
+            name: services
+            widget: object
+            collapsed: true
+            fields:
+              - { name: eyebrow, label: "Section label", widget: string }
+              - { name: heading, label: "Heading", widget: string }
+              - { name: intro, label: "Intro", widget: text, required: false }
+              - label: "Service cards"
+                name: items
+                widget: list
+                summary: "{{fields.title}}"
+                hint: "These also appear as the service choices in the contact form."
+                fields:
+                  - { name: tag, label: "Tag", widget: string }
+                  - { name: title, label: "Title", widget: string }
+                  - { name: text, label: "Description", widget: text }
+                  - { name: points, label: "Bullet points", widget: list, required: false, field: { name: point, label: Point, widget: string } }
+                  - { name: full_width, label: "Full-width card", widget: boolean, required: false, default: false }
+              - label: "Add-on service box"
+                name: extra
+                widget: object
+                fields:
+                  - { name: label, label: "Label", widget: string }
+                  - { name: title, label: "Title", widget: string }
+                  - { name: text, label: "Description", widget: text }
+                  - { name: tags, label: "Tags", widget: list, required: false, field: { name: tag, label: Tag, widget: string } }
+          - label: "Industries"
+            name: industries
+            widget: object
+            collapsed: true
+            fields:
+              - { name: eyebrow, label: "Section label", widget: string }
+              - { name: heading, label: "Heading", widget: string }
+              - label: "Industry cards"
+                name: items
+                widget: list
+                summary: "{{fields.title}}"
+                fields:
+                  - { name: title, label: "Title", widget: string }
+                  - { name: text, label: "Description", widget: text }
+          - label: "Selected work"
+            name: work
+            widget: object
+            collapsed: true
+            fields:
+              - { name: eyebrow, label: "Section label", widget: string }
+              - { name: heading, label: "Heading", widget: string }
+              - { name: intro, label: "Intro", widget: text, required: false }
+              - label: "Projects"
+                name: items
+                widget: list
+                summary: "{{fields.title}}"
+                fields:
+                  - { name: client, label: "Client line", widget: string }
+                  - { name: title, label: "Project title", widget: string }
+                  - { name: text, label: "Description", widget: text }
+                  - { name: tags, label: "Tags", widget: list, required: false, field: { name: tag, label: Tag, widget: string } }
+          - label: "How a project runs"
+            name: process
+            widget: object
+            collapsed: true
+            fields:
+              - { name: eyebrow, label: "Section label", widget: string }
+              - { name: heading, label: "Heading", widget: string }
+              - label: "Steps (numbered automatically)"
+                name: steps
+                widget: list
+                summary: "{{fields.title}}"
+                fields:
+                  - { name: title, label: "Step title", widget: string }
+                  - { name: text, label: "Description", widget: text }
+          - label: "About"
+            name: about
+            widget: object
+            collapsed: true
+            fields:
+              - { name: eyebrow, label: "Section label", widget: string }
+              - { name: heading, label: "Heading", widget: string }
+              - { name: lead, label: "Opening paragraph (large)", widget: text, hint: "Wrap a word in *asterisks* to make it italic." }
+              - { name: paragraphs, label: "Paragraphs", widget: list, field: { name: paragraph, label: Paragraph, widget: text } }
+              - label: "Values"
+                name: values
+                widget: list
+                summary: "{{fields.title}}"
+                fields:
+                  - { name: title, label: "Title", widget: string }
+                  - { name: text, label: "Text", widget: text }
+              - label: "Facts card"
+                name: facts
+                widget: list
+                summary: "{{fields.label}}: {{fields.value}}"
+                fields:
+                  - { name: label, label: "Label", widget: string }
+                  - { name: value, label: "Value", widget: string }
+          - label: "Insights section"
+            name: insights
+            widget: object
+            collapsed: true
+            fields:
+              - { name: eyebrow, label: "Section label", widget: string }
+              - { name: heading, label: "Heading", widget: string }
+              - { name: intro, label: "Intro", widget: text, required: false }
+              - { name: card_link_text, label: "Card link text", widget: string }
+              - { name: coming_next_label, label: "'Coming next' label", widget: string }
+              - { name: coming_next, label: "Coming next titles", widget: list, required: false, field: { name: title, label: Title, widget: string } }
+          - label: "Contact"
+            name: contact
+            widget: object
+            collapsed: true
+            fields:
+              - { name: eyebrow, label: "Section label", widget: string }
+              - { name: heading, label: "Heading", widget: string }
+              - { name: text, label: "Text", widget: text }
+              - { name: button, label: "Send button", widget: string }
+              - { name: success_heading, label: "Thank-you heading", widget: string }
+              - { name: success_text, label: "Thank-you text", widget: text }
+              - { name: email_subject, label: "Subject of the enquiry email you receive", widget: string }
+          - label: "Footer"
+            name: footer
+            widget: object
+            collapsed: true
+            fields:
+              - { name: tagline, label: "Tagline", widget: string }
