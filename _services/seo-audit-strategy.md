@@ -34,7 +34,7 @@ deliverables:
 - Competitor gap summary
 - Keyword map in a shared spreadsheet
 - Six-month search roadmap
-- Reporting dashboard setup
+- Search Console and analytics setup
 - Walkthrough call with your team
 ideal_for:
 - title: Brands planning their next stage
