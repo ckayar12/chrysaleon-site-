@@ -90,8 +90,24 @@ layout: null
       {% if h.services.intro %}<p>{{ h.services.intro }}</p>{% endif %}
     </div>
     {% assign hs = site.services | sort: "order" %}
-    <div class="hsvc">
-      {% for x in hs %}{% if x.group == "Add-on" %}{% continue %}{% endif %}
+    {% for g in site.data.pages.services_hub.groups %}
+    <div class="svc-group">
+      <div class="svc-group-h">
+        <span class="sg-num">{{ forloop.index | prepend: "0" }}</span>
+        <div><p class="eyebrow">{{ g.name }}</p><h3 class="sg-title">{{ g.heading }}</h3></div>
+        <p class="sg-intro">{{ g.intro }}</p>
+      </div>
+      <div class="hsvc">
+        {% for x in hs %}{% if x.group == g.name %}
+        <a class="hsvc-card" href="{{ x.url }}">
+          {% if x.cover %}<img src="{{ x.cover }}" alt="{{ x.title | escape }}" loading="lazy" width="1600" height="900">{% endif %}
+          <div class="hsvc-in"><span class="hsvc-tag">{{ x.tag }}</span><h3>{{ x.title }}</h3><p>{{ x.summary | truncatewords: 16, "…" }}</p><span class="hsvc-more">{{ h.services.card_link_text | default: "Explore the service →" }}</span></div>
+        </a>
+        {% endif %}{% endfor %}
+      </div>
+    </div>
+    {% endfor %}
+    {% for x in hs %}{% if x.group == "Add-on" %}{% continue %}{% endif %}
       <a class="hsvc-card" href="{{ x.url }}">
         {% if x.cover %}<img src="{{ x.cover }}" alt="{{ x.title | escape }}" loading="lazy" width="1600" height="900">{% endif %}
         <div class="hsvc-in">
