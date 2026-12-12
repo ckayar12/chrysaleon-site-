@@ -37,9 +37,6 @@ nav{display:flex;align-items:center;justify-content:space-between;gap:16px;paddi
 .nav-right{display:flex;align-items:center;gap:18px}
 .nav-link{font-size:14px;font-weight:500;text-decoration:none;color:var(--muted)}
 .nav-link:hover{color:var(--ink)}
-.lang{display:inline-flex;border:1px solid var(--line);border-radius:999px;padding:3px;background:var(--surface)}
-.lang button{font:500 12px/1 var(--f-mono);letter-spacing:.06em;border:0;background:transparent;color:var(--muted);padding:7px 11px;border-radius:999px;cursor:pointer}
-.lang button[aria-pressed="true"]{background:var(--accent);color:var(--accent-ink)}
 .nav-cta{font-size:14px;font-weight:600;text-decoration:none;border-bottom:1.5px solid var(--accent)}
 
 .hero{display:grid;grid-template-columns:1.1fr .9fr;gap:40px;align-items:center;padding-block:64px 48px}
@@ -624,7 +621,7 @@ nav{padding-block:16px}
             </select>
           </label>
         </div>
-        <label class="field"><span data-i18n="fm_msg">Project details</span><textarea id="fm-msg" name="message" rows="4" data-i18n-ph="fm_msg_ph" placeholder="Your goals, timeline and anything we should know"></textarea></label>
+        <label class="field"><span data-i18n="fm_msg">Project details</span><textarea id="fm-msg" name="message" rows="4" data-i18n-ph="fm_msg_ph" placeholder="Your goals, timeline and any useful background"></textarea></label>
         <div class="privacy">
           <label class="consent"><input id="fm-consent" type="checkbox" name="consent"><span>I have read the <a href="#privacy-notice" id="pn-toggle">privacy notice</a> and agree to Chrysaleon using my details to respond to this enquiry.</span></label>
           <div class="pn" id="privacy-notice" hidden>
@@ -663,7 +660,7 @@ function setLang(l){
   document.querySelectorAll("[data-i18n-html]").forEach(el=>{const v=dict[el.dataset.i18nHtml]; if(v) el.innerHTML=v;});
   document.documentElement.lang=l;
   document.querySelectorAll(".lang button").forEach(b=>b.setAttribute("aria-pressed", String(b.dataset.lang===l)));
-  try{localStorage.setItem("lang",l)}catch(e){}
+
 }
 document.querySelectorAll(".lang button").forEach(b=>b.addEventListener("click",()=>setLang(b.dataset.lang)));
 
@@ -684,7 +681,6 @@ document.getElementById("enquiry").addEventListener("submit",e=>{
     .catch(()=>{btn.disabled=false; document.getElementById("fm-err").hidden=false;});
 });
 document.getElementById("pn-toggle").addEventListener("click",e=>{e.preventDefault();const n=document.getElementById("privacy-notice");n.hidden=!n.hidden;});
-let saved="en"; try{saved=localStorage.getItem("lang")||"en"}catch(e){}
 setLang("en");
 </script>
 </body>
