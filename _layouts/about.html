@@ -22,12 +22,6 @@ layout: page
 {{ content }}
     </div>
   </div>
-  {% if page.facts and page.facts.size > 0 %}
-  <div class="facts ab-facts">
-    {% for x in page.facts %}<div class="fact"><span>{{ x.label }}</span><strong>{{ x.value }}</strong></div>
-    {% endfor %}
-  </div>
-  {% endif %}
 </section>
 
 {% if page.pillars and page.pillars.size > 0 %}

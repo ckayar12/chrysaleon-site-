@@ -186,13 +186,6 @@ collections:
           - { name: story_eyebrow, label: "Story label", widget: string }
           - { name: story_heading, label: "Story heading", widget: string }
           - { name: body, label: "Story text (first paragraph is shown large)", widget: markdown }
-          - name: facts
-            label: "Facts card"
-            widget: list
-            summary: "{{fields.label}}: {{fields.value}}"
-            fields:
-              - { name: label, label: Label, widget: string }
-              - { name: value, label: Value, widget: string }
           - { name: pillars_heading, label: "Background heading", widget: string }
           - name: pillars
             label: "Background columns"
