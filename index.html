@@ -60,6 +60,27 @@ layout: null
     {% endfor %}
   </div>
 
+  <section id="about">
+    <div class="about">
+      <div class="about-text">
+        <p class="eyebrow">{{ h.about.eyebrow }}</p>
+        <h2>{{ h.about.heading }}</h2>
+        <p class="lead">{{ h.about.lead | markdownify | remove: "<p>" | remove: "</p>" | strip }}</p>
+        {% for para in h.about.paragraphs %}<p>{{ para }}</p>
+        {% endfor %}
+        <p class="about-more"><a class="btn" href="{{ h.about.link | default: '/about' }}">{{ h.about.link_text | default: "Read the full story" }} →</a></p>
+        <div class="values">
+          {% for x in h.about.values %}<div class="value"><h3>{{ x.title }}</h3><p>{{ x.text }}</p></div>
+          {% endfor %}
+        </div>
+      </div>
+      <div class="facts">
+        {% for x in h.about.facts %}<div class="fact"><span>{{ x.label }}</span><strong>{{ x.value }}</strong></div>
+        {% endfor %}
+      </div>
+    </div>
+  </section>
+
   <section id="services">
     <div class="sec-head">
       <p class="eyebrow">{{ h.services.eyebrow }}</p>
@@ -141,25 +162,6 @@ layout: null
     </div>
   </section>
 
-  <section id="about">
-    <div class="about">
-      <div class="about-text">
-        <p class="eyebrow">{{ h.about.eyebrow }}</p>
-        <h2>{{ h.about.heading }}</h2>
-        <p class="lead">{{ h.about.lead | markdownify | remove: "<p>" | remove: "</p>" | strip }}</p>
-        {% for para in h.about.paragraphs %}<p>{{ para }}</p>
-        {% endfor %}
-        <div class="values">
-          {% for x in h.about.values %}<div class="value"><h3>{{ x.title }}</h3><p>{{ x.text }}</p></div>
-          {% endfor %}
-        </div>
-      </div>
-      <div class="facts">
-        {% for x in h.about.facts %}<div class="fact"><span>{{ x.label }}</span><strong>{{ x.value }}</strong></div>
-        {% endfor %}
-      </div>
-    </div>
-  </section>
 
   <section id="insights">
     <div class="sec-head">

@@ -354,6 +354,8 @@ collections:
             fields:
               - { name: eyebrow, label: "Section label", widget: string }
               - { name: heading, label: "Heading", widget: string }
+              - { name: link_text, label: "Button text (links to About Us)", widget: string, required: false }
+              - { name: link, label: "Button link", widget: string, required: false }
               - { name: lead, label: "Opening paragraph (large)", widget: text, hint: "Wrap a word in *asterisks* to make it italic." }
               - { name: paragraphs, label: "Paragraphs", widget: list, field: { name: paragraph, label: Paragraph, widget: text } }
               - label: "Values"
