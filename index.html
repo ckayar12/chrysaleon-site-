@@ -128,14 +128,14 @@ layout: null
       <h2>{{ h.work.heading }}</h2>
       {% if h.work.intro %}<p>{{ h.work.intro }}</p>{% endif %}
     </div>
-    <div>
+    <div class="work-grid">
       {% for x in h.work.items %}
-      <article class="case">
-        <p class="who">{{ x.client }}</p>
-        <div>
+      <article class="wk{% if forloop.first %} wk-feat{% endif %}">
+        <div class="wk-top"><span class="wk-num">{{ forloop.index | prepend: "0" }}</span><p class="wk-who">{{ x.client }}</p></div>
+        <div class="wk-body">
           <h3>{{ x.title }}</h3>
           <p>{{ x.text }}</p>
-          <div class="tags">{% for t in x.tags %}<span>{{ t }}</span>{% endfor %}</div>
+          <div class="wk-tags">{% for t in x.tags %}<span>{{ t }}</span>{% endfor %}</div>
         </div>
       </article>
       {% endfor %}

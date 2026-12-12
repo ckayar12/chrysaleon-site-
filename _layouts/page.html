@@ -131,6 +131,19 @@ background:linear-gradient(90deg,rgba(10,10,11,.97) 0%,rgba(10,10,11,.88) 38%,rg
 .tag{font:500 12px var(--f-mono);color:var(--accent);letter-spacing:.06em;text-transform:uppercase}
 @media (max-width:860px){.cards,.rel,.svc-grid{grid-template-columns:1fr}.numsteps{grid-template-columns:1fr 1fr}.ticks{grid-template-columns:1fr}}
 @media (max-width:560px){.numsteps{grid-template-columns:1fr}.cta-band{padding:28px}}
+/* calmer editorial split sizing */
+.svc-split{padding-block:56px}
+.split-prose{column-gap:clamp(28px,5vw,72px)}
+.split-prose > h2{font-size:clamp(24px,2.3vw,30px);line-height:1.15;padding-top:32px}
+.split-prose > h2 + *{padding-top:36px}
+.split-prose p,.split-prose li{font-family:"Source Serif 4",Georgia,serif;font-size:17px;line-height:1.75;color:#B9B2A6}
+.split-prose > h2 + p{font-family:"Source Serif 4",Georgia,serif;font-size:18px;line-height:1.75;color:#E6E0D5}
+.ab-story{padding-block:64px;gap:clamp(28px,5vw,72px)}
+.ab-story h2{font-size:clamp(28px,2.8vw,38px);line-height:1.12}
+.ab-prose{padding-top:26px}
+.ab-prose p{font-family:"Source Serif 4",Georgia,serif;font-size:17px;line-height:1.75;color:#B9B2A6}
+.ab-prose p:first-child{font-family:"Source Serif 4",Georgia,serif;font-size:19px;line-height:1.7;color:#E6E0D5}
+@media (max-width:860px){.split-prose > h2{padding-top:28px}.split-prose > h2 + *{padding-top:12px}}
 </style>
 {% if page.schema %}<script type="application/ld+json">{{ page.schema | jsonify }}</script>{% endif %}
 {{ page.extra_head }}
