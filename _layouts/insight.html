@@ -92,6 +92,21 @@ nav{padding-block:16px}
 .cover img{width:100%;height:auto;border-radius:14px;border:1px solid var(--line);display:block}
 .body img{max-width:100%;height:auto;border-radius:12px}
 .body a{color:var(--accent)}
+.faq-list{display:grid;gap:12px;margin-top:22px}
+.faq-item{border:1px solid var(--line);border-radius:14px;background:linear-gradient(180deg,rgba(184,149,100,.05),var(--surface) 60%);transition:border-color .2s}
+.faq-item[open],.faq-item:hover{border-color:rgba(184,149,100,.6)}
+.faq-item summary{list-style:none;display:flex;align-items:center;justify-content:space-between;gap:18px;padding:20px 24px;cursor:pointer}
+.faq-item summary::-webkit-details-marker{display:none}
+.faq-item summary:focus-visible{outline:2px solid var(--accent);outline-offset:3px;border-radius:14px}
+.faq .faq-item h3{margin:0;font-size:21px;line-height:1.3}
+.faq-icon{flex:none;position:relative;width:30px;height:30px;border:1px solid var(--accent);border-radius:50%}
+.faq-icon::before,.faq-icon::after{content:"";position:absolute;left:50%;top:50%;width:12px;height:1.5px;background:var(--accent);transform:translate(-50%,-50%);transition:transform .25s}
+.faq-icon::after{transform:translate(-50%,-50%) rotate(90deg)}
+.faq-item[open] .faq-icon::after{transform:translate(-50%,-50%) rotate(0deg)}
+.faq-item[open] .faq-icon{background:rgba(184,149,100,.12)}
+.faq-a{padding:0 24px 20px;color:var(--muted)}
+.faq-a p{margin:0;padding-top:14px;border-top:1px solid var(--line)}
+@media (prefers-reduced-motion:reduce){.faq-icon::before,.faq-icon::after{transition:none}}
 .body figure{margin:34px 0}
 .body p > img,.body figure img{display:block;width:100%;height:auto;border-radius:14px;border:1px solid var(--line);margin:30px 0 10px}
 .body em.caption,.body figcaption{display:block;font-size:13px;color:var(--muted);text-align:center;margin-top:8px}
@@ -141,9 +156,13 @@ nav{padding-block:16px}
   {% if page.faq and page.faq.size > 0 %}
   <section class="faq">
     <h2>Frequently asked questions</h2>
-    {% for f in page.faq %}<h3>{{ f.question }}</h3>
-    <p>{{ f.answer }}</p>
+    <div class="faq-list">
+    {% for f in page.faq %}<details class="faq-item"{% if forloop.first %} open{% endif %}>
+      <summary><h3>{{ f.question }}</h3><span class="faq-icon" aria-hidden="true"></span></summary>
+      <div class="faq-a"><p>{{ f.answer }}</p></div>
+    </details>
     {% endfor %}
+    </div>
   </section>
   {% endif %}
 
