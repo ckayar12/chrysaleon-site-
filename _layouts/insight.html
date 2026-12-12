@@ -104,6 +104,8 @@ main.art{max-width:1080px;padding-inline:0;display:grid;grid-template-columns:mi
 .by-l{display:flex;align-items:center;gap:14px;font-size:14px;color:var(--muted)}
 .by-l img{width:40px;height:40px;border-radius:50%;border:1px solid rgba(184,149,100,.45);background:#0A0A0B;padding:4px}
 .by-l b{color:var(--ink);font-weight:600}
+.by-l span{white-space:nowrap}
+@media (max-width:560px){.by-l{flex-wrap:wrap;gap:6px 10px}.by-l img{width:34px;height:34px}}
 .by-l .dot{opacity:.5}
 .share{display:flex;flex-wrap:wrap;align-items:center;gap:8px}
 .share > span{font:500 11px var(--f-mono);letter-spacing:.12em;text-transform:uppercase;color:var(--muted);margin-right:4px}
