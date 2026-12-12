@@ -2,6 +2,9 @@
 layout: service
 slug: ai-search-optimization
 order: 3
+hero_image: /assets/services/ai-search-optimization/hero.jpg
+cover: /assets/services/ai-search-optimization/cover.jpg
+share_image: /assets/services/ai-search-optimization/cover.jpg
 tag: GEO
 title: AI Search Optimization
 meta_title: AI Search Optimization (GEO) Services | Chrysaleon

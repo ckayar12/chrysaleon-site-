@@ -15,7 +15,7 @@ description: "Chrysaleon services: SEO and content strategy, link building and d
   <div class="svc-grid">
     {% assign svcs = site.services | sort: "order" %}
     {% for s in svcs %}
-    <a class="svc-link" href="{{ s.url }}"><span class="tag">{{ s.tag }}</span><h2>{{ s.title }}</h2><p>{{ s.summary }}</p><span class="go">Explore the service →</span></a>
+    <a class="svc-link" href="{{ s.url }}">{% if s.cover %}<img src="{{ s.cover }}" alt="{{ s.title | escape }}" loading="lazy" width="1600" height="900">{% endif %}<span class="tag">{{ s.tag }}</span><h2>{{ s.title }}</h2><p>{{ s.summary }}</p><span class="go">Explore the service →</span></a>
     {% endfor %}
   </div>
 </section>

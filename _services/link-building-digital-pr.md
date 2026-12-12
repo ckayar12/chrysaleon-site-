@@ -2,6 +2,9 @@
 layout: service
 slug: link-building-digital-pr
 order: 2
+hero_image: /assets/services/link-building-digital-pr/hero.jpg
+cover: /assets/services/link-building-digital-pr/cover.jpg
+share_image: /assets/services/link-building-digital-pr/cover.jpg
 tag: Links & PR
 title: Link Building & Digital PR
 meta_title: Link Building & Digital PR Services | Chrysaleon

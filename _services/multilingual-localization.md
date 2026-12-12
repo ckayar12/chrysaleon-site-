@@ -2,6 +2,9 @@
 layout: service
 slug: multilingual-localization
 order: 4
+hero_image: /assets/services/multilingual-localization/hero.jpg
+cover: /assets/services/multilingual-localization/cover.jpg
+share_image: /assets/services/multilingual-localization/cover.jpg
 tag: EN · AR · TR
 title: Multilingual Localization
 meta_title: Arabic, English & Turkish Website Localization | Chrysaleon

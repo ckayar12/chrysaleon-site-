@@ -95,6 +95,9 @@ collections:
       - { name: slug, label: "URL slug", widget: string, hint: "Becomes chrysaleon.com/services/<slug>. Do not change it after publishing." }
       - { name: order, label: "Order in lists", widget: number, value_type: int }
       - { name: tag, label: "Short tag", widget: string }
+      - { name: hero_image, label: "Hero artwork (square, beside the heading)", widget: image, required: false }
+      - { name: cover, label: "Card image (16:9, Services page)", widget: image, required: false }
+      - { name: share_image, label: "Social sharing image", widget: image, required: false }
       - { name: meta_title, label: "Meta title", widget: string }
       - { name: description, label: "Meta description", widget: text }
       - { name: summary, label: "Card summary (Services page and related lists)", widget: text }
