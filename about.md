@@ -48,3 +48,5 @@ cta_button: "Fill out the contact form"
 Chrysaleon joins two Greek words, *chrysos* (gold) and *leon* (lion), after the golden lion of myth whose coat no weapon could pierce.
 
 The name stands for brands that hold the top position, supported by well-researched, beautifully written content that rises to the top of search and stays there. Every engagement carries that ambition: pages that rank, read with authority and turn visitors into enquiries in each market a brand serves.
+
+Chrysaleon is an independent, founder-led practice. Its founder, a senior specialist with more than ten years in SEO, content and digital PR, researches, plans and writes every project personally.
