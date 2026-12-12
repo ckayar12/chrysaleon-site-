@@ -89,31 +89,20 @@ layout: null
       <h2>{{ h.services.heading }}</h2>
       {% if h.services.intro %}<p>{{ h.services.intro }}</p>{% endif %}
     </div>
-    <div class="services">
-      {% for x in h.services.items %}
-      <article class="svc{% if x.full_width %} wide{% endif %}">
-        <span class="tag">{{ x.tag }}</span>
-        <h3>{{ x.title }}</h3>
-        <p>{{ x.text }}</p>
-        {% if x.points.size > 0 %}<ul>
-          {% for pt in x.points %}<li>{{ pt }}</li>
-          {% endfor %}
-        </ul>{% endif %}
-        {% if x.link %}<a class="svc-more" href="{{ x.link }}">{{ h.services.card_link_text | default: "Explore the service →" }}</a>{% endif %}
-      </article>
+    {% assign hs = site.services | sort: "order" %}
+    <div class="hsvc">
+      {% for x in hs %}
+      <a class="hsvc-card{% if forloop.index > 4 %} hsvc-wide{% endif %}" href="{{ x.url }}">
+        {% if x.cover %}<img src="{{ x.cover }}" alt="{{ x.title | escape }}" loading="lazy" width="1600" height="900">{% endif %}
+        <div class="hsvc-in">
+          <span class="hsvc-tag">{{ x.tag }}</span>
+          <h3>{{ x.title }}</h3>
+          <p>{{ x.summary | truncatewords: 16, "…" }}</p>
+          <span class="hsvc-more">{{ h.services.card_link_text | default: "Explore the service →" }}</span>
+        </div>
+      </a>
       {% endfor %}
     </div>
-    {% if h.services.extra.title %}
-    <div class="also">
-      <p class="eyebrow">{{ h.services.extra.label }}</p>
-      <div class="also-body">
-        <h3>{{ h.services.extra.title }}</h3>
-        <p>{{ h.services.extra.text }}</p>
-        {% if h.services.extra.link %}<a class="svc-more" href="{{ h.services.extra.link }}">{{ h.services.card_link_text | default: "Explore the service →" }}</a>{% endif %}
-      </div>
-      <div class="also-tags">{% for t in h.services.extra.tags %}<span>{{ t }}</span>{% endfor %}</div>
-    </div>
-    {% endif %}
   </section>
 
   <section id="industries">
