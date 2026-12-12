@@ -11,7 +11,7 @@ layout: page
   <div class="contact-grid">
     <div class="contact">
       {% if page.details and page.details.size > 0 %}
-      <div class="facts" style="position:static">
+      <div class="facts" style="position:relative">
         {% for x in page.details %}<div class="fact"><span>{{ x.label }}</span><strong>{{ x.value }}</strong></div>
         {% endfor %}
       </div>
