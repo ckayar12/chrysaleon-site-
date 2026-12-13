@@ -8,7 +8,7 @@ cover: /assets/services/content-strategy/card.jpg
 share_image: /assets/services/content-strategy/cover.jpg
 tag: Strategy
 title: Content Strategy
-h1: "Content Strategy from a Freelance Content Strategist"
+h1: "Content Strategy Built on Search Demand"
 meta_title: "Freelance Content Strategist & Consultant | Chrysaleon"
 description: "Freelance content strategist: content gap analysis, topic clusters, editorial calendars and SEO briefs that give every article a clear purpose."
 summary: Content gap analysis, topic clusters, editorial calendars and briefs that give every article a clear purpose.
