@@ -12,22 +12,22 @@
           <label class="field"><span>Company</span><input id="fm-company" name="company" type="text" autocomplete="organization"></label>
           <label class="field"><span>Website</span><input id="fm-site" name="website" type="url" placeholder="https://"></label>
         </div>
-        <fieldset class="field">
-          <legend>Services you're interested in</legend>
-          <div class="chips-in">
-            {% assign form_svcs = site.services | sort: "order" %}{% for x in form_svcs %}<label><input type="checkbox" name="services" value="{{ x.title | escape }}"><span>{{ x.title }}</span></label>
-            {% endfor %}
-          </div>
-        </fieldset>
         <div class="row2">
-          <label class="field"><span>Target markets</span><input id="fm-markets" name="markets" type="text" placeholder="e.g. Saudi Arabia, UAE, Türkiye"></label>
-          <label class="field"><span>Monthly budget</span>
+          <label class="field"><span>Service you're interested in</span>
+            <select id="fm-service" name="services">
+              <option value="">Select a service</option>
+              {% assign form_svcs = site.services | sort: "order" %}{% assign fgroups = "SEO|Content|Digital PR & Authority|Add-on" | split: "|" %}{% for g in fgroups %}<optgroup label="{{ g | escape }}">{% for x in form_svcs %}{% if x.group == g %}<option>{{ x.title | escape }}</option>{% endif %}{% endfor %}</optgroup>
+              {% endfor %}<option>Several services / not sure yet</option>
+            </select>
+          </label>
+          <label class="field"><span>Estimated budget (optional)</span>
             <select id="fm-budget" name="budget">
               <option value="">Select a range</option>
-              <option>&lt; $500</option><option>$500 – $1,000</option><option>$1,000 – $2,500</option><option>$2,500+</option>
+              <option>Under $1,500</option><option>$1,500 – $3,000</option><option>$3,000 – $6,000</option><option>$6,000+</option><option>Not sure yet</option>
             </select>
           </label>
         </div>
+        <label class="field"><span>Target markets</span><input id="fm-markets" name="markets" type="text" placeholder="e.g. Saudi Arabia, UAE, Türkiye"></label>
         <label class="field"><span>Project details</span><textarea id="fm-msg" name="message" rows="4" placeholder="Your goals, timeline and any useful background"></textarea></label>
         <div class="privacy">
           <label class="consent"><input id="fm-consent" type="checkbox" name="consent"><span>I have read the <a href="#privacy-notice" id="pn-toggle">privacy notice</a> and agree to Chrysaleon using my details to respond to this enquiry.</span></label>
