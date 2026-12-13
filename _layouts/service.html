@@ -112,7 +112,7 @@ layout: page
 </div>
 
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"Service","name":{{ page.title | jsonify }},"description":{{ page.description | jsonify }},"serviceType":{{ page.tag | jsonify }},"url":"{{ site.url }}{{ page.url }}","areaServed":["Türkiye","Gulf Cooperation Council","Europe"],"provider":{"@type":"Organization","name":"Chrysaleon Search & Content","url":"{{ site.url }}/"}}
+{"@context":"https://schema.org","@type":"Service","name":{{ page.title | jsonify }},"description":{{ page.description | jsonify }},"serviceType":{{ page.tag | jsonify }},"url":"{{ site.url }}{{ page.url }}","areaServed":["Türkiye","Gulf Cooperation Council","Europe"],"provider":{"@type":"ProfessionalService","@id":"https://chrysaleon.com/#business","name":"Chrysaleon Search & Content","url":"https://chrysaleon.com/"}}
 </script>
 {% if page.faq and page.faq.size > 0 %}
 <script type="application/ld+json">
