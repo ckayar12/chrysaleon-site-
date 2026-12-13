@@ -5,7 +5,7 @@ cover_image: /assets/about/cover.jpg
 eyebrow: "About Chrysaleon"
 title: "The specialist behind brands that lead search"
 meta_title: "Independent SEO Consultant & Content Strategist | Chrysaleon"
-description: "Chrysaleon is the brand of an independent SEO consultant and content strategist with more than ten years of senior experience, working remotely for premium brands in Türkiye, the Gulf and Europe."
+description: "Independent SEO consultant and content strategist with ten years of senior experience, working remotely for premium brands in Türkiye, the Gulf and Europe."
 intro: "Chrysaleon is a search and content practice for premium brands, built on more than ten years of senior experience and native work in English, Arabic and Turkish."
 story_eyebrow: "The name"
 story_heading: "Gold, a lion and the top position"

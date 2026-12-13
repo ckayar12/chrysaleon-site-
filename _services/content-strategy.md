@@ -8,8 +8,8 @@ cover: /assets/services/content-strategy/card.jpg
 share_image: /assets/services/content-strategy/cover.jpg
 tag: Strategy
 title: Content Strategy
-meta_title: "Freelance Content Strategist & Content Strategy Consultant | Chrysaleon"
-description: "Freelance content strategist offering content gap analysis, topic clusters, editorial calendars and SEO briefs that give every article a clear purpose and a keyword to win."
+meta_title: "Freelance Content Strategist & Consultant | Chrysaleon"
+description: "Freelance content strategist: content gap analysis, topic clusters, editorial calendars and SEO briefs that give every article a clear purpose."
 summary: Content gap analysis, topic clusters, editorial calendars and briefs that give every article a clear purpose.
 intro: 'A content plan built from search demand and your expertise: the topics your buyers search for, the clusters that build authority, and a calendar with briefs your team or ours can publish from.'
 included_heading: What the service covers

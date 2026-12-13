@@ -9,7 +9,7 @@ share_image: /assets/services/international-seo-localization/cover.jpg
 tag: EN · AR · TR
 title: International SEO & Localization
 meta_title: "Arabic SEO Expert & Multilingual SEO Specialist | Chrysaleon"
-description: "Arabic SEO expert and multilingual SEO specialist: keyword research per market, hreflang, site structure and native Arabic, English and Turkish SEO localization."
+description: "Arabic SEO expert and multilingual SEO specialist: market keyword research, hreflang and native Arabic, English and Turkish SEO localization."
 summary: Market-by-market keyword research, hreflang and site structure, with native Arabic, English and Turkish versions of every page.
 intro: 'Rank in every market you enter: international site structure and hreflang, keyword research for each country, and native Arabic, English and Turkish versions written for each audience.'
 redirect_from:
