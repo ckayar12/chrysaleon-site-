@@ -5,3 +5,28 @@
 .tb-social{display:inline-flex;align-items:center;gap:10px}.tb-label{color:var(--muted);text-transform:uppercase;letter-spacing:.18em;font-size:10.5px}
 .foot-follow{display:flex;width:100%;align-items:center;gap:10px;margin-top:14px}footer .foot-follow{justify-content:center}footer .foot-follow.ff-left{justify-content:flex-start}
 @media (max-width:560px){.tb-label{display:none}.topbar{font-size:11.5px}}</style>
+<style>
+footer.sfoot{display:block;max-width:none;margin:0;padding:0;border-top:1px solid rgba(184,149,100,.28);text-align:left;font-size:14px;color:#A89F92;background:transparent}
+footer.sfoot::before{content:none;display:none}
+.sf-in{max-width:1200px;margin:0 auto;padding:56px 0 0}
+.sf-grid{display:grid;grid-template-columns:1.5fr 1.2fr .8fr 1fr;gap:48px}
+.sf-logo{display:inline-flex;align-items:center;gap:12px;text-decoration:none}
+.sf-logo span{font-family:'Cormorant Garamond',Georgia,serif;letter-spacing:.32em;font-size:17px;color:#D9BF8C}
+.sf-brand p{margin:18px 0 22px;line-height:1.7;max-width:340px;color:#A89F92}
+.sf-follow{display:flex;align-items:center;gap:12px}
+.sf-follow>span{text-transform:uppercase;letter-spacing:.2em;font-size:10.5px;color:#8E867A}
+.sfoot h3{margin:4px 0 18px;font-family:'Inter',system-ui,sans-serif;font-size:11px;font-weight:600;letter-spacing:.22em;text-transform:uppercase;color:#B89564}
+.sfoot ul{list-style:none;margin:0;padding:0;display:grid;gap:11px}
+.sfoot li a{color:#CFC6B8;text-decoration:none;transition:color .2s}
+.sfoot li a:hover{color:#D9BF8C}
+.sfoot .sf-all{color:#B89564}
+.sf-note{font-size:13px;color:#8E867A}
+.sf-btn{display:inline-block;margin-top:20px;padding:10px 20px;border:1px solid #B89564;border-radius:999px;color:#D9BF8C;text-decoration:none;font-size:13px;font-weight:600;transition:background .2s,color .2s}
+.sf-btn:hover{background:#B89564;color:#0b0a09}
+.sf-bottom{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px;margin-top:52px;padding:22px 0 30px;border-top:1px solid rgba(184,149,100,.16);font-size:12.5px;color:#8E867A}
+.sf-bottom a{color:#A89F92;text-decoration:none}.sf-bottom a:hover{color:#D9BF8C}
+.sf-dot{margin:0 10px;color:#5d574e}
+@media (max-width:980px){.sf-grid{grid-template-columns:1fr 1fr;gap:40px}}
+@media (max-width:600px){.sf-in{padding-top:44px}.sf-grid{grid-template-columns:1fr;gap:34px}.sf-bottom{flex-direction:column}}
+</style>
+<style>.sf-pad{padding:0 clamp(20px,4vw,48px)}</style>

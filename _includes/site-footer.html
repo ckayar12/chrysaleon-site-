@@ -1,6 +1,41 @@
-  <footer>
-    <span>© Chrysaleon Search &amp; Content</span>
-    <span class="foot-links"><a href="/">Home</a> · <a href="/about">About Us</a> · <a href="/services">Services</a> · <a href="/blog/">Blog</a> · <a href="/contact">Contact Us</a> · <a href="/faq">FAQ</a> · <a href="/privacy-policy">Privacy Policy</a> · <a href="mailto:{{ site.data.home.footer.email | default: 'hello@chrysaleon.com' }}">{{ site.data.home.footer.email | default: "hello@chrysaleon.com" }}</a></span>
-    <span>{{ site.data.home.footer.tagline }}</span>
-    <span class="foot-follow"><span class="tb-label">Follow us</span>{% include social.html %}</span>
+{% assign fmail = site.data.home.footer.email | default: "hello@chrysaleon.com" %}
+  <footer class="sfoot">
+    <div class="sf-in">
+      <div class="sf-grid">
+        <div class="sf-brand">
+          <a class="sf-logo" href="/" aria-label="Chrysaleon home"><img src="/favicon.svg" alt="" width="44" height="44"><span>CHRYSALEON</span></a>
+          <p>SEO, content strategy, localization and digital PR in English, Arabic and Turkish for premium brands across Türkiye, the Gulf and Europe.</p>
+          <div class="sf-follow"><span>Follow us</span>{% include social.html %}</div>
+        </div>
+        <div class="sf-col">
+          <h3>Services</h3>
+          <ul>
+            {% assign fsv = site.services | sort: "order" %}{% for s in fsv %}{% unless s.group == "Add-on" %}<li><a href="{{ s.url }}">{{ s.title }}</a></li>{% endunless %}{% endfor %}
+            <li><a class="sf-all" href="/services">All services →</a></li>
+          </ul>
+        </div>
+        <div class="sf-col">
+          <h3>Company</h3>
+          <ul>
+            <li><a href="/">Home</a></li>
+            <li><a href="/about">About Us</a></li>
+            <li><a href="/blog/">Blog</a></li>
+            <li><a href="/faq">FAQ</a></li>
+            <li><a href="/contact">Contact Us</a></li>
+          </ul>
+        </div>
+        <div class="sf-col">
+          <h3>Get in touch</h3>
+          <ul>
+            <li><a href="mailto:{{ fmail }}">{{ fmail }}</a></li>
+            <li class="sf-note">Replies within two working days</li>
+          </ul>
+          <a class="sf-btn" href="/contact">Start a project</a>
+        </div>
+      </div>
+      <div class="sf-bottom">
+        <span>© {{ site.time | date: "%Y" }} Chrysaleon Search &amp; Content. All rights reserved.</span>
+        <span><a href="/privacy-policy">Privacy Policy</a><span class="sf-dot">·</span><a href="/faq">FAQ</a></span>
+      </div>
+    </div>
   </footer>
