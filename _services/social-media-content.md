@@ -8,10 +8,11 @@ cover: /assets/services/social-media-content/card.jpg
 share_image: /assets/services/social-media-content/cover.jpg
 tag: Add-on
 title: Social Media Content
+h1: "Freelance Social Media Content for Search"
 meta_title: "Freelance Social Media Content Creator | Chrysaleon"
 description: "Freelance social media content creator for Pinterest pins, Google Business Profile posts and LinkedIn and Instagram visuals that drive website visits."
 summary: Pinterest pins, Google Business Profile posts and LinkedIn and Instagram visuals that carry your articles further and bring visitors back to your website.
-intro: 'An add-on to search and content programmes: Pinterest pins, Google Business Profile posts and LinkedIn and Instagram visuals that carry each article further and bring visitors back to your website.'
+intro: "Social media content as an add-on to search and content programmes: Pinterest pins, Google Business Profile posts and LinkedIn and Instagram visuals that carry each article further and bring visitors back to your website."
 redirect_from:
 - /services/social-content-graphics
 included_heading: What the add-on covers

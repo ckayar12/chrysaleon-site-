@@ -93,7 +93,8 @@ collections:
     sortable_fields: [order, title]
     fields:
       - { name: layout, widget: hidden, default: service }
-      - { name: title, label: "Service name (H1)", widget: string }
+      - { name: title, label: "Service name (cards and menus)", widget: string }
+      - { name: h1, label: "Page heading (H1, keyword-led)", widget: string, required: false }
       - { name: slug, label: "URL slug", widget: string, hint: "Becomes chrysaleon.com/services/<slug>. Do not change it after publishing." }
       - { name: order, label: "Order in lists", widget: number, value_type: int }
       - { name: group, label: "Group", widget: select, options: ["SEO","Content","Digital PR & Authority","Add-on"] }

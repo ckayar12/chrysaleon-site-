@@ -5,7 +5,7 @@ layout: page
 <header class="ab-hero" style="--ab-img:url('{{ ban }}')">
   <div class="ab-hero-in">
     <p class="crumbs"><a href="/">Home</a> / <a href="/services">Services</a> / {{ page.tag }}</p>
-    <h1>{{ page.title }}</h1>
+    <h1>{{ page.h1 | default: page.title }}</h1>
     <p class="lede">{{ page.intro }}</p>
     <div class="ctas" style="margin-top:28px">
       <a class="btn primary" href="/contact">{{ page.cta_button | default: "Fill out the contact form" }}</a>
