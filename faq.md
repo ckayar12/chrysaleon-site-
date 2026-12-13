@@ -2,8 +2,8 @@
 layout: faq
 permalink: /faq
 title: "Frequently asked questions"
-meta_title: "FAQ: SEO, Content & Digital PR Services | Chrysaleon"
-description: "Answers to common questions about working with Chrysaleon: how projects start, pricing and payment, SEO timelines, reporting, languages, AI and content ownership."
+meta_title: "Working with a Freelance SEO Consultant: FAQ | Chrysaleon"
+description: "Answers to common questions about hiring a freelance SEO consultant: how projects start, pricing and payment, SEO timelines, reporting, languages, AI and content ownership."
 eyebrow: "FAQ"
 intro: "Clear answers about how Chrysaleon works, from the first enquiry to monthly reporting, in one place."
 cover_image: /assets/pages/faq-cover.jpg

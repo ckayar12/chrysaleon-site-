@@ -8,8 +8,8 @@ cover: /assets/services/digital-pr/card.jpg
 share_image: /assets/services/digital-pr/cover.jpg
 tag: PR
 title: Digital PR
-meta_title: Digital PR Services | Chrysaleon
-description: 'Digital PR for premium brands: story angles, press kits and editorial outreach that earn features in design, industry, business and regional media, building authority with buyers and search engines.'
+meta_title: "Digital PR Specialist for Premium Brands | Chrysaleon"
+description: "Digital PR specialist for premium brands: story angles, press kits and editorial outreach that earn features and links in the publications your buyers read."
 summary: Story angles, press kits and editorial outreach that earn features in the publications your buyers read.
 intro: 'Coverage in the publications your buyers trust: story angles worth publishing, press kits editors can use straight away, and personal outreach to journalists in design, industry and regional media.'
 included_heading: What the service covers

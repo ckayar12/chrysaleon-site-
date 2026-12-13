@@ -8,8 +8,8 @@ cover: /assets/services/link-building/card.jpg
 share_image: /assets/services/link-building/cover.jpg
 tag: Links
 title: Link Building
-meta_title: Link Building Services | Chrysaleon
-description: 'Link building for premium brands: relevant editorial links, curated directories, partner and supplier links, and brand mention corrections that strengthen your website''s authority safely.'
+meta_title: "Freelance Link Building Services | Chrysaleon"
+description: "Freelance link building services: relevant links from editorial sites, curated directories and partners, plus backlink audits and corrected brand mentions."
 summary: Relevant links from editorial sites, curated directories and partners, plus corrected mentions that point to your own website.
 intro: 'Authority built from links that make sense to your buyers: relevant editorial sites, curated industry directories, partners and suppliers, and existing mentions updated to point to your website.'
 redirect_from:

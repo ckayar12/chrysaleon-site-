@@ -8,8 +8,8 @@ cover: /assets/services/ai-search-optimization/card.jpg
 share_image: /assets/services/ai-search-optimization/cover.jpg
 tag: GEO
 title: AI Search Optimization
-meta_title: AI Search Optimization (GEO) Services | Chrysaleon
-description: 'AI search optimization for brands that want to appear in Google AI Overviews, ChatGPT, Gemini and Perplexity: entity clarity, answer-ready pages, structured data and trusted mentions.'
+meta_title: "AI Search Optimization & GEO Services | Chrysaleon"
+description: "AI search optimization and generative engine optimization (GEO): pages structured for AI Overviews, ChatGPT and answer engines to quote, with clear entities and answers."
 summary: Pages structured for AI assistants and answer engines to quote, with clear entities, precise answers, FAQ sections and specification-level detail.
 intro: 'Visibility in the answers buyers now read first: Google AI Overviews and AI Mode, ChatGPT, Gemini and Perplexity, built on clear brand entities, quotable pages and trusted third-party sources.'
 included_heading: What the service covers

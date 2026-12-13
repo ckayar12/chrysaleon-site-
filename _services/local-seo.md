@@ -8,8 +8,8 @@ cover: /assets/services/local-seo/card.jpg
 share_image: /assets/services/local-seo/cover.jpg
 tag: Local
 title: Local SEO
-meta_title: Local SEO & Google Business Profile Services | Chrysaleon
-description: 'Local SEO for restaurants, hotels, clinics and showrooms: Google Business Profile optimisation, location pages, reviews, citations and map rankings that bring customers through the door.'
+meta_title: "Local SEO Expert for Google Business Profile & Maps | Chrysaleon"
+description: "Local SEO expert for restaurants, hotels, clinics and showrooms: Google Business Profile optimisation, location pages, reviews, citations and map rankings."
 summary: Google Business Profile optimisation, location pages, reviews and citations that move your business into the map results.
 intro: 'Visibility where nearby customers decide: a complete Google Business Profile, location pages that rank, a steady flow of reviews and consistent listings across the web, managed for one location or many.'
 included_heading: What the service covers

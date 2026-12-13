@@ -8,8 +8,8 @@ cover: /assets/services/technical-on-page-seo/card.jpg
 share_image: /assets/services/technical-on-page-seo/cover.jpg
 tag: Technical
 title: Technical & On-Page SEO
-meta_title: Technical & On-Page SEO Services | Chrysaleon
-description: 'Technical and on-page SEO for premium brands: site architecture, indexing, page speed, heading hierarchy, metadata, schema, internal links and redirects, implemented with your developers.'
+meta_title: "Technical SEO Consultant: Technical & On-Page SEO | Chrysaleon"
+description: "Technical SEO consultant for site architecture, indexing, page speed, schema, metadata and internal links, with on-page SEO that lets search engines read every page."
 summary: Architecture, indexing, speed, headings, metadata, schema and internal links, set up so search engines read every page clearly.
 intro: 'The technical and on-page foundations that let search engines read your website: architecture, indexing, speed, headings, metadata, schema and internal links, implemented page by page alongside your developers.'
 redirect_from:

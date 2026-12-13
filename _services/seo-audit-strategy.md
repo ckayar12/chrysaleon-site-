@@ -8,8 +8,8 @@ cover: /assets/services/seo-audit-strategy/card.jpg
 share_image: /assets/services/seo-audit-strategy/cover.jpg
 tag: SEO
 title: SEO Audit & Strategy
-meta_title: SEO Audit & Strategy Services | Chrysaleon
-description: 'SEO audits and search strategy for premium brands: technical, content and competitor audits, keyword and intent mapping, and a prioritised roadmap that shows what to fix and build first.'
+meta_title: "SEO Audit & SEO Strategy by a Freelance SEO Consultant | Chrysaleon"
+description: "A complete SEO audit and technical SEO audit from a freelance SEO consultant: rankings, competitors and site health turned into a keyword map and a prioritised SEO strategy."
 summary: A full audit of your site, rankings and competitors, turned into a keyword map and a prioritised search roadmap.
 intro: 'A clear picture of where your website stands in search and a roadmap for where it goes next: technical, content and competitor audits, a keyword map built on real intent and a plan your team can act on.'
 redirect_from:

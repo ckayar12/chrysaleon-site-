@@ -8,8 +8,8 @@ cover: /assets/services/seo-content-writing/card.jpg
 share_image: /assets/services/seo-content-writing/cover.jpg
 tag: Writing
 title: SEO Content Writing
-meta_title: SEO Content Writing & Copywriting Services | Chrysaleon
-description: 'SEO content writing for premium brands: long-form articles, service and landing pages, and website copy researched in depth, written with specification-level detail and optimised to rank.'
+meta_title: "Freelance SEO Content Writer & SEO Copywriter | Chrysaleon"
+description: "Freelance SEO content writer and SEO copywriter for long-form articles, service pages and website copy, researched in depth and written to rank and convert."
 summary: Long-form articles, service pages and website copy researched in depth and written to rank and to persuade.
 intro: Articles, service pages and website copy written by a specialist who researches your field first, with specification-level detail, a natural editorial voice and on-page optimisation built into every piece.
 included_heading: What the service covers

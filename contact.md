@@ -2,8 +2,8 @@
 layout: contact
 permalink: /contact
 title: "Contact Chrysaleon"
-meta_title: "Contact Chrysaleon | Start Your SEO or Localization Project"
-description: "Contact Chrysaleon for SEO, content strategy, link building, AI search optimization and Arabic, English and Turkish localization. Fill out the form for a first assessment."
+meta_title: "Hire a Freelance SEO Consultant | Contact Chrysaleon"
+description: "Hire a freelance SEO consultant and content strategist for SEO, content strategy, Arabic and multilingual SEO, link building and digital PR. Fill out the form for a first assessment."
 intro: "Fill out the form with your website and the markets you want to reach. Expect a reply with a first assessment within two working days."
 details:
   - label: "Email"
