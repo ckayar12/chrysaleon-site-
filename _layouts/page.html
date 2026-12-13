@@ -164,6 +164,7 @@ background:linear-gradient(90deg,rgba(10,10,11,.97) 0%,rgba(10,10,11,.88) 38%,rg
 {% if page.schema %}<script type="application/ld+json">{{ page.schema | jsonify }}</script>{% endif %}
 {{ page.extra_head }}
 {% include analytics.html %}
+{% include social-style.html %}
 </head>
 <body>
 <div class="wrap">
