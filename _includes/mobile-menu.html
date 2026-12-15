@@ -1,0 +1,23 @@
+<button class="mm-btn" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mm-panel"><span></span><span></span><span></span></button>
+<div class="mm-panel" id="mm-panel" hidden>
+  <div class="mm-links" role="navigation" aria-label="Mobile menu">
+    <a href="/">Home</a>
+    <a href="/about">About Us</a>
+    <a href="/services">Services</a>
+    <a href="/blog/">Blog</a>
+    <a href="/faq">FAQ</a>
+    <a class="mm-cta" href="/contact">Contact Us</a>
+  </div>
+  <div class="mm-foot">
+    <a class="mm-mail" href="mailto:hello@chrysaleon.com">hello@chrysaleon.com</a>
+    <div class="mm-soc">{% include social.html %}</div>
+  </div>
+</div>
+<script>
+(function(){var b=document.currentScript.parentNode.querySelector('.mm-btn'),p=document.getElementById('mm-panel');if(!b||!p)return;
+function set(o){b.setAttribute('aria-expanded',o);b.setAttribute('aria-label',o?'Close menu':'Open menu');b.classList.toggle('is-open',o);if(o){p.hidden=false;requestAnimationFrame(function(){p.classList.add('is-open')});document.documentElement.style.overflow='hidden'}else{p.classList.remove('is-open');document.documentElement.style.overflow='';setTimeout(function(){if(!p.classList.contains('is-open'))p.hidden=true},250)}}
+b.addEventListener('click',function(){set(b.getAttribute('aria-expanded')!=='true')});
+p.addEventListener('click',function(e){if(e.target.closest('a')||e.target===p)set(false)});
+document.addEventListener('keydown',function(e){if(e.key==='Escape')set(false)});
+window.addEventListener('resize',function(){if(window.innerWidth>860)set(false)});})();
+</script>

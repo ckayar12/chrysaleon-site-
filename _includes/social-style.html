@@ -30,3 +30,23 @@ footer.sfoot::before{content:none;display:none}
 @media (max-width:600px){.sf-in{padding-top:44px}.sf-grid{grid-template-columns:1fr;gap:34px}.sf-bottom{flex-direction:column}}
 </style>
 <style>.sf-pad{padding:0 clamp(20px,4vw,48px)}</style>
+<style>
+.mm-btn{display:none;position:relative;z-index:1001;width:44px;height:44px;border:1px solid rgba(184,149,100,.5);border-radius:50%;background:rgba(10,10,11,.6);cursor:pointer;flex-direction:column;align-items:center;justify-content:center;gap:5px;padding:0}
+.mm-btn span{display:block;width:18px;height:1.6px;background:#D9BF8C;border-radius:2px;transition:transform .25s,opacity .2s}
+.mm-btn.is-open span:nth-child(1){transform:translateY(6.6px) rotate(45deg)}
+.mm-btn.is-open span:nth-child(2){opacity:0}
+.mm-btn.is-open span:nth-child(3){transform:translateY(-6.6px) rotate(-45deg)}
+.mm-panel{position:fixed;inset:0;z-index:1000;background:radial-gradient(ellipse 80% 50% at 50% 0%,rgba(184,149,100,.18),transparent 65%),#0A0A0B;display:flex;flex-direction:column;justify-content:space-between;padding:120px 32px 40px;opacity:0;transform:translateY(-8px);transition:opacity .25s,transform .25s}
+.mm-panel.is-open{opacity:1;transform:none}
+.mm-links{display:flex;flex-direction:column;gap:6px;border:0;padding:0;margin:0}
+.mm-links a{font-family:'Cormorant Garamond',Georgia,serif;font-size:36px;line-height:1.25;color:#F3EADB;text-decoration:none;padding:10px 0;border-bottom:1px solid rgba(184,149,100,.18)}
+.mm-links a:hover,.mm-links a:focus{color:#D9BF8C}
+.mm-links a.mm-cta{margin-top:24px;align-self:flex-start;font-family:'Inter',system-ui,sans-serif;font-size:16px;font-weight:600;color:#0B0A09;background:linear-gradient(135deg,#E4CC9E,#B89564 55%,#8F6F43);border:0;border-radius:999px;padding:14px 28px}
+.mm-foot{display:flex;align-items:center;justify-content:space-between;gap:12px;border-top:1px solid rgba(184,149,100,.25);padding-top:22px}
+.mm-mail{color:#A89F92;text-decoration:none;font-size:14px}
+.mm-soc{display:flex;gap:10px}
+@media (max-width:860px){
+  .mm-btn{display:inline-flex}
+  .nav-right .nav-link,.nav-right .nav-cta,nav .navl{display:none}
+}
+</style>
