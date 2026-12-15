@@ -19,6 +19,10 @@ function set(o){b.setAttribute('aria-expanded',o);b.setAttribute('aria-label',o?
 b.addEventListener('click',function(){set(b.getAttribute('aria-expanded')!=='true')});
 p.addEventListener('click',function(e){var a=e.target.closest('a');if(a){var u=new URL(a.href,location.href);if(u.origin!==location.origin||a.target==='_blank'||a.href.indexOf('mailto:')===0)return;e.preventDefault();a.classList.add('is-going');if(u.pathname.replace(/\/$/,'')===location.pathname.replace(/\/$/,'')&&!u.hash){set(false);return}window.location.assign(u.href);return}if(e.target===p)set(false)});
 window.addEventListener('pageshow',function(){set(false)});
+var sx=0,sy=0,moved=false;
+p.addEventListener('touchstart',function(e){var t=e.touches[0];sx=t.clientX;sy=t.clientY;moved=false},{passive:true});
+p.addEventListener('touchmove',function(e){var t=e.touches[0];if(Math.abs(t.clientX-sx)>10||Math.abs(t.clientY-sy)>10)moved=true},{passive:true});
+p.addEventListener('touchend',function(e){if(moved)return;var a=e.target.closest&&e.target.closest('.mm-links a');if(!a)return;var u=new URL(a.href,location.href);if(u.origin!==location.origin)return;e.preventDefault();a.classList.add('is-going');window.location.assign(u.href)});
 document.addEventListener('keydown',function(e){if(e.key==='Escape')set(false)});
 window.addEventListener('resize',function(){if(window.innerWidth>860)set(false)});})();
 </script>
